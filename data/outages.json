@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T06:18:35.628Z",
+ "updatedAt": "2026-11-29T06:41:46.258Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -418,7 +418,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "29.11.2026 08:00",
+   "sourceUpdated": "29.11.2026 08:30",
    "days": [
     {
      "date": "2026-11-29",
@@ -575,7 +575,7 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T06:18:35.628Z"
+   "updatedAt": "2026-11-29T06:41:46.258Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1418,7 +1418,7 @@
   },
   "kyiv": {
    "status": "ok",
-   "sourceUpdated": "29.11.2026 08:15",
+   "sourceUpdated": "29.11.2026 08:29",
    "days": [
     {
      "date": "2026-11-29",
@@ -1456,6 +1456,11 @@
       ],
       "2.2": [
        {
+        "from": 480,
+        "to": 540,
+        "type": "off"
+       },
+       {
         "from": 780,
         "to": 1140,
         "type": "off"
@@ -1479,6 +1484,11 @@
        }
       ],
       "3.2": [
+       {
+        "from": 480,
+        "to": 540,
+        "type": "off"
+       },
        {
         "from": 960,
         "to": 1320,
@@ -1523,7 +1533,7 @@
       ],
       "5.2": [
        {
-        "from": 540,
+        "from": 510,
         "to": 900,
         "type": "off"
        },
@@ -1557,7 +1567,7 @@
         "type": "off"
        },
        {
-        "from": 600,
+        "from": 510,
         "to": 810,
         "type": "off"
        },
@@ -1570,7 +1580,7 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T06:18:35.628Z"
+   "updatedAt": "2026-11-29T06:41:46.258Z"
   },
   "lviv": {
    "status": "ok",
@@ -2028,8 +2038,8 @@
    "updatedAt": "2026-11-29T03:49:35.300Z"
   },
   "odesa": {
-   "status": "stale",
-   "sourceUpdated": "29.11.2026 06:17",
+   "status": "ok",
+   "sourceUpdated": "29.11.2026 08:23",
    "days": [
     {
      "date": "2026-11-29",
@@ -2146,7 +2156,7 @@
       ],
       "6.1": [
        {
-        "from": 600,
+        "from": 540,
         "to": 780,
         "type": "off"
        },
@@ -2171,12 +2181,11 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T04:26:20.800Z",
-   "error": "The operation was aborted due to timeout"
+   "updatedAt": "2026-11-29T06:41:46.258Z"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "29.11.2026 08:00",
+   "sourceUpdated": "29.11.2026 08:30",
    "days": [
     {
      "date": "2026-11-29",
@@ -2268,7 +2277,7 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T06:18:35.628Z"
+   "updatedAt": "2026-11-29T06:41:46.258Z"
   },
   "chernivtsi": {
    "days": [],
