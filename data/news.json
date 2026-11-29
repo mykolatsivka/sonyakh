@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-1315fc071630",
+    "topic": "rebuild",
+    "date": "2026-11-29",
+    "title": "На Миколаївщині відкрили перший простір турботи про ветеранів",
+    "text": "",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4189701-na-mikolaivsini-vidkrili-persij-prostir-turboti-pro-veteraniv.html",
+    "image": ""
+  },
+  {
     "id": "n-8387fc996b9a",
     "topic": "animals",
     "date": "2026-11-28",
@@ -587,16 +597,6 @@
     "text": "Для військовослужбовців, ветеранів та звільнених із полону запрацювали оновлені правила медичної допомоги, які передбачають розширення доступу до безоплатного лікування,…",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-society/4188559-v-ukraini-rozsirili-medicni-garantii-dla-vijskovih-veteraniv-i-zvilnenih-iz-polonu.html",
-    "image": ""
-  },
-  {
-    "id": "n-f5efc1433086",
-    "topic": "science",
-    "date": "2026-11-25",
-    "title": "У Полтаві музейників навчали оцифровувати експонати за міжнародними стандартами",
-    "text": "У Полтавському краєзнавчому музеї імені Василя Кричевського провели дводенне навчання з оцифрування музейних предметів за європейськими стандартами.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4188567-u-poltavi-muzejnikiv-navcali-ocifrovuvati-eksponati-za-miznarodnimi-standartami.html",
     "image": ""
   }
 ]
