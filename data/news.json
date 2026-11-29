@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-c7c5e205ad60",
+    "topic": "sport",
+    "date": "2026-11-29",
+    "title": "«Кривбас» здолав у «Верес», перервавши безвиграшну серію у футбольній Прем'єр-лізі",
+    "text": "У чемпіонаті України з футболу серед команд Прем'єр-ліги (УПЛ) відбувся черговий поєдинок 14-го туру.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189827-krivbas-zdolav-u-veres-perervavsi-bezvigrasnu-seriu-u-futbolnij-premerlizi.html",
+    "image": ""
+  },
+  {
     "id": "n-e1422971d918",
     "topic": "sport",
     "date": "2026-11-29",
@@ -587,16 +597,6 @@
     "text": "Українські документальні фільми \"Сліди\" та \"Останнє повідомлення\" допустили до розгляду на 99-ту премію \"Оскар\".",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4188650-ukrainski-filmi-slidi-ta-ostanne-povidomlenna-prijnali-do-rozgladu-na-oskar.html",
-    "image": ""
-  },
-  {
-    "id": "n-09f6176e23dd",
-    "topic": "science",
-    "date": "2026-11-25",
-    "title": "Оголосили короткий список літературної премії «Воля»",
-    "text": "Оголосили короткий список державної літературної премії \"Воля\" 2026 року.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4188601-ogolosili-korotkij-spisok-literaturnoi-premii-vola.html",
     "image": ""
   }
 ]
