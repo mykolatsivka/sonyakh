@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-d1fab9bbba60",
+    "topic": "sport",
+    "date": "2026-11-29",
+    "title": "Відомий склад українських баскетболістів на матч відбору ЧС з Чорногорією",
+    "text": "Чоловіча збірна України з баскетболу провела тренування у Ризі перед грою другого епапу відбіру чемпіонату світу-2027 проти Чорногорії.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189715-vidomij-sklad-ukrainskih-basketbolistiv-na-matc-vidboru-cs-z-cornogorieu.html",
+    "image": ""
+  },
+  {
     "id": "n-1315fc071630",
     "topic": "rebuild",
     "date": "2026-11-29",
@@ -587,16 +597,6 @@
     "text": "Цьогоріч премію імені Джеймса Мейса «Громадянська позиція» здобула громадська діячка Ганна Гопко.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-society/4188550-laureatom-premii-imeni-dzejmsa-mejsa-cogoric-stala-ganna-gopko.html",
-    "image": ""
-  },
-  {
-    "id": "n-74fd711aa5cd",
-    "topic": "rebuild",
-    "date": "2026-11-25",
-    "title": "В Україні розширили медичні гарантії для військових, ветеранів і звільнених із полону",
-    "text": "Для військовослужбовців, ветеранів та звільнених із полону запрацювали оновлені правила медичної допомоги, які передбачають розширення доступу до безоплатного лікування,…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4188559-v-ukraini-rozsirili-medicni-garantii-dla-vijskovih-veteraniv-i-zvilnenih-iz-polonu.html",
     "image": ""
   }
 ]
