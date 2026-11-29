@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T13:49:13.908Z",
+ "updatedAt": "2026-11-29T14:10:16.315Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -417,7 +417,7 @@
    "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "29.11.2026 15:30",
    "days": [
     {
@@ -575,7 +575,8 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T13:36:06.940Z"
+   "updatedAt": "2026-11-29T13:36:06.940Z",
+   "error": "fetch failed (ECONNRESET)"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1946,7 +1947,7 @@
   },
   "odesa": {
    "status": "ok",
-   "sourceUpdated": "29.11.2026 10:39",
+   "sourceUpdated": "29.11.2026 15:53",
    "days": [
     {
      "date": "2026-11-29",
@@ -1990,7 +1991,7 @@
       "2.2": [
        {
         "from": 750,
-        "to": 1200,
+        "to": 990,
         "type": "off"
        }
       ],
@@ -2016,7 +2017,7 @@
        },
        {
         "from": 960,
-        "to": 1230,
+        "to": 1200,
         "type": "off"
        }
       ],
@@ -2083,11 +2084,11 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T11:49:44.277Z"
+   "updatedAt": "2026-11-29T14:10:16.315Z"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "29.11.2026 15:30",
+   "sourceUpdated": "29.11.2026 16:00",
    "days": [
     {
      "date": "2026-11-29",
@@ -2179,7 +2180,7 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T13:36:06.940Z"
+   "updatedAt": "2026-11-29T14:10:16.315Z"
   },
   "chernivtsi": {
    "days": [],
