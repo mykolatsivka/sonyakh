@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T09:49:20.275Z",
+ "updatedAt": "2026-11-29T10:10:36.983Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -417,7 +417,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "29.11.2026 11:30",
+   "sourceUpdated": "29.11.2026 12:00",
    "days": [
     {
      "date": "2026-11-29",
@@ -574,7 +574,7 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T09:36:30.661Z"
+   "updatedAt": "2026-11-29T10:10:36.983Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1417,7 +1417,7 @@
   },
   "kyiv": {
    "status": "ok",
-   "sourceUpdated": "29.11.2026 09:48",
+   "sourceUpdated": "29.11.2026 12:02",
    "days": [
     {
      "date": "2026-11-29",
@@ -1503,7 +1503,7 @@
       ],
       "4.2": [
        {
-        "from": 870,
+        "from": 840,
         "to": 1200,
         "type": "off"
        }
@@ -1516,7 +1516,7 @@
        },
        {
         "from": 600,
-        "to": 810,
+        "to": 780,
         "type": "off"
        },
        {
@@ -1528,7 +1528,7 @@
       "5.2": [
        {
         "from": 510,
-        "to": 900,
+        "to": 780,
         "type": "off"
        },
        {
@@ -1562,7 +1562,7 @@
        },
        {
         "from": 510,
-        "to": 810,
+        "to": 780,
         "type": "off"
        },
        {
@@ -1574,7 +1574,7 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T09:36:30.661Z"
+   "updatedAt": "2026-11-29T10:10:36.983Z"
   },
   "lviv": {
    "status": "ok",
@@ -2032,7 +2032,7 @@
    "updatedAt": "2026-11-29T08:36:56.214Z"
   },
   "odesa": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "29.11.2026 10:39",
    "days": [
     {
@@ -2170,12 +2170,11 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T08:49:34.671Z",
-   "error": "The operation was aborted due to timeout"
+   "updatedAt": "2026-11-29T10:10:36.983Z"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "29.11.2026 11:30",
+   "sourceUpdated": "29.11.2026 12:00",
    "days": [
     {
      "date": "2026-11-29",
@@ -2267,7 +2266,7 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T09:36:30.661Z"
+   "updatedAt": "2026-11-29T10:10:36.983Z"
   },
   "chernivtsi": {
    "days": [],
