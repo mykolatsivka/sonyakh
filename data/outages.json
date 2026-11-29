@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T08:36:56.214Z",
+ "updatedAt": "2026-11-29T08:49:34.671Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -2034,14 +2034,14 @@
   },
   "odesa": {
    "status": "ok",
-   "sourceUpdated": "29.11.2026 10:33",
+   "sourceUpdated": "29.11.2026 10:39",
    "days": [
     {
      "date": "2026-11-29",
      "groups": {
       "1.1": [
        {
-        "from": 750,
+        "from": 840,
         "to": 990,
         "type": "off"
        },
@@ -2159,11 +2159,6 @@
       "6.2": [
        {
         "from": 540,
-        "to": 780,
-        "type": "off"
-       },
-       {
-        "from": 840,
         "to": 990,
         "type": "off"
        },
@@ -2176,7 +2171,7 @@
      }
     }
    ],
-   "updatedAt": "2026-11-29T08:36:56.214Z"
+   "updatedAt": "2026-11-29T08:49:34.671Z"
   },
   "rivne": {
    "status": "ok",
