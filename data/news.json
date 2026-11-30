@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-f6bc60e4a24c",
+    "topic": "sport",
+    "date": "2026-11-30",
+    "title": "Клуб «Сіріус» уперше став чемпіоном Швеції з футболу",
+    "text": "Відбувся заключний, 30-й тур футбольного чемпіонату Швеції.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190086-klub-sirius-uperse-stav-cempionom-svecii-z-futbolu.html",
+    "image": ""
+  },
+  {
+    "id": "n-c25a14676b93",
+    "topic": "people",
+    "date": "2026-11-30",
+    "title": "В Ужгороді вперше проведуть фестиваль «Закарпатські шитимині»",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/v_uzhgorodi_vpershe_provedut_festival_zakarpatski_shitimini_n1651234",
+    "image": ""
+  },
+  {
+    "id": "n-79de60dfbae8",
+    "topic": "rebuild",
+    "date": "2026-11-30",
+    "title": "Уряд спростив підготовку проєктів публічно-приватного партнерства для відновлення інфраструктури та економіки",
+    "text": "Підготовка проєктів публічно-приватного партнерства (ППП), спрямованих на відновлення інфраструктури та економіки України, відбуватиметься за спрощеною процедурою.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4190087-urad-sprostiv-pidgotovku-proektiv-publicnoprivatnogo-partnerstva-dla-vidnovlenna-infrastrukturi-ta-ekonomiki.html",
+    "image": ""
+  },
+  {
     "id": "n-7bf5bfec98db",
     "topic": "sport",
     "date": "2026-11-30",
@@ -567,36 +597,6 @@
     "text": "Федерація українських асоціацій в Іспанії ініціювала збір прочитаних книжок, кошти від повторного продажу яких спрямовуватимуть на допомогу дітям-сиротам в Україні.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4188849-ukrainci-v-ispanii-zapocatkuvali-blagodijnij-proekt-na-pidtrimku-ditejsirit-v-ukraini.html",
-    "image": ""
-  },
-  {
-    "id": "n-812adf919e60",
-    "topic": "science",
-    "date": "2026-11-26",
-    "title": "Збанкрутілий ШІ-стартап виставив на торги особисті чати 21 млн користувачів",
-    "text": "Новий власник отримає право безперешкодно передавати третім особам відверті листування та розмови користувачів із ШІ-терапевтами.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/techno/neiroseti/osobisti-chati-21-mln-lyudey-prodadut-skandal-navkolo-bankrutstva-character-ai-13571919.html",
-    "image": ""
-  },
-  {
-    "id": "n-06ca23428b26",
-    "topic": "animals",
-    "date": "2026-11-26",
-    "title": "Нічні збої в акваріумі виявилися витівкою восьминога: як тварина вимикала електрику",
-    "text": "Отто вилазив на край споруди, щоб облити прожектор струменем води.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/ecology/yak-vosminig-otto-zalishav-ciliy-akvarium-bez-elektriki-istoriya-nezvichaynoji-vitivki-13571943.html",
-    "image": ""
-  },
-  {
-    "id": "n-9455411dffe0",
-    "topic": "science",
-    "date": "2026-11-26",
-    "title": "МОН розробило рекомендації школам щодо роботи в умовах перебоїв з електро- та водопостачанням",
-    "text": "Міністерство освіти і науки розробило рекомендації школам щодо роботи в умовах перебоїв з електро- та водопостачанням, у випадку екстреної ситуації МОН пропонує перенесення…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4188789-mon-rozrobilo-rekomendacii-skolam-sodo-roboti-v-umovah-pereboiv-z-elektro-ta-vodopostacannam.html",
     "image": ""
   }
 ]
