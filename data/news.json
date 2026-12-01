@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-0d4074fa4ec8",
+    "topic": "rebuild",
+    "date": "2026-12-01",
+    "title": "На лівому березі Києва відновили водопостачання",
+    "text": "Ситуацію з водопостачанням на лівому березі Києва вдалося стабілізувати.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190609-na-livomu-berezi-kieva-vidnovili-vodopostacanna.html",
+    "image": ""
+  },
+  {
+    "id": "n-88a5d0fd0a40",
+    "topic": "rebuild",
+    "date": "2026-12-01",
+    "title": "На Буковині після ремонту відновили рух 120-метровим мостом до Румунії",
+    "text": "На Буковині завершили поточний ремонт мосту через річку Прут на автошляху Т-26-07 Кіцмань - Сторожинець - Глибока - Опришени з під’їздом до пункту пропуску «Вадул-Сірет» у селі…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190611-na-bukovini-pisla-remontu-vidnovili-ruh-120metrovim-mostom-do-rumunii.html",
+    "image": ""
+  },
+  {
     "id": "n-841001cd31e8",
     "topic": "rebuild",
     "date": "2026-12-01",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/do_vetkliniki_pid_kiyevom_pidkinuli_dvoh_novonarodzhenih_levenyat_n1651044",
-    "image": ""
-  },
-  {
-    "id": "n-87b1177b9118",
-    "topic": "sport",
-    "date": "2026-11-26",
-    "title": "Американець Райт виграв індивідуальну гонку КС з біатлону в Контіолахті; Мандзин став 18-м",
-    "text": "В Контіолахті (Фінляндія) стартував перший етап Кубка світу-2026/27 з біатлону.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189025-amerikanec-rajt-vigrav-individualnu-gonku-ks-z-biatlonu-v-kontiolahti-mandzin-stav-18m.html",
-    "image": ""
-  },
-  {
-    "id": "n-1d80a2dbfb2e",
-    "topic": "rebuild",
-    "date": "2026-11-26",
-    "title": "У Запоріжжі частково відновили рух греблею ДніпроГЕС",
-    "text": "У Запоріжжі рух греблею ДніпроГЕС відновили в одному напрямку.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4189005-u-zaporizzi-castkovo-vidnovili-ruh-grebleu-dniproges.html",
     "image": ""
   }
 ]
