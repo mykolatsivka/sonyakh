@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T11:30:40.864Z",
+ "updatedAt": "2026-12-01T11:50:50.154Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -328,7 +328,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "01.12.2026 13:00",
+   "sourceUpdated": "01.12.2026 13:30",
    "days": [
     {
      "date": "2026-12-01",
@@ -485,7 +485,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-01T11:14:57.174Z"
+   "updatedAt": "2026-12-01T11:50:50.154Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1732,7 +1732,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "01.12.2026 12:52",
+   "sourceUpdated": "01.12.2026 13:34",
    "days": [
     {
      "date": "2026-12-01",
@@ -2090,11 +2090,11 @@
        },
        {
         "from": 870,
-        "to": 900,
+        "to": 1110,
         "type": "maybe"
        },
        {
-        "from": 900,
+        "from": 1110,
         "to": 1200,
         "type": "off"
        },
@@ -2144,7 +2144,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-01T11:14:57.174Z"
+   "updatedAt": "2026-12-01T11:50:50.154Z"
   },
   "odesa": {
    "status": "ok",
