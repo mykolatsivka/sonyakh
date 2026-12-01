@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T08:21:31.480Z",
+ "updatedAt": "2026-12-01T08:45:24.946Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -320,15 +320,14 @@
    "updatedAt": "2026-12-01T07:23:29.685Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-01T07:45:33.897Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-01T08:45:24.946Z"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "01.12.2026 10:00",
+   "sourceUpdated": "01.12.2026 10:30",
    "days": [
     {
      "date": "2026-12-01",
@@ -485,7 +484,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-01T08:21:31.480Z"
+   "updatedAt": "2026-12-01T08:45:24.946Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -496,7 +495,7 @@
   },
   "kyiv-city": {
    "status": "ok",
-   "sourceUpdated": "01.12.2026 00:23",
+   "sourceUpdated": "01.12.2026 10:27",
    "days": [
     {
      "date": "2026-12-01",
@@ -797,7 +796,7 @@
         "type": "off"
        },
        {
-        "from": 780,
+        "from": 720,
         "to": 1080,
         "type": "off"
        }
@@ -875,7 +874,7 @@
        },
        {
         "from": 330,
-        "to": 630,
+        "to": 720,
         "type": "off"
        },
        {
@@ -993,7 +992,7 @@
         "type": "off"
        },
        {
-        "from": 780,
+        "from": 720,
         "to": 1080,
         "type": "off"
        }
@@ -1071,7 +1070,7 @@
        },
        {
         "from": 330,
-        "to": 630,
+        "to": 720,
         "type": "off"
        },
        {
@@ -1189,7 +1188,7 @@
         "type": "off"
        },
        {
-        "from": 780,
+        "from": 720,
         "to": 1080,
         "type": "off"
        }
@@ -1267,7 +1266,7 @@
        },
        {
         "from": 330,
-        "to": 630,
+        "to": 720,
         "type": "off"
        },
        {
@@ -1449,7 +1448,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-01T05:55:07.299Z"
+   "updatedAt": "2026-12-01T08:45:24.946Z"
   },
   "kyiv": {
    "status": "ok",
@@ -2327,7 +2326,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "01.12.2026 10:00",
+   "sourceUpdated": "01.12.2026 10:30",
    "days": [
     {
      "date": "2026-12-01",
@@ -2419,7 +2418,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-01T08:21:31.480Z"
+   "updatedAt": "2026-12-01T08:45:24.946Z"
   },
   "chernivtsi": {
    "days": [],
