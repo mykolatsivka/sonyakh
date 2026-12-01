@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-3046f673f1ae",
+    "topic": "rebuild",
+    "date": "2026-12-01",
+    "title": "У Житомирі відкрилася резиденція Святого Миколая",
+    "text": "",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190508-u-zitomiri-vidkrilasa-rezidencia-svatogo-mikolaa.html",
+    "image": ""
+  },
+  {
+    "id": "n-c00a00bc285b",
+    "topic": "people",
+    "date": "2026-12-01",
+    "title": "Закарпатський народний хор вирушає в благодійний різдвяний тур сімома країнами Європи",
+    "text": "Національний заслужений академічний Закарпатський народний хор 3 грудня розпочинає масштабний благодійний тур «Різдво Єднання» - протягом двох тижнів колектив виступатиме в…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4190513-zakarpatskij-narodnij-hor-virusae-v-blagodijnij-rizdvanij-tur-simoma-krainami-evropi.html",
+    "image": ""
+  },
+  {
     "id": "n-92d67ff970a7",
     "topic": "science",
     "date": "2026-12-01",
@@ -577,26 +597,6 @@
     "text": "У Києві в Центрі культури і мистецтв Київського політехнічного інституту імені Ігоря Сікорського відкрили виставку сучасних українських художників “НЕ/ВІДОМІ”.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4188973-u-kievi-vidkrili-vistavku-sucasnih-ukrainskih-hudoznikiv-nevidomi.html",
-    "image": ""
-  },
-  {
-    "id": "n-cc172f63c865",
-    "topic": "science",
-    "date": "2026-11-26",
-    "title": "Археологи виявили на Прикарпатті невідомі раніше печерні комплекси",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/na_prikarpatti_viyavili_novi_pecherni_monastiri_foto_n1651032",
-    "image": ""
-  },
-  {
-    "id": "n-65096b9f966b",
-    "topic": "rebuild",
-    "date": "2026-11-26",
-    "title": "Львівська міськрада дозволила збудувати церкву ПЦУ на вул. Під Голоском",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/lvivska_miskrada_dozvolila_zbuduvati_hram_ptsu_na_vul_pid_goloskom_n1651030",
     "image": ""
   }
 ]
