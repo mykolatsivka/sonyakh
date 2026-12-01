@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-3a93fd1ee2c4",
+    "topic": "science",
+    "date": "2026-12-01",
+    "title": "Успенський собор і Церкву Всіх Святих у Лаврі підготують до реставрації за підтримки ЮНЕСКО",
+    "text": "Міністерство культури України, Національний заповідник «Києво-Печерська лавра» та ЮНЕСКО уклали меморандум про співпрацю, спрямований на збереження Успенського собору та Церкви…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4190413-uspenskij-sobor-i-cerkvu-vsih-svatih-u-lavri-pidgotuut-do-restavracii-za-pidtrimki-unesko.html",
+    "image": ""
+  },
+  {
+    "id": "n-8f901961fba9",
+    "topic": "rebuild",
+    "date": "2026-12-01",
+    "title": "У Мельбурні відкрили першу українську вуличну бібліотеку",
+    "text": "У Мельбурні з ініціативи голови Союзу українок Вікторії Наталії Пошивайло-Таулер та за підтримки відділу Союзу українок «Мальви» відкрили першу українську вуличну бібліотеку —…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4190427-u-melburni-vidkrili-persu-ukrainsku-vulicnu-biblioteku.html",
+    "image": ""
+  },
+  {
     "id": "n-8f2631e15e0f",
     "topic": "science",
     "date": "2026-12-01",
@@ -577,26 +597,6 @@
     "text": "У столиці Литви Вільнюсі відбувся престижний міжнародний футбольний турнір Ateitis Cup серед гравців у віці до 15-ти років (U15).",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4188931-uni-futbolisti-kiivskogo-dinamo-vigrali-turnir-ateitis-cup-u-litvi.html",
-    "image": ""
-  },
-  {
-    "id": "n-56df4de8e72a",
-    "topic": "rebuild",
-    "date": "2026-11-26",
-    "title": "У Бельгії відкрили найбільший у Європі завод із виробництва супутників",
-    "text": "Ця фабрика є найбільшим майданчиком з виробництва супутників у Європі та третім за величиною у світі.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/weapons/u-belgiji-vidkrili-naybilshiy-u-yevropi-zavod-iz-virobnictva-suputnikiv-13572213.html",
-    "image": ""
-  },
-  {
-    "id": "n-05011d56d40e",
-    "topic": "sport",
-    "date": "2026-11-26",
-    "title": "Теніс: Овчаренко переміг Кравченка в українському дербі у Греції",
-    "text": "Олександр Овчаренко (№626 ATP) вийшов до 1/4 фіналу тенісних змагань ATP Challenger у Херсоніссосі (Греція) із призовим фондом €56,700.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4188901-tenis-ovcarenko-peremig-kravcenka-v-ukrainskomu-derbi-u-grecii.html",
     "image": ""
   }
 ]
