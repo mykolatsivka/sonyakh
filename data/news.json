@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-841001cd31e8",
+    "topic": "rebuild",
+    "date": "2026-12-01",
+    "title": "У Львові відкрили виставку «Єврейські герої - галерея вчинків»",
+    "text": "",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190601-u-lvovi-vidkrili-vistavku-evrejski-geroi-galerea-vcinkiv.html",
+    "image": ""
+  },
+  {
+    "id": "n-b8d880bbe869",
+    "topic": "sport",
+    "date": "2026-12-01",
+    "title": "Максим Шульга - серед претендентів на звання MVP вікна відбору на ЧС-2027",
+    "text": "Чоловіча збірна України з баскетболу не надто вдало провела листопадове вікно кваліфікації чемпіонату світу-2027, зазнавши двох поразок від Португалії (90:95) та Чорногорії…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190589-maksim-sulga-sered-pretendentiv-na-zvanna-mvp-vikna-vidboru-na-cs2027.html",
+    "image": ""
+  },
+  {
     "id": "n-f89d72efc9d0",
     "topic": "rebuild",
     "date": "2026-12-01",
@@ -577,26 +597,6 @@
     "text": "У Запоріжжі рух греблею ДніпроГЕС відновили в одному напрямку.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4189005-u-zaporizzi-castkovo-vidnovili-ruh-grebleu-dniproges.html",
-    "image": ""
-  },
-  {
-    "id": "n-94a7e4585713",
-    "topic": "science",
-    "date": "2026-11-26",
-    "title": "ВЛК за 15 хвилин: юристка назвала ознаки порушень і розповіла, як оскаржити висновок",
-    "text": "Порушення процедури за законом можна фіксувати й оскаржувати.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/society/vlk-za-15-hvilin-yuristka-nazvala-oznaki-porushen-i-rozpovila-shcho-robiti-dali-ta-yak-oskarzhiti-visnovok-13572498.html",
-    "image": ""
-  },
-  {
-    "id": "n-f59f8f81679e",
-    "topic": "rebuild",
-    "date": "2026-11-26",
-    "title": "В Івано-Франківську відкрили форум «Сакральні Карпати»",
-    "text": "В Івано-Франківську, в Університеті Короля Данила, відкрили форум «Сакральні Карпати».",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4188993-v-ivanofrankivsku-vidkrili-forum-sakralni-karpati.html",
     "image": ""
   }
 ]
