@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T20:40:10.868Z",
+ "updatedAt": "2026-12-02T21:14:55.382Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -300,14 +300,15 @@
    "updatedAt": "2026-12-02T20:40:10.868Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-02T20:40:10.868Z"
+   "updatedAt": "2026-12-02T20:40:10.868Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "02.12.2026 22:30",
+   "sourceUpdated": "02.12.2026 23:00",
    "days": [
     {
      "date": "2026-12-02",
@@ -464,7 +465,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-02T20:40:10.868Z"
+   "updatedAt": "2026-12-02T21:14:55.382Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -3732,7 +3733,7 @@
   },
   "odesa": {
    "status": "ok",
-   "sourceUpdated": "02.12.2026 22:21",
+   "sourceUpdated": "02.12.2026 22:56",
    "days": [
     {
      "date": "2026-12-02",
@@ -3828,7 +3829,7 @@
       "5.2": [
        {
         "from": 1260,
-        "to": 1440,
+        "to": 1380,
         "type": "off"
        }
       ],
@@ -3954,7 +3955,7 @@
         "type": "off"
        },
        {
-        "from": 870,
+        "from": 780,
         "to": 900,
         "type": "off"
        },
@@ -3983,11 +3984,6 @@
         "type": "off"
        },
        {
-        "from": 780,
-        "to": 870,
-        "type": "off"
-       },
-       {
         "from": 1080,
         "to": 1320,
         "type": "off"
@@ -4008,11 +4004,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-02T20:40:10.868Z"
+   "updatedAt": "2026-12-02T21:14:55.382Z"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "02.12.2026 22:30",
+   "sourceUpdated": "02.12.2026 23:00",
    "days": [
     {
      "date": "2026-12-02",
@@ -4193,7 +4189,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-02T20:40:10.868Z"
+   "updatedAt": "2026-12-02T21:14:55.382Z"
   },
   "chernivtsi": {
    "days": [],
