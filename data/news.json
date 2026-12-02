@@ -1,5 +1,55 @@
 [
   {
+    "id": "n-09d86032f44e",
+    "topic": "sport",
+    "date": "2026-12-02",
+    "title": "Відомі лауреати 14-го туру футбольного чемпіонату УПЛ",
+    "text": "Українська футбольна Прем’єр-ліга (УПЛ) підбила підсумки 14-го туру чемпіонату країни, матчі якого відбулися минулого вікенду.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190884-vidomi-laureati-14go-turu-futbolnogo-cempionatu-upl.html",
+    "image": ""
+  },
+  {
+    "id": "n-83f619f438de",
+    "topic": "sport",
+    "date": "2026-12-02",
+    "title": "Український боксер Хижняк захищатиме титул у бою зі швейцарцем",
+    "text": "Чемпіон світу за версією WBA Gold International у напівважкій вазі Олександр Хижняк, захищатиме свій титул проти швейцарця Йоанна Конголо.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190861-ukrainskij-bokser-hiznak-zahisatime-titul-u-bou-zi-svejcarcem.html",
+    "image": ""
+  },
+  {
+    "id": "n-578b732480d4",
+    "topic": "science",
+    "date": "2026-12-02",
+    "title": "Театр Леся Курбаса готує прем’єру «Сойчиного крила» Івана Франка: репортаж із репетиції",
+    "text": "«Любов варта всього»: театр Курбаса готує прем’єру «Сойчиного крила» Івана Франка",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/lyubov_varta_vsogo_teatr_lesya_kurbasa_gotuye_premyeru_soychinogo_krila_n1651361",
+    "image": ""
+  },
+  {
+    "id": "n-106c4bb17f83",
+    "topic": "rebuild",
+    "date": "2026-12-02",
+    "title": "У Вінниці відкрилася фотовиставка «Повітряні Сили: Люди, які тримають небо»",
+    "text": "У Вінниці до Дня Збройних Сил України у холі міськради відкрилася фотовиставка «Повітряні Сили: Люди, які тримають небо».",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190874-u-vinnici-vidkrilasa-fotovistavka-povitrani-sili-ludi-aki-trimaut-nebo.html",
+    "image": ""
+  },
+  {
+    "id": "n-f5251668c46d",
+    "topic": "people",
+    "date": "2026-12-02",
+    "title": "Україна вперше отримала власну програму на Віденському книжковому ярмарку",
+    "text": "",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4190866-ukraina-vperse-otrimala-vlasnu-programu-na-videnskomu-knizkovomu-armarku.html",
+    "image": ""
+  },
+  {
     "id": "n-492aea1031dc",
     "topic": "sport",
     "date": "2026-12-02",
@@ -547,56 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/direktora_litseyu_na_prikarpatti_oshtrafuvali_za_vipisuvannya_premiy_druzhini_n1651113",
-    "image": ""
-  },
-  {
-    "id": "n-4d0157633690",
-    "topic": "rebuild",
-    "date": "2026-11-27",
-    "title": "Пункт пропуску «Устилуг - Зосін» на кордоні з Польщею відкрили після ремонту",
-    "text": "У Волинській області завершено поточний ремонт єдиного автомобільного міжнародного пункту пропуску «Устилуг — Зосін» на українсько-польському кордоні.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4189305-punkt-propusku-ustilug-zosin-na-kordoni-z-polseu-vidkrili-pisla-remontu.html",
-    "image": ""
-  },
-  {
-    "id": "n-dc22a58ae0c7",
-    "topic": "sport",
-    "date": "2026-11-27",
-    "title": "Молодіжна жіноча збірна WU19 з футболу перемогла литовок у відборі Євро",
-    "text": "На Фарерських островах у п'ятницю завершився матч стартового туру першого раунду кваліфікації Євро-2027 WU19 з футболу між жіночими молодіжними збірними України та Литви.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189307-molodizna-zinoca-zbirna-wu19-z-futbolu-peremogla-litovok-u-vidbori-evro.html",
-    "image": ""
-  },
-  {
-    "id": "n-79f7c3982799",
-    "topic": "people",
-    "date": "2026-11-27",
-    "title": "Українська асоціація з італійського острова Іскія передала подарунки дітям в Україні",
-    "text": "Асоціація української громади Uniti per Ucraina-Ischia APS з італійського острова Іскія зібрала та відправила 23 великі ящики із солодощами й подарунками до Дня Святого Миколая…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4189321-ukrainska-asociacia-z-italijskogo-ostrova-iskia-peredala-podarunki-ditam-v-ukraini.html",
-    "image": ""
-  },
-  {
-    "id": "n-d9fb2674bfba",
-    "topic": "sport",
-    "date": "2026-11-27",
-    "title": "ФК «Лівий Берег» переміг «Колос» на старті 14-го туру УПЛ",
-    "text": "У п'ятницю, 27 листопада, розпочався 14-й тур чемпіонату України з футболу серед клубів Прем'єр-ліги (УПЛ).",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189299-fk-livij-bereg-peremig-kolos-na-starti-14go-turu-upl.html",
-    "image": ""
-  },
-  {
-    "id": "n-b111b061c62a",
-    "topic": "science",
-    "date": "2026-11-27",
-    "title": "Канадському екссенатору вручили найвищу відзнаку української громади",
-    "text": "Конгрес українців Канади нагородив медаллю Тараса Шевченка колишнього сенатора Стенлі Кутчера за вагомий внесок у державну службу та підтримку України й української громади.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4189288-kanadskomu-ekssenatoru-vrucili-najvisu-vidznaku-ukrainskoi-gromadi.html",
     "image": ""
   }
 ]
