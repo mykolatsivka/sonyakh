@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-c1a5cecc5d0b",
+    "topic": "sport",
+    "date": "2026-12-02",
+    "title": "Баскетбол: Максим Кличко зіграв свій найкраший матч в NCAA",
+    "text": "Два українських баскетболісти зіграли цієї ночі за свої клуби у чемпіонаті північноамериканської Національної асоціації студентського спорту (NCAA).",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190735-basketbol-maksim-klicko-zigrav-svij-najkrasij-matc-v-ncaa.html",
+    "image": ""
+  },
+  {
     "id": "n-2fdff537c371",
     "topic": "rebuild",
     "date": "2026-12-01",
@@ -587,16 +597,6 @@
     "text": "У Києві у Національній опереті України відбулася урочиста прем’єра сімейної комедії Валентина Шпакова \"Скажене Різдво\" - четвертого фільму однієї з найуспішніших українських…",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4189187-simejna-komedia-skazene-rizdvo-vijsla-u-prokat-premera-vidbulasa-u-nacionalnij-opereti.html",
-    "image": ""
-  },
-  {
-    "id": "n-85840e53c42e",
-    "topic": "sport",
-    "date": "2026-11-27",
-    "title": "Відома дата проведення зимових Юнацьких Олімпійських ігор-2028",
-    "text": "Визначено дату проведення зимових Юнацьких Олімпійських ігор 2028 року в альпійських регіонах Італії Доломітах та Вальтелліні.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189189-vidoma-data-provedenna-zimovih-unackih-olimpijskih-igor2028.html",
     "image": ""
   }
 ]
