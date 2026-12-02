@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-492aea1031dc",
+    "topic": "sport",
+    "date": "2026-12-02",
+    "title": "Вероніка Подрез виграла на старті турніру WTA 125 у Франції",
+    "text": "Українська тенісистка Вероніка Подрез здобула перемогу у поєдинку першого кола змагань WTA 125 у французькому місті Анже із призовим фондом $115,000.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190844-veronika-podrez-vigrala-na-starti-turniru-wta-125-u-francii.html",
+    "image": ""
+  },
+  {
+    "id": "n-9e61bf07bc4d",
+    "topic": "science",
+    "date": "2026-12-02",
+    "title": "Львівська школярка увійшла до фіналу програми «Для дівчат у науці»",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/for_girls_in_science_lvivska_desyatiklasnitsya_prezentuvala_peretvoryuvach_morskih_hvil_n1651363",
+    "image": ""
+  },
+  {
+    "id": "n-bee3a7bfab1e",
+    "topic": "science",
+    "date": "2026-12-02",
+    "title": "Асоціація тенісистів-професіоналів назвала номінантів на нагороди за підсумками року",
+    "text": "Асоціація тенісистів-професіоналів (АТР) представила список претендентів на індивідуальні нагороди за підсумками сезону-2026.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190830-asociacia-tenisistivprofesionaliv-nazvala-nominantiv-na-nagorodi-za-pidsumkami-roku.html",
+    "image": ""
+  },
+  {
     "id": "n-f53b2238a565",
     "topic": "sport",
     "date": "2026-12-02",
@@ -567,36 +597,6 @@
     "text": "Конгрес українців Канади нагородив медаллю Тараса Шевченка колишнього сенатора Стенлі Кутчера за вагомий внесок у державну службу та підтримку України й української громади.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4189288-kanadskomu-ekssenatoru-vrucili-najvisu-vidznaku-ukrainskoi-gromadi.html",
-    "image": ""
-  },
-  {
-    "id": "n-f7a9774ea6f1",
-    "topic": "sport",
-    "date": "2026-11-27",
-    "title": "Волейбол: Плотницький став MVP матчу 10-го туру чемпіонату Італії",
-    "text": "Волейболісти Олег Плотницький і Максим Тонконог зійшлися в українському дербі у 10-у турі італійської Суперліги.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189293-volejbol-plotnickij-stav-mvp-matcu-10go-turu-cempionatu-italii.html",
-    "image": ""
-  },
-  {
-    "id": "n-70473c98eaa5",
-    "topic": "science",
-    "date": "2026-11-27",
-    "title": "Миколаївська обласна бібліотека підготувала сім випусків аудіозаписів у межах проєкту «Книги без бар’єрів»",
-    "text": "Миколаївська обласна універсальна наукова бібліотека підготувала сім випусків аудіозаписів в межах проєкту \"Книги без бар’єрів: аудіобібліотека для людей з порушеннями зору\".",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4189273-mikolaivska-oblasna-biblioteka-pidgotuvala-sim-vipuskiv-audiozapisiv-u-mezah-proektu-knigi-bez-bareriv.html",
-    "image": ""
-  },
-  {
-    "id": "n-9305f06c3f57",
-    "topic": "science",
-    "date": "2026-11-27",
-    "title": "Шкільні бібліотеки отримають 100 млн грн на поповнення фондів",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/shkilni_biblioteki_otrimayut_100_mln_grn_na_popovnennya_fondiv_n1651097",
     "image": ""
   }
 ]
