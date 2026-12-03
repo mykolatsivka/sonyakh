@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-8b58d644e0f0",
+    "topic": "sport",
+    "date": "2026-12-03",
+    "title": "ВК «Епіцентр-Подоляни» розгромив хорватський HAOK Mladost у матчі MEVZA",
+    "text": "Чемпіон України «Епіцентр-Подоляни» здобув другу перемогу поспіль у Середньоєвропейській волейбольній лізі (MEVZA).",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4191356-vk-epicentrpodolani-rozgromiv-horvatskij-haok-mladost-u-matc-cempionatu-mevza.html",
+    "image": ""
+  },
+  {
+    "id": "n-5fe418118343",
+    "topic": "animals",
+    "date": "2026-12-03",
+    "title": "Птахи, кажани і вітротурбіни: на Закарпатті науковці проводять екологічний моніторинг",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/ptahi_kazhani_i_vitroturbini_na_zakarpatti_naukovtsi_provodyat_ekologichniy_monitoring_n1651463",
+    "image": ""
+  },
+  {
     "id": "n-5bdf11f52f71",
     "topic": "rebuild",
     "date": "2026-12-03",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4189701-na-mikolaivsini-vidkrili-persij-prostir-turboti-pro-veteraniv.html",
-    "image": ""
-  },
-  {
-    "id": "n-8387fc996b9a",
-    "topic": "animals",
-    "date": "2026-11-28",
-    "title": "Дельфіни, які підтримують дружні зв’язки, можуть жити довше: що зʼясували вчені",
-    "text": "На тривалість життя дельфінів впливає не лише кількість друзів.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/ecology/delfini-dovgozhiteli-mayut-odnu-spilnu-risu-shcho-pomitili-naukovci-13574448.html",
-    "image": ""
-  },
-  {
-    "id": "n-4f3edba04bf3",
-    "topic": "science",
-    "date": "2026-11-28",
-    "title": "Понад 45% поляків виступають за зміну прем’єра, якщо коаліція збереже владу",
-    "text": "",
-    "source": "Українська правда",
-    "sourceUrl": "https://www.pravda.com.ua/news/2026/11/28/8065151/",
     "image": ""
   }
 ]
