@@ -1,5 +1,55 @@
 [
   {
+    "id": "n-5bdf11f52f71",
+    "topic": "rebuild",
+    "date": "2026-12-03",
+    "title": "Деякі існують лише в одному екземплярі: у Східній Африці відкрили нові види тварин та рослин",
+    "text": "За оцінками природоохоронних експертів, біорізноманіття там значно багатше, ніж вважалося раніше.",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/ecology/u-shidniy-africi-znayshli-940-novih-vidiv-poki-jihni-prirodni-seredovishcha-znikayut-13579500.html",
+    "image": ""
+  },
+  {
+    "id": "n-4251bf93eec0",
+    "topic": "sport",
+    "date": "2026-12-03",
+    "title": "НОК назвав найкращих українських спортсменів листопада",
+    "text": "Представник кульової стрільби Павло Коростильов та дзюдоїст Хазар Гейдаров стали найкращими вітчизняними спортсменами листопада за версією Національного олімпійського комітету…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4191322-nok-nazvav-najkrasih-ukrainskih-sportsmeniv-listopada.html",
+    "image": ""
+  },
+  {
+    "id": "n-8c542512dc13",
+    "topic": "sport",
+    "date": "2026-12-03",
+    "title": "Олександр Свіщов – майбутнє водного поло формується на юнацьких чемпіонатах",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/oleksandr_svishhov_maybutnye_vodnogo_polo_formuyetsya_na_yunatskih_chempionatah_n1651459",
+    "image": ""
+  },
+  {
+    "id": "n-8e4819c83a94",
+    "topic": "science",
+    "date": "2026-12-03",
+    "title": "Музей у Римі підтвердив авторство Караваджо на одеському полотні «Взяття Христа під варту»",
+    "text": "Римський музей у палаццо Барберіні підписав картину \"Взяття Христа під варту\" з фондів Одеського музею західного і східного мистецтва ім’ям Мікеланджело Мерізі да Караваджо.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4191338-muzej-u-rimi-pidtverdiv-avtorstvo-karavadzo-na-odeskomu-polotni-vzatta-hrista-pid-vartu.html",
+    "image": ""
+  },
+  {
+    "id": "n-c7a45d728237",
+    "topic": "people",
+    "date": "2026-12-03",
+    "title": "Різдвяний адвент-календар у Мій Київстар: 25 днів подарунків та сюрпризів",
+    "text": "З 1 до 25 грудня у застосунку Мій Київстар діятиме різдвяний адвент-календар.",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/society/rizdvyaniy-advent-kalendar-u-miy-kijivstar-25-dniv-podarunkiv-ta-syurpriziv-13579158.html",
+    "image": ""
+  },
+  {
     "id": "n-2a90d3b42008",
     "topic": "sport",
     "date": "2026-12-03",
@@ -547,56 +597,6 @@
     "text": "",
     "source": "Українська правда",
     "sourceUrl": "https://www.pravda.com.ua/news/2026/11/28/8065151/",
-    "image": ""
-  },
-  {
-    "id": "n-771a691e5663",
-    "topic": "sport",
-    "date": "2026-11-28",
-    "title": "Баскетбол. \"Дніпро\" розгромив \"Хмельницький\", БК \"Запоріжжя\" здолав \"Говерлу\"",
-    "text": "У баскетбольній Суперлізі України відбулися чергові поєдинки регулярного чемпіонату.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189631-basketbol-dnipro-rozgromiv-hmelnickij-bk-zaporizza-zdolav-goverlu.html",
-    "image": ""
-  },
-  {
-    "id": "n-8d082ee968c3",
-    "topic": "science",
-    "date": "2026-11-28",
-    "title": "В Україні розробили чіткі критерії для демобілізації: систему запропонують уряду",
-    "text": "Система враховує не просто тривалість служби, а й умови, в яких служив громадянин.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/society/demobilizaciya-v-ukrajini-viyskova-ombudsmenka-zaproponuvala-chitki-kriteriji-13574382.html",
-    "image": ""
-  },
-  {
-    "id": "n-21cd9db52e80",
-    "topic": "science",
-    "date": "2026-11-28",
-    "title": "Запис опери «Креонт» Бортнянського номінували на міжнародну премію ICMA",
-    "text": "Запис опери «Креонт» українського композитора Дмитра Бортнянського увійшов до списку номінантів Міжнародної премії класичної музики (ICMA) 2027 року в категорії Premiere…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4189578-zapis-operi-kreont-bortnanskogo-nominuvali-na-miznarodnu-premiu-icma.html",
-    "image": ""
-  },
-  {
-    "id": "n-a99c58a5e71a",
-    "topic": "science",
-    "date": "2026-11-28",
-    "title": "У Полтаві відбулася прем’єра сольного мистецького проєкту «Голгофа. Усвідомлення»",
-    "text": "У Полтавській обласній філармонії відбулася прем’єра сольного проєкту «Голгофа.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4189550-u-poltavi-vidbulasa-premera-solnogo-misteckogo-proektu-golgofa-usvidomlenna.html",
-    "image": ""
-  },
-  {
-    "id": "n-34fc082af844",
-    "topic": "sport",
-    "date": "2026-11-28",
-    "title": "Меценат Василь Костюк профінансував видання нової монографії про художника Івана Труша",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/metsenat_vasil_kostyuk_profinansuvav_vidannya_novoyi_monografiyi_pro_hudozhnika_ivana_trusha_n1651135",
     "image": ""
   }
 ]
