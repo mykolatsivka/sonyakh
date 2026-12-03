@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-03T21:40:37.360Z",
+ "updatedAt": "2026-12-03T21:50:16.386Z",
  "regions": {
   "dnipro": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "03.12.2026 22:15",
    "days": [
     {
@@ -618,15 +618,13 @@
      }
     }
    ],
-   "updatedAt": "2026-12-03T20:43:52.169Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-03T21:50:16.386Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-03T21:13:14.400Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-03T21:50:16.386Z"
   },
   "zhytomyr": {
    "status": "ok",
@@ -3186,7 +3184,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "03.12.2026 21:23",
+   "sourceUpdated": "03.12.2026 23:44",
    "days": [
     {
      "date": "2026-12-03",
@@ -3619,6 +3617,21 @@
       ],
       "1.2": [
        {
+        "from": 120,
+        "to": 150,
+        "type": "maybe"
+       },
+       {
+        "from": 150,
+        "to": 300,
+        "type": "off"
+       },
+       {
+        "from": 300,
+        "to": 330,
+        "type": "maybe"
+       },
+       {
         "from": 750,
         "to": 780,
         "type": "maybe"
@@ -3689,7 +3702,12 @@
       "2.2": [
        {
         "from": 0,
-        "to": 30,
+        "to": 90,
+        "type": "off"
+       },
+       {
+        "from": 90,
+        "to": 120,
         "type": "maybe"
        },
        {
@@ -3891,7 +3909,12 @@
       "5.2": [
        {
         "from": 0,
-        "to": 30,
+        "to": 90,
+        "type": "off"
+       },
+       {
+        "from": 90,
+        "to": 120,
         "type": "maybe"
        },
        {
@@ -3926,6 +3949,21 @@
        }
       ],
       "6.1": [
+       {
+        "from": 120,
+        "to": 150,
+        "type": "maybe"
+       },
+       {
+        "from": 150,
+        "to": 300,
+        "type": "off"
+       },
+       {
+        "from": 300,
+        "to": 330,
+        "type": "maybe"
+       },
        {
         "from": 540,
         "to": 570,
@@ -3987,7 +4025,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-03T19:26:05.627Z"
+   "updatedAt": "2026-12-03T21:50:16.386Z"
   },
   "odesa": {
    "status": "ok",
