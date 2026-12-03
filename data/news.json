@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-37b2ed714b8c",
+    "topic": "science",
+    "date": "2026-12-03",
+    "title": "У Миколаєві відкрили виставку, присвячену Острозькій Біблії",
+    "text": "У Миколаєві відкрилася виставка «Музей Острозької Біблії: доторкнись до славетної історії поколінь».",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4191438-u-mikolaevi-vidkrili-vistavku-prisvacenu-ostrozkij-biblii.html",
+    "image": ""
+  },
+  {
+    "id": "n-f212ce22c46c",
+    "topic": "rebuild",
+    "date": "2026-12-03",
+    "title": "Прикрашають метро парки і сквер: Харків готується до новорічних свят",
+    "text": "У Харкові встановлюють новорічні прикраси на станціях метрополітену та в парках і скверах.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4191460-prikrasaut-metro-parki-i-skver-harkiv-gotuetsa-do-novoricnih-svat.html",
+    "image": ""
+  },
+  {
+    "id": "n-a747c82f27a9",
+    "topic": "rebuild",
+    "date": "2026-12-03",
+    "title": "У Львові урочисто відкрили вулицю Родини Калинців (фото)",
+    "text": "У Львові урочисто відкрили вулицю Родини Калинців",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/u_lvovi_urochisto_vidkrili_vulitsyu_rodini_kalintsiv_n1651501",
+    "image": ""
+  },
+  {
     "id": "n-941f7cc2c13c",
     "topic": "rebuild",
     "date": "2026-12-03",
@@ -567,36 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/karpati_vryatuvali_match_proti_polissya_zavdyaki_piznomu_avtogolu_n1651184",
-    "image": ""
-  },
-  {
-    "id": "n-c7c5e205ad60",
-    "topic": "sport",
-    "date": "2026-11-29",
-    "title": "«Кривбас» здолав у «Верес», перервавши безвиграшну серію у футбольній Прем'єр-лізі",
-    "text": "У чемпіонаті України з футболу серед команд Прем'єр-ліги (УПЛ) відбувся черговий поєдинок 14-го туру.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189827-krivbas-zdolav-u-veres-perervavsi-bezvigrasnu-seriu-u-futbolnij-premerlizi.html",
-    "image": ""
-  },
-  {
-    "id": "n-e1422971d918",
-    "topic": "sport",
-    "date": "2026-11-29",
-    "title": "«Кременчук» переграв «Богуславських Шершнів» у чемпіонаті України з хокею",
-    "text": "Триває чемпіонат України з хокею сезону-2026/27.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189816-kremencuk-peregrav-boguslavskih-sersniv-u-cempionati-ukraini-z-hokeu.html",
-    "image": ""
-  },
-  {
-    "id": "n-4105f6ea8f58",
-    "topic": "animals",
-    "date": "2026-11-29",
-    "title": "Цей птах може не приземлятися 10 місяців поспіль: він навіть спить просто в небі",
-    "text": "Серпокрильці проводять у повітрі понад 99% часу поза сезоном гніздування.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/ecology/serpokrilec-litaye-300-dniv-bez-posadki-y-rozganyayetsya-do-110-km-god-shcho-vidomo-pro-ptaha-13574766.html",
     "image": ""
   }
 ]
