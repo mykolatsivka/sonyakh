@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-941f7cc2c13c",
+    "topic": "rebuild",
+    "date": "2026-12-03",
+    "title": "У Києві відновила роботу станція метро «Героїв Дніпра»",
+    "text": "У Києві станція метро \"Героїв Дніпра\" відновила роботу для пасажирських перевезень у звичайному режимі.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4191436-u-kievi-vidnovila-robotu-stancia-metro-geroiv-dnipra.html",
+    "image": ""
+  },
+  {
     "id": "n-25a223a581eb",
     "topic": "science",
     "date": "2026-12-03",
@@ -587,16 +597,6 @@
     "text": "Серпокрильці проводять у повітрі понад 99% часу поза сезоном гніздування.",
     "source": "УНІАН",
     "sourceUrl": "https://www.unian.ua/ecology/serpokrilec-litaye-300-dniv-bez-posadki-y-rozganyayetsya-do-110-km-god-shcho-vidomo-pro-ptaha-13574766.html",
-    "image": ""
-  },
-  {
-    "id": "n-deecf01f994b",
-    "topic": "people",
-    "date": "2026-11-29",
-    "title": "Українські полярники показали тюленятко, яке народилось поблизу станції «Вернадського»",
-    "text": "Українські полярники показали одне з дитинчат тюленя Ведделла, яке народилось цього року поблизу станції «Вернадського».",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4189776-ukrainski-polarniki-pokazali-tulenatko-ake-narodilos-poblizu-stancii-vernadskogo.html",
     "image": ""
   }
 ]
