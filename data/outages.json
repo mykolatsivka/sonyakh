@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T21:27:27.231Z",
+ "updatedAt": "2026-12-03T21:40:37.360Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -630,7 +630,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "03.12.2026 23:00",
+   "sourceUpdated": "03.12.2026 23:30",
    "days": [
     {
      "date": "2026-12-03",
@@ -787,7 +787,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-03T21:13:14.400Z"
+   "updatedAt": "2026-12-03T21:40:37.360Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -797,7 +797,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "03.12.2026 22:45",
    "days": [
     {
@@ -2626,11 +2626,10 @@
      }
     }
    ],
-   "updatedAt": "2026-12-03T20:55:07.047Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-03T21:40:37.360Z"
   },
   "kyiv": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "03.12.2026 22:29",
    "days": [
     {
@@ -3022,8 +3021,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-03T20:43:52.169Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-03T21:40:37.360Z"
   },
   "lviv": {
    "status": "ok",
@@ -3992,7 +3990,7 @@
    "updatedAt": "2026-12-03T19:26:05.627Z"
   },
   "odesa": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "03.12.2026 21:22",
    "days": [
     {
@@ -4289,12 +4287,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-03T19:26:05.627Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-03T21:40:37.360Z"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "03.12.2026 23:00",
+   "sourceUpdated": "03.12.2026 23:30",
    "days": [
     {
      "date": "2026-12-03",
@@ -4475,7 +4472,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-03T21:13:14.400Z"
+   "updatedAt": "2026-12-03T21:40:37.360Z"
   },
   "chernivtsi": {
    "days": [],
