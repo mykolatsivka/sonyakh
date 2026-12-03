@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-97a927b2b4d6",
+    "topic": "science",
+    "date": "2026-12-03",
+    "title": "АРМА не оскаржило продаж 460 га землі на Боржаві повʼязаним із Льовочкіним компаніям",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/arma_ne_oskarzhilo_prodazh_460_ga_zemli_na_borzhavi_povyazanim_iz_lovochkinim_kompaniyam_n1651429",
+    "image": ""
+  },
+  {
+    "id": "n-fd2a08092e85",
+    "topic": "sport",
+    "date": "2026-12-03",
+    "title": "Рекордні гонорари: скільки Джошуа і Фʼюрі зароблять за бій",
+    "text": "Для обох боксерів це будуть найбільші виплати за всю кар'єру, а підготовка до довгоочікуваного поєдинку ледь не зірвалася наприкінці листопада.",
+    "source": "УНІАН",
+    "sourceUrl": "https://sport.unian.ua/rekordni-groshi-za-odin-biy-dzhoshua-ta-f-yuri-rozdilyat-shaleniy-gonorar-13579065.html",
+    "image": ""
+  },
+  {
     "id": "n-e7d63179c858",
     "topic": "science",
     "date": "2026-12-03",
@@ -577,26 +597,6 @@
     "text": "Український тенісист Олександр Овчаренко (№626 ATP) вийшов у свій перший у кар'єрі фінал змагань ATP Challenger.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189540-ukrainskij-tenisist-ovcarenko-u-finali-zmagan-atp-challenger.html",
-    "image": ""
-  },
-  {
-    "id": "n-950c37fb9261",
-    "topic": "sport",
-    "date": "2026-11-28",
-    "title": "Баскетбол: Михайлюк набрав 18 очок в НБА, Лохманчук яскраво діяв в NCAA",
-    "text": "Захисник національної збірної України Святослав Михайлюк результативно зіграв за \"Юту\" у матчі з \"Денвером\" у чемпіонаті північноамериканської Національної баскетбольної…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189506-basketbol-mihajluk-nabrav-18-ocok-v-nba-lohmancuk-askravo-diav-v-ncaa.html",
-    "image": ""
-  },
-  {
-    "id": "n-96f4bbfb8021",
-    "topic": "sport",
-    "date": "2026-11-28",
-    "title": "Кубок світу з біатлону. В Контіолахті пройдуть перші змішані естафети сезону",
-    "text": "У фінському Контіолахті у третій змагальний день першого етапу Кубка світу-2026/27 з біатлону у суботу, 28 листопада, відбудуться перші у сезоні змішані естафети.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4189442-kubok-svitu-z-biatlonu-kontiolahti-prijmae-persi-zmisani-estafeti-sezonu.html",
     "image": ""
   }
 ]
