@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T09:37:08.482Z",
+ "updatedAt": "2026-12-04T09:49:44.284Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -325,11 +325,10 @@
    "updatedAt": "2026-12-04T09:13:32.631Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-04T09:26:35.271Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-04T09:49:44.284Z"
   },
   "zhytomyr": {
    "status": "ok",
@@ -500,7 +499,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "03.12.2026 22:45",
    "days": [
     {
@@ -1404,8 +1403,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T09:13:32.631Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-04T09:49:44.284Z"
   },
   "kyiv": {
    "status": "ok",
@@ -1683,7 +1681,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "04.12.2026 08:03",
+   "sourceUpdated": "04.12.2026 11:41",
    "days": [
     {
      "date": "2026-12-04",
@@ -1728,11 +1726,11 @@
        },
        {
         "from": 750,
-        "to": 780,
+        "to": 990,
         "type": "maybe"
        },
        {
-        "from": 780,
+        "from": 990,
         "to": 1140,
         "type": "off"
        },
@@ -1930,16 +1928,6 @@
       "4.2": [
        {
         "from": 750,
-        "to": 780,
-        "type": "maybe"
-       },
-       {
-        "from": 780,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
         "to": 960,
         "type": "maybe"
        },
@@ -1977,11 +1965,11 @@
        },
        {
         "from": 750,
-        "to": 780,
+        "to": 990,
         "type": "maybe"
        },
        {
-        "from": 780,
+        "from": 990,
         "to": 1140,
         "type": "off"
        },
@@ -2090,7 +2078,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T06:19:42.863Z"
+   "updatedAt": "2026-12-04T09:49:44.284Z"
   },
   "odesa": {
    "status": "ok",
