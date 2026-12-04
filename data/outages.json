@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-04T15:11:36.408Z",
+ "updatedAt": "2026-12-04T15:22:52.326Z",
  "regions": {
   "dnipro": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "04.12.2026 10:30",
    "days": [
     {
@@ -322,8 +322,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T14:24:28.833Z",
-   "error": "fetch failed"
+   "updatedAt": "2026-12-04T15:22:52.326Z"
   },
   "donetsk": {
    "status": "stale",
@@ -501,7 +500,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "03.12.2026 22:45",
    "days": [
     {
@@ -1405,12 +1404,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T14:24:28.833Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-04T15:22:52.326Z"
   },
   "kyiv": {
-   "status": "stale",
-   "sourceUpdated": "04.12.2026 12:48",
+   "status": "ok",
+   "sourceUpdated": "04.12.2026 16:39",
    "days": [
     {
      "date": "2026-12-04",
@@ -1427,7 +1425,7 @@
         "type": "off"
        },
        {
-        "from": 1050,
+        "from": 1140,
         "to": 1320,
         "type": "off"
        }
@@ -1478,7 +1476,7 @@
         "type": "off"
        },
        {
-        "from": 1020,
+        "from": 1050,
         "to": 1350,
         "type": "off"
        }
@@ -1602,68 +1600,13 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T14:24:28.833Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-04T15:22:52.326Z"
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": "15:42 04.12.2026",
-   "days": [
-    {
-     "date": "2026-12-04",
-     "groups": {
-      "1.1": [],
-      "1.2": [],
-      "2.1": [
-       {
-        "from": 1050,
-        "to": 1260,
-        "type": "off"
-       }
-      ],
-      "2.2": [],
-      "3.1": [
-       {
-        "from": 540,
-        "to": 630,
-        "type": "off"
-       }
-      ],
-      "3.2": [],
-      "4.1": [],
-      "4.2": [
-       {
-        "from": 1050,
-        "to": 1260,
-        "type": "off"
-       }
-      ],
-      "5.1": [],
-      "5.2": [
-       {
-        "from": 540,
-        "to": 630,
-        "type": "off"
-       }
-      ],
-      "6.1": [
-       {
-        "from": 1050,
-        "to": 1260,
-        "type": "off"
-       }
-      ],
-      "6.2": [
-       {
-        "from": 540,
-        "to": 630,
-        "type": "off"
-       }
-      ]
-     }
-    }
-   ],
-   "updatedAt": "2026-12-04T13:49:51.683Z"
+   "sourceUpdated": null,
+   "days": [],
+   "updatedAt": "2026-12-04T15:22:52.326Z"
   },
   "mykolaiv": {
    "status": "ok",
