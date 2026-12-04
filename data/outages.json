@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-04T16:25:38.461Z",
+ "updatedAt": "2026-12-04T16:36:28.426Z",
  "regions": {
   "dnipro": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "04.12.2026 10:30",
    "days": [
     {
@@ -322,17 +322,19 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T15:22:52.326Z"
+   "updatedAt": "2026-12-04T15:22:52.326Z",
+   "error": "fetch failed"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-04T16:25:38.461Z"
+   "updatedAt": "2026-12-04T16:25:38.461Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "04.12.2026 18:00",
+   "sourceUpdated": "04.12.2026 18:30",
    "days": [
     {
      "date": "2026-12-04",
@@ -489,7 +491,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T16:13:24.386Z"
+   "updatedAt": "2026-12-04T16:36:28.426Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -499,7 +501,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "03.12.2026 22:45",
    "days": [
     {
@@ -1403,10 +1405,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T16:13:24.386Z"
+   "updatedAt": "2026-12-04T16:13:24.386Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "04.12.2026 16:39",
    "days": [
     {
@@ -1599,7 +1602,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T15:49:54.430Z"
+   "updatedAt": "2026-12-04T15:49:54.430Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
@@ -2079,7 +2083,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "04.12.2026 18:00",
+   "sourceUpdated": "04.12.2026 18:30",
    "days": [
     {
      "date": "2026-12-04",
@@ -2171,7 +2175,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-04T16:13:24.386Z"
+   "updatedAt": "2026-12-04T16:36:28.426Z"
   },
   "chernivtsi": {
    "days": [],
