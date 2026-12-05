@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-7a494baece10",
+    "topic": "sport",
+    "date": "2026-12-05",
+    "title": "Баскетбол: американець Лавдей - автор рекордів Суперліги України за підбираннями",
+    "text": "Американський легіонер \"Хмельницького\" Закарі Лавдей провів черговий видатний поєдинок в українській баскетбольній Суперлізі.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4191953-basketbol-amerikanec-lavdej-avtor-rekordiv-superligi-ukraini-za-pidbirannami.html",
+    "image": ""
+  },
+  {
+    "id": "n-3930d864f722",
+    "topic": "people",
+    "date": "2026-12-05",
+    "title": "Що покласти під ялинку дитині: добірка цікавих подарунків",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/shho_poklasti_pid_yalinku_ditini_dobirka_tsikavih_podarunkiv_n1651573",
+    "image": ""
+  },
+  {
     "id": "n-27aa2841f7a2",
     "topic": "sport",
     "date": "2026-12-05",
@@ -577,26 +597,6 @@
     "text": "Міністерство культури України, Національний заповідник «Києво-Печерська лавра» та ЮНЕСКО уклали меморандум про співпрацю, спрямований на збереження Успенського собору та Церкви…",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4190413-uspenskij-sobor-i-cerkvu-vsih-svatih-u-lavri-pidgotuut-do-restavracii-za-pidtrimki-unesko.html",
-    "image": ""
-  },
-  {
-    "id": "n-8f901961fba9",
-    "topic": "rebuild",
-    "date": "2026-12-01",
-    "title": "У Мельбурні відкрили першу українську вуличну бібліотеку",
-    "text": "У Мельбурні з ініціативи голови Союзу українок Вікторії Наталії Пошивайло-Таулер та за підтримки відділу Союзу українок «Мальви» відкрили першу українську вуличну бібліотеку —…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4190427-u-melburni-vidkrili-persu-ukrainsku-vulicnu-biblioteku.html",
-    "image": ""
-  },
-  {
-    "id": "n-8f2631e15e0f",
-    "topic": "science",
-    "date": "2026-12-01",
-    "title": "У Чорткові для подальшої реставрації створили 3D-копію оборонної синагоги XVIII ст.",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/u_chortkovi_otsifruvali_unikalnu_pamyatku_xviii_st_budivlyu_staroyi_sinagogi_n1651284",
     "image": ""
   }
 ]
