@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T16:11:24.085Z",
+ "updatedAt": "2026-12-05T16:21:40.024Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -325,10 +325,11 @@
    "updatedAt": "2026-12-05T15:10:08.278Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-05T16:11:24.085Z"
+   "updatedAt": "2026-12-05T16:11:24.085Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
@@ -499,7 +500,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "05.12.2026 09:59",
    "days": [
     {
@@ -1403,7 +1404,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-05T15:10:08.278Z"
+   "updatedAt": "2026-12-05T15:10:08.278Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
    "status": "ok",
@@ -1583,9 +1585,51 @@
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": null,
-   "days": [],
-   "updatedAt": "2026-12-05T15:10:08.278Z"
+   "sourceUpdated": "18:13 05.12.2026",
+   "days": [
+    {
+     "date": "2026-12-05",
+     "groups": {
+      "1.1": [],
+      "1.2": [],
+      "2.1": [
+       {
+        "from": 750,
+        "to": 930,
+        "type": "off"
+       }
+      ],
+      "2.2": [
+       {
+        "from": 930,
+        "to": 1110,
+        "type": "off"
+       }
+      ],
+      "3.1": [],
+      "3.2": [],
+      "4.1": [],
+      "4.2": [
+       {
+        "from": 930,
+        "to": 1110,
+        "type": "off"
+       }
+      ],
+      "5.1": [],
+      "5.2": [],
+      "6.1": [
+       {
+        "from": 750,
+        "to": 930,
+        "type": "off"
+       }
+      ],
+      "6.2": []
+     }
+    }
+   ],
+   "updatedAt": "2026-12-05T16:21:40.024Z"
   },
   "mykolaiv": {
    "status": "ok",
@@ -1839,7 +1883,7 @@
    "updatedAt": "2026-12-05T13:36:03.162Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "05.12.2026 15:33",
    "days": [
     {
@@ -1962,7 +2006,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-05T13:49:36.707Z"
+   "updatedAt": "2026-12-05T13:49:36.707Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
