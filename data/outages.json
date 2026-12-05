@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:35:43.371Z",
+ "updatedAt": "2026-12-05T11:49:43.985Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -323,7 +323,7 @@
     }
    ],
    "updatedAt": "2026-12-05T11:20:20.960Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "error": "fetch failed"
   },
   "donetsk": {
    "status": "stale",
@@ -501,7 +501,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "05.12.2026 09:59",
    "days": [
     {
@@ -1405,10 +1405,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-05T11:20:20.960Z"
+   "updatedAt": "2026-12-05T11:20:20.960Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "05.12.2026 13:28",
    "days": [
     {
@@ -1581,7 +1582,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-05T11:35:43.371Z"
+   "updatedAt": "2026-12-05T11:35:43.371Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
