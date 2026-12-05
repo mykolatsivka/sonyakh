@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-08f87bb0ed35",
+    "topic": "sport",
+    "date": "2026-12-05",
+    "title": "Футзалісти київського клубу «ХІТ» завершили виступи у Лізі чемпіонів УЄФА",
+    "text": "Чемпіон України з футзалу «ХІТ» провів другий матч 1/8 фіналу Ліги чемпіонів УЄФА проти італійського клубу «L84 Торіно».",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4191962-futzalisti-kiivskogo-klubu-hit-zaversili-vistupi-u-lizi-cempioniv-uefa.html",
+    "image": ""
+  },
+  {
     "id": "n-7a494baece10",
     "topic": "sport",
     "date": "2026-12-05",
@@ -587,16 +597,6 @@
     "text": "Суспільне Мовлення припинило співпрацю з працівником, який передав сторонній особі записи кількох виступів артистів під час закритих прослуховувань учасників лонглиста…",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4190446-suspilne-zvilnilo-pracivnika-cerez-vitik-zapisiv-prosluhovuvanna-nacvidboru-na-evrobacenna.html",
-    "image": ""
-  },
-  {
-    "id": "n-3a93fd1ee2c4",
-    "topic": "science",
-    "date": "2026-12-01",
-    "title": "Успенський собор і Церкву Всіх Святих у Лаврі підготують до реставрації за підтримки ЮНЕСКО",
-    "text": "Міністерство культури України, Національний заповідник «Києво-Печерська лавра» та ЮНЕСКО уклали меморандум про співпрацю, спрямований на збереження Успенського собору та Церкви…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4190413-uspenskij-sobor-i-cerkvu-vsih-svatih-u-lavri-pidgotuut-do-restavracii-za-pidtrimki-unesko.html",
     "image": ""
   }
 ]
