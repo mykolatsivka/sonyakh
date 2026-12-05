@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-d51954041c2c",
+    "topic": "sport",
+    "date": "2026-12-05",
+    "title": "«Полісся» розгромило «Епіцентр» й очолило футбольну Прем'єр-лігу",
+    "text": "У чемпіонаті України з футболу серед команд Прем'єр-ліги (УПЛ) відбувся черговий поєдинок 15-го туру.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192081-polissa-rozgromilo-epicentr-j-ocolilo-futbolnu-premerligu.html",
+    "image": ""
+  },
+  {
     "id": "n-996a313087b8",
     "topic": "sport",
     "date": "2026-12-05",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190508-u-zitomiri-vidkrilasa-rezidencia-svatogo-mikolaa.html",
-    "image": ""
-  },
-  {
-    "id": "n-c00a00bc285b",
-    "topic": "people",
-    "date": "2026-12-01",
-    "title": "Закарпатський народний хор вирушає в благодійний різдвяний тур сімома країнами Європи",
-    "text": "Національний заслужений академічний Закарпатський народний хор 3 грудня розпочинає масштабний благодійний тур «Різдво Єднання» - протягом двох тижнів колектив виступатиме в…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4190513-zakarpatskij-narodnij-hor-virusae-v-blagodijnij-rizdvanij-tur-simoma-krainami-evropi.html",
     "image": ""
   }
 ]
