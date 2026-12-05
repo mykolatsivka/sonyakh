@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-47c26b30eb8d",
+    "topic": "sport",
+    "date": "2026-12-05",
+    "title": "Український боксер Сіренко переміг у Ер-Ріяді ексчемпіона світу Мартіна",
+    "text": "Український боксер суперважкої ваги Владислав Сіренко здобув перемогу над ексчемпіоном світу за версією IBF Чарльзом Мартіном з США.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4191984-ukrainskij-bokser-sirenko-peremig-u-erriadi-ekscempiona-svitu-martina.html",
+    "image": ""
+  },
+  {
     "id": "n-08f87bb0ed35",
     "topic": "sport",
     "date": "2026-12-05",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/traditsiyu_svyatvechora_vnesli_do_vsesvitnoyi_spadshhini_yunesko_n1651313",
-    "image": ""
-  },
-  {
-    "id": "n-ece2c65bf37b",
-    "topic": "science",
-    "date": "2026-12-01",
-    "title": "Суспільне звільнило працівника через витік записів прослуховування Нацвідбору на Євробачення",
-    "text": "Суспільне Мовлення припинило співпрацю з працівником, який передав сторонній особі записи кількох виступів артистів під час закритих прослуховувань учасників лонглиста…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4190446-suspilne-zvilnilo-pracivnika-cerez-vitik-zapisiv-prosluhovuvanna-nacvidboru-na-evrobacenna.html",
     "image": ""
   }
 ]
