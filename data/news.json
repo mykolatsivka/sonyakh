@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-3090fecd1134",
+    "topic": "sport",
+    "date": "2026-12-06",
+    "title": "Молодіжна збірна України переграла хокеїстів Австрії на старті ЧС-2026 в Угорщині",
+    "text": "Молодіжна збірна України з хокею з вольової перемоги розпочала виступ на чемпіонаті світу U20 у Дивізіоні 1A, що проходить в Угорщині.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192317-molodizna-zbirna-ukraini-peregrala-hokeistiv-avstrii-na-starti-cs2026-v-ugorsini.html",
+    "image": ""
+  },
+  {
     "id": "n-b7828f188924",
     "topic": "sport",
     "date": "2026-12-06",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/na_lvivshhini_gotuyut_do_vidkrittya_10_molodizhnih_tsentriv_n1651342",
-    "image": ""
-  },
-  {
-    "id": "n-bbce3b69024a",
-    "topic": "science",
-    "date": "2026-12-01",
-    "title": "HBO назвав точний час прем’єри серіалу «Гаррі Поттер»",
-    "text": "Канал HBO оголосив дату й час прем’єри нового серіалу про Гаррі Поттера, а також графік виходу наступних епізодів.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4190641-hbo-nazvav-tocnij-cas-premeri-serialu-garri-potter.html",
     "image": ""
   }
 ]
