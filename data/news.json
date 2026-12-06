@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-b7828f188924",
+    "topic": "sport",
+    "date": "2026-12-06",
+    "title": "Анастасія Фірман виграла четвертий парний тенісний титул у сезоні",
+    "text": "Українка Анастасія Фірман стала переможницею парного турніру WTT (World Tennis Tour) W15 у португальському місті Лозада.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192210-anastasia-firman-vigrala-cetvertij-parnij-tenisnij-titul-u-sezoni.html",
+    "image": ""
+  },
+  {
+    "id": "n-6d569c30cbd1",
+    "topic": "sport",
+    "date": "2026-12-06",
+    "title": "Українець Володимир Якубенко виграв турніру WTT у Єгипті",
+    "text": "21-річний український тенісист Володимир Якубенко виступив у неділю у титульному матчі змагань World Tennis Tour (WTT) M15 у єгипетському місті Шарм-ель-Шейх.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192229-ukrainec-volodimir-akubenko-vigrav-turniru-wtt-u-egipti.html",
+    "image": ""
+  },
+  {
     "id": "n-826801368d07",
     "topic": "science",
     "date": "2026-12-06",
@@ -577,26 +597,6 @@
     "text": "Канал HBO оголосив дату й час прем’єри нового серіалу про Гаррі Поттера, а також графік виходу наступних епізодів.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4190641-hbo-nazvav-tocnij-cas-premeri-serialu-garri-potter.html",
-    "image": ""
-  },
-  {
-    "id": "n-0d4074fa4ec8",
-    "topic": "rebuild",
-    "date": "2026-12-01",
-    "title": "На лівому березі Києва відновили водопостачання",
-    "text": "Ситуацію з водопостачанням на лівому березі Києва вдалося стабілізувати.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190609-na-livomu-berezi-kieva-vidnovili-vodopostacanna.html",
-    "image": ""
-  },
-  {
-    "id": "n-88a5d0fd0a40",
-    "topic": "rebuild",
-    "date": "2026-12-01",
-    "title": "На Буковині після ремонту відновили рух 120-метровим мостом до Румунії",
-    "text": "На Буковині завершили поточний ремонт мосту через річку Прут на автошляху Т-26-07 Кіцмань - Сторожинець - Глибока - Опришени з під’їздом до пункту пропуску «Вадул-Сірет» у селі…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190611-na-bukovini-pisla-remontu-vidnovili-ruh-120metrovim-mostom-do-rumunii.html",
     "image": ""
   }
 ]
