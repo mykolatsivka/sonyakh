@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-75250072fd6b",
+    "topic": "sport",
+    "date": "2026-12-07",
+    "title": "Шульга зіграв проти Пустового у матчі чемпіонату Іспанії з баскетболу",
+    "text": "Двоє українських баскетболістів зіграли між собою у поєдинку регулярного чемпіонату Іспанії.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192449-sulga-zigrav-proti-pustovogo-u-matci-cempionatu-ispanii-z-basketbolu.html",
+    "image": ""
+  },
+  {
     "id": "n-8f71463399f0",
     "topic": "people",
     "date": "2026-12-07",
@@ -587,16 +597,6 @@
     "text": "Два українських баскетболісти зіграли цієї ночі за свої клуби у чемпіонаті північноамериканської Національної асоціації студентського спорту (NCAA).",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190735-basketbol-maksim-klicko-zigrav-svij-najkrasij-matc-v-ncaa.html",
-    "image": ""
-  },
-  {
-    "id": "n-2fdff537c371",
-    "topic": "rebuild",
-    "date": "2026-12-01",
-    "title": "Укрзалізниця запускає додаткові рейси між Черкасами й Золотоношею",
-    "text": "АТ «Укрзалізниця» з 2 грудня запускає 11 додаткових човникових рейсів між Черкасами та Золотоношею.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190672-ukrzaliznica-zapuskae-dodatkovi-rejsi-miz-cerkasami-j-zolotonoseu.html",
     "image": ""
   }
 ]
