@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-85fcf4c486c9",
+    "topic": "science",
+    "date": "2026-12-07",
+    "title": "У США оголосили номінантів на премію «Золотий глобус»",
+    "text": "У США оголосили номінантів на 84-ту кінопремію «Золотий глобус».",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4192714-u-ssa-ogolosili-nominantiv-na-premiu-zolotij-globus.html",
+    "image": ""
+  },
+  {
     "id": "n-dbb9dd52a921",
     "topic": "rebuild",
     "date": "2026-12-07",
@@ -587,16 +597,6 @@
     "text": "«Любов варта всього»: театр Курбаса готує прем’єру «Сойчиного крила» Івана Франка",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/lyubov_varta_vsogo_teatr_lesya_kurbasa_gotuye_premyeru_soychinogo_krila_n1651361",
-    "image": ""
-  },
-  {
-    "id": "n-106c4bb17f83",
-    "topic": "rebuild",
-    "date": "2026-12-02",
-    "title": "У Вінниці відкрилася фотовиставка «Повітряні Сили: Люди, які тримають небо»",
-    "text": "У Вінниці до Дня Збройних Сил України у холі міськради відкрилася фотовиставка «Повітряні Сили: Люди, які тримають небо».",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4190874-u-vinnici-vidkrilasa-fotovistavka-povitrani-sili-ludi-aki-trimaut-nebo.html",
     "image": ""
   }
 ]
