@@ -1,14 +1,19 @@
 {
- "updatedAt": "2026-12-07T07:37:40.853Z",
+ "updatedAt": "2026-12-07T07:49:31.164Z",
  "regions": {
   "dnipro": {
    "status": "ok",
-   "sourceUpdated": "06.12.2026 23:39",
+   "sourceUpdated": "07.12.2026 09:33",
    "days": [
     {
      "date": "2026-12-07",
      "groups": {
       "1.1": [
+       {
+        "from": 540,
+        "to": 570,
+        "type": "off"
+       },
        {
         "from": 600,
         "to": 990,
@@ -40,11 +45,6 @@
        },
        {
         "from": 420,
-        "to": 630,
-        "type": "off"
-       },
-       {
-        "from": 720,
         "to": 810,
         "type": "off"
        },
@@ -124,6 +124,11 @@
         "type": "off"
        },
        {
+        "from": 600,
+        "to": 630,
+        "type": "off"
+       },
+       {
         "from": 780,
         "to": 1170,
         "type": "off"
@@ -154,11 +159,6 @@
        },
        {
         "from": 420,
-        "to": 630,
-        "type": "off"
-       },
-       {
-        "from": 720,
         "to": 810,
         "type": "off"
        },
@@ -238,6 +238,11 @@
         "type": "off"
        },
        {
+        "from": 600,
+        "to": 630,
+        "type": "off"
+       },
+       {
         "from": 780,
         "to": 1170,
         "type": "off"
@@ -252,6 +257,11 @@
        {
         "from": 360,
         "to": 450,
+        "type": "off"
+       },
+       {
+        "from": 570,
+        "to": 630,
         "type": "off"
        },
        {
@@ -285,11 +295,6 @@
       "9.1": [
        {
         "from": 420,
-        "to": 630,
-        "type": "off"
-       },
-       {
-        "from": 720,
         "to": 810,
         "type": "off"
        },
@@ -302,7 +307,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-07T07:15:52.824Z"
+   "updatedAt": "2026-12-07T07:49:31.164Z"
   },
   "donetsk": {
    "status": "stale",
