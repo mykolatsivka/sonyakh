@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-ae4f9f217fb1",
+    "topic": "sport",
+    "date": "2026-12-08",
+    "title": "Сьогодні стартує шостий тур основного раунду Ліги чемпіонів УЄФА",
+    "text": "8-9 грудня пройдуть поєдинки 6-го туру основного етапу Ліги чемпіонів УЄФА сезону-2026/27.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192800-sogodni-startue-sostij-tur-osnovnogo-raundu-ligi-cempioniv-uefa.html",
+    "image": ""
+  },
+  {
     "id": "n-001bcb05fb37",
     "topic": "rebuild",
     "date": "2026-12-07",
@@ -587,16 +597,6 @@
     "text": "Українська футбольна Прем’єр-ліга (УПЛ) підбила підсумки 14-го туру чемпіонату країни, матчі якого відбулися минулого вікенду.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190884-vidomi-laureati-14go-turu-futbolnogo-cempionatu-upl.html",
-    "image": ""
-  },
-  {
-    "id": "n-83f619f438de",
-    "topic": "sport",
-    "date": "2026-12-02",
-    "title": "Український боксер Хижняк захищатиме титул у бою зі швейцарцем",
-    "text": "Чемпіон світу за версією WBA Gold International у напівважкій вазі Олександр Хижняк, захищатиме свій титул проти швейцарця Йоанна Конголо.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190861-ukrainskij-bokser-hiznak-zahisatime-titul-u-bou-zi-svejcarcem.html",
     "image": ""
   }
 ]
