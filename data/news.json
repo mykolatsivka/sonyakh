@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-7c4e4c2328d0",
+    "topic": "sport",
+    "date": "2026-12-07",
+    "title": "Українські футболісти отримали календар матчів у відборі на Євро-2028",
+    "text": "Збірна України з футболу дізналася розклад поєдинків кваліфікаційного турніру до чемпіонату Європи 2028 року.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192617-ukrainski-futbolisti-otrimala-kalendar-matciv-u-vidbori-na-evro2028.html",
+    "image": ""
+  },
+  {
     "id": "n-c872dd089813",
     "topic": "animals",
     "date": "2026-12-07",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4190866-ukraina-vperse-otrimala-vlasnu-programu-na-videnskomu-knizkovomu-armarku.html",
-    "image": ""
-  },
-  {
-    "id": "n-492aea1031dc",
-    "topic": "sport",
-    "date": "2026-12-02",
-    "title": "Вероніка Подрез виграла на старті турніру WTA 125 у Франції",
-    "text": "Українська тенісистка Вероніка Подрез здобула перемогу у поєдинку першого кола змагань WTA 125 у французькому місті Анже із призовим фондом $115,000.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4190844-veronika-podrez-vigrala-na-starti-turniru-wta-125-u-francii.html",
     "image": ""
   }
 ]
