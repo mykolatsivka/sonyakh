@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-08T10:23:23.353Z",
+ "updatedAt": "2026-12-08T10:36:48.497Z",
  "regions": {
   "dnipro": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "08.12.2026 08:30",
    "days": [
     {
@@ -297,17 +297,19 @@
      }
     }
    ],
-   "updatedAt": "2026-12-08T07:36:09.599Z"
+   "updatedAt": "2026-12-08T07:36:09.599Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-08T10:23:23.353Z"
+   "updatedAt": "2026-12-08T10:23:23.353Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "08.12.2026 12:00",
+   "sourceUpdated": "08.12.2026 12:30",
    "days": [
     {
      "date": "2026-12-08",
@@ -464,7 +466,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-08T10:11:53.579Z"
+   "updatedAt": "2026-12-08T10:36:48.497Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1689,7 +1691,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "08.12.2026 11:49",
+   "sourceUpdated": "08.12.2026 12:26",
    "days": [
     {
      "date": "2026-12-08",
@@ -2008,11 +2010,11 @@
        },
        {
         "from": 480,
-        "to": 720,
+        "to": 840,
         "type": "off"
        },
        {
-        "from": 720,
+        "from": 840,
         "to": 870,
         "type": "maybe"
        },
@@ -2087,11 +2089,11 @@
        },
        {
         "from": 510,
-        "to": 720,
+        "to": 840,
         "type": "off"
        },
        {
-        "from": 720,
+        "from": 840,
         "to": 870,
         "type": "maybe"
        },
@@ -2161,10 +2163,10 @@
      }
     }
    ],
-   "updatedAt": "2026-12-08T09:49:55.147Z"
+   "updatedAt": "2026-12-08T10:36:48.497Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "08.12.2026 11:53",
    "days": [
     {
@@ -2352,11 +2354,12 @@
      }
     }
    ],
-   "updatedAt": "2026-12-08T10:11:53.579Z"
+   "updatedAt": "2026-12-08T10:11:53.579Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "08.12.2026 12:00",
+   "sourceUpdated": "08.12.2026 12:30",
    "days": [
     {
      "date": "2026-12-08",
@@ -2488,7 +2491,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-08T10:11:53.579Z"
+   "updatedAt": "2026-12-08T10:36:48.497Z"
   },
   "chernivtsi": {
    "days": [],
