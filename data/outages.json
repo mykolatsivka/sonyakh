@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:25:57.455Z",
+ "updatedAt": "2026-12-08T09:36:57.550Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -307,7 +307,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "08.12.2026 11:00",
+   "sourceUpdated": "08.12.2026 11:30",
    "days": [
     {
      "date": "2026-12-08",
@@ -464,7 +464,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-08T09:13:17.294Z"
+   "updatedAt": "2026-12-08T09:36:57.550Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -2381,7 +2381,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "08.12.2026 11:00",
+   "sourceUpdated": "08.12.2026 11:30",
    "days": [
     {
      "date": "2026-12-08",
@@ -2513,7 +2513,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-08T09:13:17.294Z"
+   "updatedAt": "2026-12-08T09:36:57.550Z"
   },
   "chernivtsi": {
    "days": [],
