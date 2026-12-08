@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-08T07:13:01.214Z",
+ "updatedAt": "2026-12-08T07:24:48.058Z",
  "regions": {
   "dnipro": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "08.12.2026 08:30",
    "days": [
     {
@@ -297,7 +297,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-08T07:13:01.214Z"
+   "updatedAt": "2026-12-08T07:13:01.214Z",
+   "error": "fetch failed"
   },
   "donetsk": {
    "status": "stale",
