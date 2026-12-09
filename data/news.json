@@ -1,5 +1,45 @@
 [
   {
+    "id": "n-bb7cff0378ac",
+    "topic": "sport",
+    "date": "2026-12-09",
+    "title": "«Карпати» втримали перемогу над «Харковом» у дограванні та продовжують битися за медалі УПЛ",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/karpati_vtrimali_peremogu_nad_harkovom_u_dogravanni_ta_prodovzhuyut_bitisya_za_medali_upl_n1651872",
+    "image": ""
+  },
+  {
+    "id": "n-d48d24982dfa",
+    "topic": "science",
+    "date": "2026-12-09",
+    "title": "Різдвяні виставки у музеях та галереях Львова",
+    "text": "Різдвяні виставки у Львові: традиція та сучасність",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/rizdvyani_vistavki_u_lvovi_traditsiya_ta_suchasnist_n1651862",
+    "image": ""
+  },
+  {
+    "id": "n-76355a9f31c4",
+    "topic": "science",
+    "date": "2026-12-09",
+    "title": "Школярка з Франківська перемогла у програмі «Для дівчат у науці»",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/shkolyarka_z_frankivska_peremogla_u_programi_dlya_divchat_u_nautsi_n1651871",
+    "image": ""
+  },
+  {
+    "id": "n-0520679404f3",
+    "topic": "animals",
+    "date": "2026-12-09",
+    "title": "Біля \"Вернадського\" вилупилося перше пінгвінятко сезону: очікується рекордна кількість малят",
+    "text": "Для виведення потомства птахи будують гнізда з камінців, у які зазвичай відкладають два, іноді три яйця.",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/ecology/bilya-ukrajinskoji-antarktichnoji-stanciji-vernadskiy-vilupilosya-pershe-pingvinyatko-sezonu-13585614.html",
+    "image": ""
+  },
+  {
     "id": "n-e4c513e62672",
     "topic": "rebuild",
     "date": "2026-12-09",
@@ -557,46 +597,6 @@
     "text": "У Харкові встановлюють новорічні прикраси на станціях метрополітену та в парках і скверах.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4191460-prikrasaut-metro-parki-i-skver-harkiv-gotuetsa-do-novoricnih-svat.html",
-    "image": ""
-  },
-  {
-    "id": "n-a747c82f27a9",
-    "topic": "rebuild",
-    "date": "2026-12-03",
-    "title": "У Львові урочисто відкрили вулицю Родини Калинців (фото)",
-    "text": "У Львові урочисто відкрили вулицю Родини Калинців",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/u_lvovi_urochisto_vidkrili_vulitsyu_rodini_kalintsiv_n1651501",
-    "image": ""
-  },
-  {
-    "id": "n-941f7cc2c13c",
-    "topic": "rebuild",
-    "date": "2026-12-03",
-    "title": "У Києві відновила роботу станція метро «Героїв Дніпра»",
-    "text": "У Києві станція метро \"Героїв Дніпра\" відновила роботу для пасажирських перевезень у звичайному режимі.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4191436-u-kievi-vidnovila-robotu-stancia-metro-geroiv-dnipra.html",
-    "image": ""
-  },
-  {
-    "id": "n-25a223a581eb",
-    "topic": "science",
-    "date": "2026-12-03",
-    "title": "Метінвест Ахметова здобув дві міжнародні нагороди за підтримку ветеранів та розвиток корпоративної культури",
-    "text": "Зокрема, Метінвест став міжнародним переможцем у номінації \"Найкраща ініціатива у сфері різноманіття, рівності можливостей та інклюзії\".",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/society/metinvest-ahmetova-zdobuv-dvi-mizhnarodni-nagorodi-za-pidtrimku-veteraniv-ta-rozvitok-korporativnoji-kulturi-13579773.html",
-    "image": ""
-  },
-  {
-    "id": "n-53f08d4f0109",
-    "topic": "science",
-    "date": "2026-12-03",
-    "title": "Заповідник «Давній Галич» поповнив музейний фонд опільськими рушниками з «турецьким взором»",
-    "text": "Національний заповідник «Давній Галич» поповнив музейний фонд вишитими рушниками Опілля.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4191373-zapovidnik-davnij-galic-popovniv-muzejnij-fond-opilskimi-rusnikami-z-tureckim-vzorom.html",
     "image": ""
   }
 ]
