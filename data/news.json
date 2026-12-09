@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-5bb9da5c768b",
+    "topic": "rebuild",
+    "date": "2026-12-09",
+    "title": "На Миколаївщині з початку 2026 року відкрито 11 ЦНАПів - ОВА",
+    "text": "На Миколаївщині з початку 2026 року відкрито 11 Центрів надання адміністративних послуг (ЦНАП), і наразі їх загальна кількість становить 48.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4193213-na-mikolaivsini-z-pocatku-2026-roku-vidkrito-11-cnapiv-ova.html",
+    "image": ""
+  },
+  {
     "id": "n-a118c31ff314",
     "topic": "rebuild",
     "date": "2026-12-08",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/oleksandr_svishhov_maybutnye_vodnogo_polo_formuyetsya_na_yunatskih_chempionatah_n1651459",
-    "image": ""
-  },
-  {
-    "id": "n-8e4819c83a94",
-    "topic": "science",
-    "date": "2026-12-03",
-    "title": "Музей у Римі підтвердив авторство Караваджо на одеському полотні «Взяття Христа під варту»",
-    "text": "Римський музей у палаццо Барберіні підписав картину \"Взяття Христа під варту\" з фондів Одеського музею західного і східного мистецтва ім’ям Мікеланджело Мерізі да Караваджо.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4191338-muzej-u-rimi-pidtverdiv-avtorstvo-karavadzo-na-odeskomu-polotni-vzatta-hrista-pid-vartu.html",
     "image": ""
   }
 ]
