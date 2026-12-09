@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-09T23:12:17.252Z",
+ "updatedAt": "2026-12-09T23:23:38.566Z",
  "regions": {
   "dnipro": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "09.12.2026 22:03",
    "days": [
     {
@@ -307,7 +307,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-09T22:12:04.113Z"
+   "updatedAt": "2026-12-09T22:12:04.113Z",
+   "error": "The operation was aborted due to timeout"
   },
   "donetsk": {
    "status": "stale",
@@ -1561,7 +1562,7 @@
     }
    ],
    "updatedAt": "2026-12-09T22:12:04.113Z",
-   "error": "The operation was aborted due to timeout"
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
@@ -2071,7 +2072,7 @@
    "updatedAt": "2026-12-09T22:12:04.113Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "09.12.2026 22:39",
    "days": [
     {
@@ -2224,7 +2225,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-09T22:12:04.113Z"
+   "updatedAt": "2026-12-09T22:12:04.113Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
