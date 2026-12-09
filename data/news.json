@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-485f7e75b980",
+    "topic": "rebuild",
+    "date": "2026-12-09",
+    "title": "Розмінування і відбудова: у Мінекономіки провели зустріч із виконавчим директором ЮНОПС",
+    "text": "Розмінування має входити в проєкти відновлення інфраструктури з першого етапу планування.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4193386-rozminuvanna-i-vidbudova-u-minekonomiki-proveli-zustric-iz-vikonavcim-direktorom-unops.html",
+    "image": ""
+  },
+  {
+    "id": "n-a32f209718cd",
+    "topic": "sport",
+    "date": "2026-12-09",
+    "title": "«Полісся» зміцнило лідерство у футбольній Прем'єр-лізі України",
+    "text": "Футболісти житомирського \"Полісся\" виграли у середу перенесений гостьовий матч 11-го туру проти ковалівського \"Колоса\" у чемпіонаті України серед клубів української…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4193399-polissa-zmicnilo-liderstvo-u-futbolnij-premerlizi-ukraini.html",
+    "image": ""
+  },
+  {
+    "id": "n-dbf2b21bec4d",
+    "topic": "rebuild",
+    "date": "2026-12-09",
+    "title": "Україна на конференції ООН в ОАЕ залучає міжнародний досвід для відновлення водного сектору",
+    "text": "Конференція ООН з питань водних ресурсів розпочалася в Абу-Дабі (ОАЕ); її цьогорічна мета – прискорити досягнення Цілі сталого розвитку 6 щодо забезпечення доступності…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4193390-ukraina-na-konferencii-oon-v-oae-zalucae-miznarodnij-dosvid-dla-vidnovlenna-vodnogo-sektoru.html",
+    "image": ""
+  },
+  {
     "id": "n-bb7cff0378ac",
     "topic": "sport",
     "date": "2026-12-09",
@@ -567,36 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/suspilne_nazvalo_simoh_finalistiv_natsvidboru_yevrobachennya_2027_n1651509",
-    "image": ""
-  },
-  {
-    "id": "n-82758d19aafd",
-    "topic": "sport",
-    "date": "2026-12-03",
-    "title": "Ольга Харлан феєрично повернулася у спорт після народження доньки: де вона вже перемогла",
-    "text": "Боротьбу за нагороди на стадії плей-оф вона продовжить 5 грудня.",
-    "source": "УНІАН",
-    "sourceUrl": "https://sport.unian.ua/olga-harlan-vigrala-grupu-na-gran-pri-u-franciji-pislya-dvorichnoji-pauzi-13579989.html",
-    "image": ""
-  },
-  {
-    "id": "n-37b2ed714b8c",
-    "topic": "science",
-    "date": "2026-12-03",
-    "title": "У Миколаєві відкрили виставку, присвячену Острозькій Біблії",
-    "text": "У Миколаєві відкрилася виставка «Музей Острозької Біблії: доторкнись до славетної історії поколінь».",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4191438-u-mikolaevi-vidkrili-vistavku-prisvacenu-ostrozkij-biblii.html",
-    "image": ""
-  },
-  {
-    "id": "n-f212ce22c46c",
-    "topic": "rebuild",
-    "date": "2026-12-03",
-    "title": "Прикрашають метро парки і сквер: Харків готується до новорічних свят",
-    "text": "У Харкові встановлюють новорічні прикраси на станціях метрополітену та в парках і скверах.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4191460-prikrasaut-metro-parki-i-skver-harkiv-gotuetsa-do-novoricnih-svat.html",
     "image": ""
   }
 ]
