@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T23:37:44.501Z",
+ "updatedAt": "2026-12-09T23:50:23.148Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -1392,7 +1392,7 @@
    "updatedAt": "2026-12-09T22:12:04.113Z"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "09.12.2026 22:31",
    "days": [
     {
@@ -1560,7 +1560,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-09T23:37:44.501Z"
+   "updatedAt": "2026-12-09T23:37:44.501Z",
+   "error": "The operation was aborted due to timeout"
   },
   "lviv": {
    "status": "ok",
@@ -1980,7 +1981,7 @@
    "updatedAt": "2026-12-09T22:12:04.113Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "09.12.2026 22:39",
    "days": [
     {
@@ -2133,7 +2134,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-09T23:37:44.501Z"
+   "updatedAt": "2026-12-09T23:37:44.501Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
