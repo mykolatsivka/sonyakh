@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-4797e9263afb",
+    "topic": "science",
+    "date": "2026-12-09",
+    "title": "Археологи виявили на Полтавщині нові артефакти часів бронзового віку",
+    "text": "Під час археологічної розвідки на території Полтавської області виявили культурний шар бондарихинської культури з фрагментами ліпленого посуду чорноліської культури.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4193265-arheologi-viavili-na-poltavsini-novi-artefakti-casiv-bronzovogo-viku.html",
+    "image": ""
+  },
+  {
+    "id": "n-b9e7b6ee0674",
+    "topic": "sport",
+    "date": "2026-12-09",
+    "title": "Українець Орлов за три години виграв стартовий матч змагань ATP у Бразилії",
+    "text": "Український тенісист Владислав Орлов успішно стартував на турнірі ATP Challenger у Ріо-де-Жанейро (Бразилія) із призовим фондом $63,000.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4193286-ukrainec-orlov-za-tri-godini-vigrav-startovij-matc-zmagan-atp-u-brazilii.html",
+    "image": ""
+  },
+  {
     "id": "n-0a55de4feb7c",
     "topic": "rebuild",
     "date": "2026-12-09",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/ptahi_kazhani_i_vitroturbini_na_zakarpatti_naukovtsi_provodyat_ekologichniy_monitoring_n1651463",
-    "image": ""
-  },
-  {
-    "id": "n-5bdf11f52f71",
-    "topic": "rebuild",
-    "date": "2026-12-03",
-    "title": "Деякі існують лише в одному екземплярі: у Східній Африці відкрили нові види тварин та рослин",
-    "text": "За оцінками природоохоронних експертів, біорізноманіття там значно багатше, ніж вважалося раніше.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/ecology/u-shidniy-africi-znayshli-940-novih-vidiv-poki-jihni-prirodni-seredovishcha-znikayut-13579500.html",
-    "image": ""
-  },
-  {
-    "id": "n-4251bf93eec0",
-    "topic": "sport",
-    "date": "2026-12-03",
-    "title": "НОК назвав найкращих українських спортсменів листопада",
-    "text": "Представник кульової стрільби Павло Коростильов та дзюдоїст Хазар Гейдаров стали найкращими вітчизняними спортсменами листопада за версією Національного олімпійського комітету…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4191322-nok-nazvav-najkrasih-ukrainskih-sportsmeniv-listopada.html",
     "image": ""
   }
 ]
