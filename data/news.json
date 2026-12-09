@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-d5b3bfc4ea69",
+    "topic": "sport",
+    "date": "2026-12-09",
+    "title": "\"Шахтар\" здобув впевнену перемогу у Лізі чемпіонів",
+    "text": "Матч пройшов на стандіоні \"Національний\" у Братиславі.",
+    "source": "УНІАН",
+    "sourceUrl": "https://sport.unian.ua/shahtar-zdobuv-vazhlivu-peremogu-u-lizi-chempioniv-13586247.html",
+    "image": ""
+  },
+  {
+    "id": "n-5dabe2a9ea09",
+    "topic": "rebuild",
+    "date": "2026-12-09",
+    "title": "В Чернігові ворог поцілив у дитячий садок",
+    "text": "В Чернігові ввечері 9 грудня ворог поцілив в дитячий садок.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4193567-v-cernigovi-vorog-pociliv-v-ditacij-sadok.html",
+    "image": ""
+  },
+  {
     "id": "n-7af7f4902455",
     "topic": "rebuild",
     "date": "2026-12-09",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4191708-ukrainec-krutih-bez-borotbi-vijsov-do-cvertfinalu-zmagan-atp-u-grecii.html",
-    "image": ""
-  },
-  {
-    "id": "n-a47216f4de76",
-    "topic": "science",
-    "date": "2026-12-04",
-    "title": "У Львові відреставрують пам’ятку архітектури під реабілітаційний центр для підлітків",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/u_lvovi_vidrestavruyut_pamyatku_arhitekturi_pid_reabilitatsiyniy_tsentr_dlya_pidlitkiv_n1651541",
-    "image": ""
-  },
-  {
-    "id": "n-94ad2a07bc49",
-    "topic": "sport",
-    "date": "2026-12-03",
-    "title": "Жіночий ЧЄ-2026 з гандболу стартував перемогами Туреччини, Словенії, Данії, Чорногорії",
-    "text": "У Чехії, Польщі, Словаччині, Румунії та Туреччині розпочалася фінальна частина XVII чемпіонату Європи з гандболу серед жінок.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4191535-zinocij-ce2026-z-gandbolu-startuvav-peremogami-tureccini-slovenii-danii-cornogorii.html",
     "image": ""
   }
 ]
