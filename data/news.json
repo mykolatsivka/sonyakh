@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-af2b5c44bd82",
+    "topic": "science",
+    "date": "2026-12-10",
+    "title": "Оголошені учасники другого туру на здобуття Шевченківської премії",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/ogolosheni_uchasniki_drugogo_turu_na_zdobuttya_shevchenkivskoyi_premiyi_n1652012",
+    "image": ""
+  },
+  {
     "id": "n-03254194087c",
     "topic": "sport",
     "date": "2026-12-10",
@@ -587,16 +597,6 @@
     "text": "У чемпіонаті України з футболу серед команд Прем'єр-ліги (УПЛ) у суботу, 5 грудня, продовжилися чергові поєдинки 15-го туру.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192035-cempionat-upl-karpati-ta-lnz-zdobuli-upevneni-peremogi.html",
-    "image": ""
-  },
-  {
-    "id": "n-47c26b30eb8d",
-    "topic": "sport",
-    "date": "2026-12-05",
-    "title": "Український боксер Сіренко переміг у Ер-Ріяді ексчемпіона світу Мартіна",
-    "text": "Український боксер суперважкої ваги Владислав Сіренко здобув перемогу над ексчемпіоном світу за версією IBF Чарльзом Мартіном з США.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4191984-ukrainskij-bokser-sirenko-peremig-u-erriadi-ekscempiona-svitu-martina.html",
     "image": ""
   }
 ]
