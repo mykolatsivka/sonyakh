@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T16:50:34.410Z",
+ "updatedAt": "2026-12-10T17:13:08.704Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -317,7 +317,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "10.12.2026 18:30",
+   "sourceUpdated": "10.12.2026 19:00",
    "days": [
     {
      "date": "2026-12-10",
@@ -474,7 +474,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-10T16:40:49.934Z"
+   "updatedAt": "2026-12-10T17:13:08.704Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1563,7 +1563,7 @@
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": "13:11 10.12.2026",
+   "sourceUpdated": "19:08 10.12.2026",
    "days": [
     {
      "date": "2026-12-10",
@@ -1578,7 +1578,7 @@
       "1.2": [
        {
         "from": 1020,
-        "to": 1200,
+        "to": 1170,
         "type": "off"
        }
       ],
@@ -1641,7 +1641,7 @@
       "6.1": [
        {
         "from": 1020,
-        "to": 1200,
+        "to": 1170,
         "type": "off"
        }
       ],
@@ -1660,7 +1660,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-10T15:53:14.800Z"
+   "updatedAt": "2026-12-10T17:13:08.704Z"
   },
   "mykolaiv": {
    "status": "ok",
@@ -2241,7 +2241,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "10.12.2026 18:30",
+   "sourceUpdated": "10.12.2026 19:00",
    "days": [
     {
      "date": "2026-12-10",
@@ -2333,7 +2333,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-10T16:40:49.934Z"
+   "updatedAt": "2026-12-10T17:13:08.704Z"
   },
   "chernivtsi": {
    "days": [],
