@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T08:17:29.619Z",
+ "updatedAt": "2026-12-11T08:41:26.588Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -290,14 +290,15 @@
    "updatedAt": "2026-12-11T04:51:47.671Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-11T08:17:29.619Z"
+   "updatedAt": "2026-12-11T08:17:29.619Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "11.12.2026 10:00",
+   "sourceUpdated": "11.12.2026 10:30",
    "days": [
     {
      "date": "2026-12-11",
@@ -454,7 +455,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-11T08:17:29.619Z"
+   "updatedAt": "2026-12-11T08:41:26.588Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -2063,7 +2064,7 @@
   },
   "odesa": {
    "status": "ok",
-   "sourceUpdated": "11.12.2026 09:39",
+   "sourceUpdated": "11.12.2026 10:20",
    "days": [
     {
      "date": "2026-12-11",
@@ -2088,7 +2089,7 @@
       "1.2": [
        {
         "from": 480,
-        "to": 720,
+        "to": 930,
         "type": "off"
        },
        {
@@ -2198,6 +2199,11 @@
         "type": "off"
        },
        {
+        "from": 660,
+        "to": 720,
+        "type": "off"
+       },
+       {
         "from": 900,
         "to": 1140,
         "type": "off"
@@ -2210,7 +2216,7 @@
         "type": "off"
        },
        {
-        "from": 960,
+        "from": 900,
         "to": 1230,
         "type": "off"
        }
@@ -2230,11 +2236,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-11T07:49:40.239Z"
+   "updatedAt": "2026-12-11T08:41:26.588Z"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "11.12.2026 10:00",
+   "sourceUpdated": "11.12.2026 10:30",
    "days": [
     {
      "date": "2026-12-11",
@@ -2326,7 +2332,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-11T08:17:29.619Z"
+   "updatedAt": "2026-12-11T08:41:26.588Z"
   },
   "chernivtsi": {
    "days": [],
