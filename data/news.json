@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-4b816a750543",
+    "topic": "sport",
+    "date": "2026-12-11",
+    "title": "В Ужгороді відбувся фінал чемпіонату України з кібербезпеки - технологічний спорт внесли до ЄСКУ",
+    "text": "В Ужгороді пройшов фінал чемпіонату України-2026 з технологічного спорту в дисципліні CTF (кібербезпека), у якому взяли участь 45 команд із різних регіонів країни.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4194415-v-uzgorodi-vidbuvsa-final-cempionatu-ukraini-z-kiberbezpeki-tehnologicnij-sport-vnesli-do-esku.html",
+    "image": ""
+  },
+  {
     "id": "n-42a307ae9fa1",
     "topic": "sport",
     "date": "2026-12-11",
@@ -587,16 +597,6 @@
     "text": "У столиці на станції швидкісного трамвая «Івана Дзюби» відновили зупинку електротранспорту.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4192661-u-kievi-vidnovili-zupinku-ivana-dzubi-na-stancii-svidkisnogo-tramvaa.html",
-    "image": ""
-  },
-  {
-    "id": "n-7c4e4c2328d0",
-    "topic": "sport",
-    "date": "2026-12-07",
-    "title": "Українські футболісти отримали календар матчів у відборі на Євро-2028",
-    "text": "Збірна України з футболу дізналася розклад поєдинків кваліфікаційного турніру до чемпіонату Європи 2028 року.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192617-ukrainski-futbolisti-otrimala-kalendar-matciv-u-vidbori-na-evro2028.html",
     "image": ""
   }
 ]
