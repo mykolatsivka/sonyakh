@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:51:25.062Z",
+ "updatedAt": "2026-12-11T15:13:13.296Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -290,14 +290,15 @@
    "updatedAt": "2026-12-11T14:29:36.663Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-11T14:51:25.062Z"
+   "updatedAt": "2026-12-11T14:51:25.062Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "11.12.2026 16:30",
+   "sourceUpdated": "11.12.2026 17:00",
    "days": [
     {
      "date": "2026-12-11",
@@ -454,7 +455,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-11T14:41:53.191Z"
+   "updatedAt": "2026-12-11T15:13:13.296Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1372,7 +1373,7 @@
   },
   "kyiv": {
    "status": "ok",
-   "sourceUpdated": "11.12.2026 16:43",
+   "sourceUpdated": "11.12.2026 16:55",
    "days": [
     {
      "date": "2026-12-11",
@@ -1389,7 +1390,7 @@
         "type": "off"
        },
        {
-        "from": 1080,
+        "from": 1140,
         "to": 1380,
         "type": "off"
        }
@@ -1562,95 +1563,20 @@
        },
        {
         "from": 840,
-        "to": 1080,
+        "to": 1170,
         "type": "off"
        }
       ]
      }
     }
    ],
-   "updatedAt": "2026-12-11T14:51:25.062Z"
+   "updatedAt": "2026-12-11T15:13:13.296Z"
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": "15:40 11.12.2026",
-   "days": [
-    {
-     "date": "2026-12-11",
-     "groups": {
-      "1.1": [],
-      "1.2": [
-       {
-        "from": 660,
-        "to": 690,
-        "type": "off"
-       }
-      ],
-      "2.1": [
-       {
-        "from": 960,
-        "to": 1050,
-        "type": "off"
-       }
-      ],
-      "2.2": [],
-      "3.1": [],
-      "3.2": [
-       {
-        "from": 960,
-        "to": 1050,
-        "type": "off"
-       }
-      ],
-      "4.1": [
-       {
-        "from": 390,
-        "to": 450,
-        "type": "off"
-       },
-       {
-        "from": 1050,
-        "to": 1200,
-        "type": "off"
-       }
-      ],
-      "4.2": [],
-      "5.1": [
-       {
-        "from": 390,
-        "to": 450,
-        "type": "off"
-       },
-       {
-        "from": 540,
-        "to": 660,
-        "type": "off"
-       }
-      ],
-      "5.2": [
-       {
-        "from": 660,
-        "to": 690,
-        "type": "off"
-       }
-      ],
-      "6.1": [],
-      "6.2": [
-       {
-        "from": 540,
-        "to": 660,
-        "type": "off"
-       },
-       {
-        "from": 1050,
-        "to": 1200,
-        "type": "off"
-       }
-      ]
-     }
-    }
-   ],
-   "updatedAt": "2026-12-11T13:41:05.333Z"
+   "sourceUpdated": null,
+   "days": [],
+   "updatedAt": "2026-12-11T15:13:13.296Z"
   },
   "mykolaiv": {
    "status": "ok",
@@ -2221,7 +2147,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "11.12.2026 16:30",
+   "sourceUpdated": "11.12.2026 17:00",
    "days": [
     {
      "date": "2026-12-11",
@@ -2313,7 +2239,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-11T14:41:53.191Z"
+   "updatedAt": "2026-12-11T15:13:13.296Z"
   },
   "chernivtsi": {
    "days": [],
