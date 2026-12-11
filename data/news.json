@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-c1599e13e054",
+    "topic": "science",
+    "date": "2026-12-11",
+    "title": "У Вільнюсі відкрили виставку оригінальних творів Тараса Шевченка",
+    "text": "У Вільнюській картинній галереї - філії Національного художнього музею Литви - відбулося відкриття виставки «Тіні свободи.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4194290-u-vilnusi-vidkrili-vistavku-originalnih-tvoriv-tarasa-sevcenka.html",
+    "image": ""
+  },
+  {
     "id": "n-9590ed18e2dc",
     "topic": "science",
     "date": "2026-12-11",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/u_mikrorayoni_ryasne_vidkrili_noviy_dityachiy_klub_iz_bezkoshtovnimi_gurtkami_n1651704",
-    "image": ""
-  },
-  {
-    "id": "n-63ec35abf13a",
-    "topic": "rebuild",
-    "date": "2026-12-07",
-    "title": "У Франківську військовому, який пережив полон, відновили серцевий клапан",
-    "text": "В Івано-Франківську кардіохірурги відновили тристулковий клапан серця 34-річному військовому, який пережив полон і ампутацію ніг.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4192532-u-frankivsku-vijskovomu-akij-pereziv-polon-vidnovili-sercevij-klapan.html",
     "image": ""
   }
 ]
