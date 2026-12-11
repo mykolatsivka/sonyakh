@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-42a307ae9fa1",
+    "topic": "sport",
+    "date": "2026-12-11",
+    "title": "\"Черкаські Мавпи\" здобули вольову перемогу над \"Хмельницьким\" у баскетбольній Суперлізі",
+    "text": "У баскетбольній Суперлізі України відбувся черговий поєдинок регулярного чемпіонату.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4194397-cerkaski-mavpi-zdobuli-volovu-peremogu-nad-hmelnickim-u-basketbolnij-superlizi.html",
+    "image": ""
+  },
+  {
     "id": "n-854296a10c70",
     "topic": "rebuild",
     "date": "2026-12-11",
@@ -587,16 +597,6 @@
     "text": "Збірна України з футболу дізналася розклад поєдинків кваліфікаційного турніру до чемпіонату Європи 2028 року.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192617-ukrainski-futbolisti-otrimala-kalendar-matciv-u-vidbori-na-evro2028.html",
-    "image": ""
-  },
-  {
-    "id": "n-c872dd089813",
-    "topic": "animals",
-    "date": "2026-12-07",
-    "title": "Обмін тваринами: до Миколаївського зоопарку приїхала пара лам з Одеси",
-    "text": "Колекція Миколаївського зоопарку поповнилася новими мешканцями - в межах обміну тваринами з Одеським зоопарком сюди прибула пара молодих лам (Lama glama).",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4192584-obmin-tvarinami-do-mikolaivskogo-zooparku-priihala-para-lam-z-odesi.html",
     "image": ""
   }
 ]
