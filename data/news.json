@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-ab0d31b5ea9f",
+    "topic": "rebuild",
+    "date": "2026-12-11",
+    "title": "Київ: Південним мостом частково відновили рух транспорту",
+    "text": "Відновлено проїзд Південним мостом з лівого на правий берег Києва для легковиків, громадського транспорту до 18 тонн і вантажівок до 10 тонн.",
+    "source": "Українська правда",
+    "sourceUrl": "https://www.pravda.com.ua/news/2026/12/11/8067227/",
+    "image": ""
+  },
+  {
+    "id": "n-b1cd2df5a33c",
+    "topic": "science",
+    "date": "2026-12-11",
+    "title": "На першій зустрічі Мерца і нового прем’єра від \"АдН\" виникла суперечка про допомогу Україні – ЗМІ",
+    "text": "На першій зустрічі нового ультраправого прем'єра німецької землі Саксонія-Ангальт Ульріха Зігмунда з канцлером Фрідріхом Мерцом та колегами з інших земель виникла суперечка про…",
+    "source": "Українська правда",
+    "sourceUrl": "https://www.pravda.com.ua/news/2026/12/11/8067228/",
+    "image": ""
+  },
+  {
     "id": "n-03f3c15ae4c0",
     "topic": "people",
     "date": "2026-12-10",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/casa_los_cobos_u_braziliyi_yakiy_viglyad_maye_minimalistichniy_budinok_z_vidom_na_more_n1651563",
-    "image": ""
-  },
-  {
-    "id": "n-f50800306e5a",
-    "topic": "people",
-    "date": "2026-12-06",
-    "title": "Крампус, Сінтерклаас і подарунки в черевиках: як святкують День Миколая у різних країнах Європи",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/den_svyatogo_mikolaya_yak_vidznachayut_u_yevropi_divni_ta_strashni_personazhi_z_inshih_krayin_n1651575",
-    "image": ""
-  },
-  {
-    "id": "n-cf640f2f2cae",
-    "topic": "animals",
-    "date": "2026-12-05",
-    "title": "Біля Сокаля збудують птахофабрику на 30 тис. курей",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/bilya_sokalya_zbuduyut_ptahofabriku_na_30_tis_kurey_n1651631",
     "image": ""
   }
 ]
