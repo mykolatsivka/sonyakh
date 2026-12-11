@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-c91b8db0b8d5",
+    "topic": "sport",
+    "date": "2026-12-11",
+    "title": "Каріна Козлова - на п’єдесталі Континентального кубка з лижного двоборства",
+    "text": "Українка Каріна Козлова здобула срібну нагороду на стартовому етапі Континентального кубка з лижного двоборства сезону-2026/2027.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4194139-karina-kozlova-na-pedestali-kontinentalnogo-kubka-z-liznogo-dvoborstva.html",
+    "image": ""
+  },
+  {
+    "id": "n-3ecab2cd39c0",
+    "topic": "people",
+    "date": "2026-12-11",
+    "title": "Київстар, Київстар ТБ та Milk Bar об’єднали святкові активності з благодійністю",
+    "text": "Київстар, платформа кіно та телебачення Київстар ТБ, Milk Bar та фонд \"Повернись живим\" об’єдналися напередодні свят, щоб підтримати RoboЗБІР.",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/society/kijivstar-kijivstar-tb-ta-milk-bar-ob-yednali-svyatkovi-aktivnosti-z-blagodiynistyu-13587981.html",
+    "image": ""
+  },
+  {
+    "id": "n-cda780de7cff",
+    "topic": "rebuild",
+    "date": "2026-12-11",
+    "title": "«Укрзалізниця» запустила сім нових регіональних поїздів на Закарпатті",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/ukrzaliznitsya_zapustila_sim_novih_regionalnih_poyizdiv_na_zakarpatti_n1652033",
+    "image": ""
+  },
+  {
     "id": "n-f4f4411cccfd",
     "topic": "science",
     "date": "2026-12-11",
@@ -567,36 +597,6 @@
     "text": "На площі Синагог у Львові засвітили менору до єврейського свята Хануки",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/na_ploshhi_sinagog_u_lvovi_zasvitili_menoru_do_yevreyskogo_svyata_hanuki_n1651650",
-    "image": ""
-  },
-  {
-    "id": "n-3090fecd1134",
-    "topic": "sport",
-    "date": "2026-12-06",
-    "title": "Молодіжна збірна України переграла хокеїстів Австрії на старті ЧС-2026 в Угорщині",
-    "text": "Молодіжна збірна України з хокею з вольової перемоги розпочала виступ на чемпіонаті світу U20 у Дивізіоні 1A, що проходить в Угорщині.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192317-molodizna-zbirna-ukraini-peregrala-hokeistiv-avstrii-na-starti-cs2026-v-ugorsini.html",
-    "image": ""
-  },
-  {
-    "id": "n-b7828f188924",
-    "topic": "sport",
-    "date": "2026-12-06",
-    "title": "Анастасія Фірман виграла четвертий парний тенісний титул у сезоні",
-    "text": "Українка Анастасія Фірман стала переможницею парного турніру WTT (World Tennis Tour) W15 у португальському місті Лозада.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192210-anastasia-firman-vigrala-cetvertij-parnij-tenisnij-titul-u-sezoni.html",
-    "image": ""
-  },
-  {
-    "id": "n-6d569c30cbd1",
-    "topic": "sport",
-    "date": "2026-12-06",
-    "title": "Українець Володимир Якубенко виграв турніру WTT у Єгипті",
-    "text": "21-річний український тенісист Володимир Якубенко виступив у неділю у титульному матчі змагань World Tennis Tour (WTT) M15 у єгипетському місті Шарм-ель-Шейх.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192229-ukrainec-volodimir-akubenko-vigrav-turniru-wtt-u-egipti.html",
     "image": ""
   }
 ]
