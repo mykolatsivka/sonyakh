@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-361df3a91586",
+    "topic": "people",
+    "date": "2026-12-11",
+    "title": "Конкурс «Найкращий книжковий дизайн 2026» оголосив переможців",
+    "text": "Міжнародний фестиваль «Книжковий Арсенал» визначив переможців десятого конкурсу «Найкращий книжковий дизайн - 2026».",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4194215-konkurs-najkrasij-knizkovij-dizajn-2026-ogolosiv-peremozciv.html",
+    "image": ""
+  },
+  {
+    "id": "n-940fe53d8fda",
+    "topic": "science",
+    "date": "2026-12-11",
+    "title": "Шестеро львівських студентів отримають по 100 тис. грн за найкращі результати НМТ",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/shestero_lvivskih_studentiv_otrimayut_po_100_tis_grn_za_naykrashhi_rezultati_nmt_n1652052",
+    "image": ""
+  },
+  {
+    "id": "n-ecbc64d6968c",
+    "topic": "rebuild",
+    "date": "2026-12-11",
+    "title": "У Києві запускають у повторний прокат фільм «Ля Палісіада»",
+    "text": "Детективна драма режисера Філіпа Сотниченка \"Ля Палісіада\" вийде у повторний прокат у Києві.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4194200-u-kievi-zapuskaut-u-povtornij-prokat-film-la-palisiada.html",
+    "image": ""
+  },
+  {
     "id": "n-c91b8db0b8d5",
     "topic": "sport",
     "date": "2026-12-11",
@@ -567,36 +597,6 @@
     "text": "Союз європейських футбольних асоціацій (УЄФА) призначив арбітрів на поєдинки шостого туру основного етапу Ліги чемпіонів.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192530-slovan-ta-sahtar-u-lizi-cempioniv-uefa-rozsudat-nimci.html",
-    "image": ""
-  },
-  {
-    "id": "n-75250072fd6b",
-    "topic": "sport",
-    "date": "2026-12-07",
-    "title": "Шульга зіграв проти Пустового у матчі чемпіонату Іспанії з баскетболу",
-    "text": "Двоє українських баскетболістів зіграли між собою у поєдинку регулярного чемпіонату Іспанії.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192449-sulga-zigrav-proti-pustovogo-u-matci-cempionatu-ispanii-z-basketbolu.html",
-    "image": ""
-  },
-  {
-    "id": "n-8f71463399f0",
-    "topic": "people",
-    "date": "2026-12-07",
-    "title": "Чеські волонтери: Маємо допомагати тим, хто обрав захищати свою країну",
-    "text": "Історія Чехії, чию долю не раз вирішували інші, вчить, що необхідно допомагати тим, хто бореться за право самостійно визначати своє майбутнє.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4192307-ceski-volonteri-maemo-dopomagati-tim-hto-obrav-zahisati-svou-krainu.html",
-    "image": ""
-  },
-  {
-    "id": "n-b4e6a50416c7",
-    "topic": "people",
-    "date": "2026-12-06",
-    "title": "У Львові розпочалося святкування Хануки: на площі Синагог запалили менору",
-    "text": "На площі Синагог у Львові засвітили менору до єврейського свята Хануки",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/na_ploshhi_sinagog_u_lvovi_zasvitili_menoru_do_yevreyskogo_svyata_hanuki_n1651650",
     "image": ""
   }
 ]
