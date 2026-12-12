@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T09:13:26.728Z",
+ "updatedAt": "2026-12-12T09:27:18.457Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -485,7 +485,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "11.12.2026 22:01",
    "days": [
     {
@@ -1414,10 +1414,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-12T08:50:33.892Z"
+   "updatedAt": "2026-12-12T08:50:33.892Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "12.12.2026 08:49",
    "days": [
     {
@@ -1595,13 +1596,68 @@
      }
     }
    ],
-   "updatedAt": "2026-12-12T08:50:33.892Z"
+   "updatedAt": "2026-12-12T08:50:33.892Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": null,
-   "days": [],
-   "updatedAt": "2026-12-12T09:13:26.728Z"
+   "sourceUpdated": "10:09 12.12.2026",
+   "days": [
+    {
+     "date": "2026-12-12",
+     "groups": {
+      "1.1": [
+       {
+        "from": 1080,
+        "to": 1200,
+        "type": "off"
+       }
+      ],
+      "1.2": [],
+      "2.1": [],
+      "2.2": [
+       {
+        "from": 870,
+        "to": 1080,
+        "type": "off"
+       }
+      ],
+      "3.1": [
+       {
+        "from": 870,
+        "to": 1080,
+        "type": "off"
+       }
+      ],
+      "3.2": [],
+      "4.1": [],
+      "4.2": [
+       {
+        "from": 1080,
+        "to": 1200,
+        "type": "off"
+       }
+      ],
+      "5.1": [
+       {
+        "from": 870,
+        "to": 1080,
+        "type": "off"
+       }
+      ],
+      "5.2": [
+       {
+        "from": 1080,
+        "to": 1200,
+        "type": "off"
+       }
+      ],
+      "6.1": [],
+      "6.2": []
+     }
+    }
+   ],
+   "updatedAt": "2026-12-12T09:27:18.457Z"
   },
   "mykolaiv": {
    "status": "ok",
