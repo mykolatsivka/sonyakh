@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-a4e3a0092eff",
+    "topic": "rebuild",
+    "date": "2026-12-12",
+    "title": "На Запоріжжі відновили рух усіма мостами",
+    "text": "У Запорізькій області рух усіма мостами вже відновлено.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4194599-na-zaporizzi-vidnovili-ruh-usima-mostami.html",
+    "image": ""
+  },
+  {
+    "id": "n-336891a787ff",
+    "topic": "people",
+    "date": "2026-12-12",
+    "title": "У Львові проходить міжнародний фестиваль сучасної імпровізаційної музики Jazz Bez",
+    "text": "У Львові розпочався 26-й міжнародний фестиваль сучасної імпровізаційної музики Jazz Bez, який цьогоріч об’єднав українських і польських музикантів.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4194596-u-lvovi-prohodit-miznarodnij-festival-sucasnoi-improvizacijnoi-muziki-jazz-bez.html",
+    "image": ""
+  },
+  {
     "id": "n-81ebc170eccc",
     "topic": "sport",
     "date": "2026-12-12",
@@ -577,26 +597,6 @@
     "text": "У Харківській та Закарпатських областях у тестовому режимі запустили державний портал «Як вдома?», щоб українці повідомляли про проблеми з централізованим постачанням базових…",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-society/4192959-akso-nemae-svitla-vodi-ci-tepla-v-ukraini-zapustili-v-testovomu-rezimi-portal-ak-vdoma.html",
-    "image": ""
-  },
-  {
-    "id": "n-f18fbcc639b3",
-    "topic": "rebuild",
-    "date": "2026-12-08",
-    "title": "Яремче отримало гранти ЄС на модернізацію теплопостачання та громадський простір",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/u_yaremchi_zaluchili_120_tis_yevro_grantu_na_modernizatsiyu_teplopostachannya_ta_gromadskiy_prostir_n1651764",
-    "image": ""
-  },
-  {
-    "id": "n-e672c94dd3b9",
-    "topic": "sport",
-    "date": "2026-12-08",
-    "title": "\"Буде нокаут\": легенда боксу оцінив шанси Ф'юрі та Джошуа на перемогу",
-    "text": "\"Феєрверки\" розпочнуться вже у третьому раунді, вважає Льюїс.",
-    "source": "УНІАН",
-    "sourceUrl": "https://sport.unian.ua/biy-f-yuri-ta-dzhoshua-ne-trivatime-vsi-raundi-prognoz-legendi-boksu-13584186.html",
     "image": ""
   }
 ]
