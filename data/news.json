@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-574be2a03de0",
+    "topic": "sport",
+    "date": "2026-12-12",
+    "title": "Гераскевич виграв золото етапу Кубка Європи зі скелетону у Кортіні-д'Ампеццо",
+    "text": "Український скелетоніст Владислав Гераскевич здобув золоту медаль на етапі Кубка Європи у Кортіні-д'Ампеццо (Італія).",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4194516-geraskevic-vigrav-zoloto-etapu-kubka-evropi-zi-skeletonu-u-kortinidampecco.html",
+    "image": ""
+  },
+  {
     "id": "n-f46a897c6e19",
     "topic": "sport",
     "date": "2026-12-12",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/insayder_povidomiv_pro_mozhliviy_roman_svitolinoyi_pislya_rozrivu_z_monfisom_n1651753",
-    "image": ""
-  },
-  {
-    "id": "n-ae4f9f217fb1",
-    "topic": "sport",
-    "date": "2026-12-08",
-    "title": "Сьогодні стартує шостий тур основного раунду Ліги чемпіонів УЄФА",
-    "text": "8-9 грудня пройдуть поєдинки 6-го туру основного етапу Ліги чемпіонів УЄФА сезону-2026/27.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192800-sogodni-startue-sostij-tur-osnovnogo-raundu-ligi-cempioniv-uefa.html",
     "image": ""
   }
 ]
