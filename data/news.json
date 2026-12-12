@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-09d0dc46e6b3",
+    "topic": "people",
+    "date": "2026-12-12",
+    "title": "Благодійний аукціон у Вінниці зібрав понад 16,5 мільйона на підтримку військових",
+    "text": "Благодійний аукціон у Вінниці «Клич Легіону» за один вечір зібрав понад 16,5 млн грн на підтримку захисників і захисниць в Силах оборони.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4194619-blagodijnij-aukcion-u-vinnici-zibrav-ponad-165-miljona-na-pidtrimku-vijskovih.html",
+    "image": ""
+  },
+  {
     "id": "n-a4e3a0092eff",
     "topic": "rebuild",
     "date": "2026-12-12",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/na_lvivshhini_nagorodili_9_prizeriv_mizhnarodnih_ta_yevropeyskih_olimpiad_n1651787",
-    "image": ""
-  },
-  {
-    "id": "n-758101af0897",
-    "topic": "rebuild",
-    "date": "2026-12-08",
-    "title": "Якщо немає світла, води чи тепла: в Україні запустили в тестовому режимі портал «Як вдома?»",
-    "text": "У Харківській та Закарпатських областях у тестовому режимі запустили державний портал «Як вдома?», щоб українці повідомляли про проблеми з централізованим постачанням базових…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4192959-akso-nemae-svitla-vodi-ci-tepla-v-ukraini-zapustili-v-testovomu-rezimi-portal-ak-vdoma.html",
     "image": ""
   }
 ]
