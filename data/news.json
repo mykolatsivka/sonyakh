@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-f46a897c6e19",
+    "topic": "sport",
+    "date": "2026-12-12",
+    "title": "Джошуа переміг Ф’юрі та став триразовим чемпіоном світу в надважкій вазі",
+    "text": "Експерти зазначають, що бій видався досить \"нудним\".",
+    "source": "УНІАН",
+    "sourceUrl": "https://sport.unian.ua/dzhoshua-peremig-f-yuri-detali-poyedinku-13589022.html",
+    "image": ""
+  },
+  {
     "id": "n-05daa56d262c",
     "topic": "science",
     "date": "2026-12-12",
@@ -587,16 +597,6 @@
     "text": "8-9 грудня пройдуть поєдинки 6-го туру основного етапу Ліги чемпіонів УЄФА сезону-2026/27.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4192800-sogodni-startue-sostij-tur-osnovnogo-raundu-ligi-cempioniv-uefa.html",
-    "image": ""
-  },
-  {
-    "id": "n-001bcb05fb37",
-    "topic": "rebuild",
-    "date": "2026-12-07",
-    "title": "Укрзалізниця запускає сполучення «поїзд + автобус» до Запоріжжя",
-    "text": "\"Укрзалізниця\" вперше запускає комбіноване сполучення \"поїзд + автобус\" у партнерстві з приватним автоперевізником; із 13 грудня автобусні рейси будуть прив'язані до розкладу…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4192721-ukrzaliznica-zapuskae-spolucenna-poizd-avtobus-do-zaporizza.html",
     "image": ""
   }
 ]
