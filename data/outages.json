@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T22:23:48.549Z",
+ "updatedAt": "2026-12-13T22:36:24.238Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -310,15 +310,14 @@
    "updatedAt": "2026-12-13T22:11:50.407Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-13T19:36:56.974Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-13T22:36:24.238Z"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "14.12.2026 00:00",
+   "sourceUpdated": "14.12.2026 00:30",
    "days": [
     {
      "date": "2026-12-14",
@@ -475,7 +474,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-13T22:11:50.407Z"
+   "updatedAt": "2026-12-13T22:36:24.238Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1975,7 +1974,7 @@
    "updatedAt": "2026-12-13T22:11:50.407Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "13.12.2026 22:55",
    "days": [
     {
@@ -2133,11 +2132,12 @@
      }
     }
    ],
-   "updatedAt": "2026-12-13T22:11:50.407Z"
+   "updatedAt": "2026-12-13T22:11:50.407Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "14.12.2026 00:00",
+   "sourceUpdated": "14.12.2026 00:30",
    "days": [
     {
      "date": "2026-12-14",
@@ -2229,7 +2229,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-13T22:11:50.407Z"
+   "updatedAt": "2026-12-13T22:36:24.238Z"
   },
   "chernivtsi": {
    "days": [],
