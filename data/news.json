@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-4ab84c8c9a4d",
+    "topic": "animals",
+    "date": "2026-12-13",
+    "title": "В Україну прилетіли красиві птахи з тайги: від ягід вони можуть п'яніти й падати з дерев, - орнітологиня",
+    "text": "Якщо ці птахи споживають червоні ягоди, то на їхньому оперенні буде червоний колір.",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/ecology/chomu-omelyuhi-prilitayut-v-ukrajinu-chi-vishchuyut-ci-ptahi-holodnu-zimu-13590066.html",
+    "image": ""
+  },
+  {
     "id": "n-6c5bc71f9e5c",
     "topic": "sport",
     "date": "2026-12-13",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/dlya_potreb_lvivskogo_onkotsentru_hochut_zbuduvati_sonyachnu_elektrostantsiyu_n1651824",
-    "image": ""
-  },
-  {
-    "id": "n-74cb321a632b",
-    "topic": "rebuild",
-    "date": "2026-12-08",
-    "title": "Євросоюз спрямує ще €37 мільйонів на підтримку українців та будівництво укриттів",
-    "text": "Європейський Союз виділив додаткові €12 мільйонів гуманітарної допомоги для підтримки населення України в зимовий період та ще €25 мільйонів грантів спільно з Європейським…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4193080-evrosouz-spramue-se-37-miljoniv-na-pidtrimku-ukrainciv-ta-budivnictvo-ukrittiv.html",
     "image": ""
   }
 ]
