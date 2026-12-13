@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-13T11:36:50.662Z",
+ "updatedAt": "2026-12-13T11:50:09.200Z",
  "regions": {
   "dnipro": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "12.12.2026 22:35",
    "days": [
     {
@@ -417,8 +417,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-13T10:12:11.598Z",
-   "error": "fetch failed"
+   "updatedAt": "2026-12-13T11:50:09.200Z"
   },
   "donetsk": {
    "status": "stale",
@@ -1769,7 +1768,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "13.12.2026 11:22",
+   "sourceUpdated": "13.12.2026 13:47",
    "days": [
     {
      "date": "2026-12-13",
@@ -2135,11 +2134,11 @@
        },
        {
         "from": 630,
-        "to": 990,
+        "to": 810,
         "type": "off"
        },
        {
-        "from": 990,
+        "from": 810,
         "to": 1020,
         "type": "maybe"
        },
@@ -2226,10 +2225,10 @@
      }
     }
    ],
-   "updatedAt": "2026-12-13T09:27:50.446Z"
+   "updatedAt": "2026-12-13T11:50:09.200Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "13.12.2026 11:29",
    "days": [
     {
@@ -2422,7 +2421,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-13T09:39:08.178Z"
+   "updatedAt": "2026-12-13T09:39:08.178Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
