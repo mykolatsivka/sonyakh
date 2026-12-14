@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-e2a0ab8a62ed",
+    "topic": "people",
+    "date": "2026-12-14",
+    "title": "У Херсоні відбувся Х фестиваль «Книжковий Миколай»",
+    "text": "У Херсоні завершився ювілейний, 10-й Південний фестиваль книги і читання \"Книжковий Миколай\", який тривав 5-13 грудня.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4194884-u-hersoni-vidbuvsa-h-festival-knizkovij-mikolaj.html",
+    "image": ""
+  },
+  {
     "id": "n-88cf7e59b261",
     "topic": "rebuild",
     "date": "2026-12-14",
@@ -587,16 +597,6 @@
     "text": "Під час археологічної розвідки на території Полтавської області виявили культурний шар бондарихинської культури з фрагментами ліпленого посуду чорноліської культури.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4193265-arheologi-viavili-na-poltavsini-novi-artefakti-casiv-bronzovogo-viku.html",
-    "image": ""
-  },
-  {
-    "id": "n-b9e7b6ee0674",
-    "topic": "sport",
-    "date": "2026-12-09",
-    "title": "Українець Орлов за три години виграв стартовий матч змагань ATP у Бразилії",
-    "text": "Український тенісист Владислав Орлов успішно стартував на турнірі ATP Challenger у Ріо-де-Жанейро (Бразилія) із призовим фондом $63,000.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4193286-ukrainec-orlov-za-tri-godini-vigrav-startovij-matc-zmagan-atp-u-brazilii.html",
     "image": ""
   }
 ]
