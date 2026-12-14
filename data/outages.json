@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-14T21:25:05.211Z",
+ "updatedAt": "2026-12-14T21:37:04.360Z",
  "regions": {
   "dnipro": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "14.12.2026 15:02",
    "days": [
     {
@@ -317,7 +317,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-14T19:37:27.306Z"
+   "updatedAt": "2026-12-14T19:37:27.306Z",
+   "error": "fetch failed"
   },
   "donetsk": {
    "status": "stale",
@@ -328,7 +329,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "14.12.2026 23:00",
+   "sourceUpdated": "14.12.2026 23:30",
    "days": [
     {
      "date": "2026-12-14",
@@ -485,7 +486,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-14T21:12:30.360Z"
+   "updatedAt": "2026-12-14T21:37:04.360Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -495,7 +496,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "14.12.2026 21:14",
    "days": [
     {
@@ -2274,10 +2275,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-14T19:22:14.524Z"
+   "updatedAt": "2026-12-14T19:22:14.524Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "14.12.2026 22:31",
    "days": [
     {
@@ -2629,13 +2631,288 @@
      }
     }
    ],
-   "updatedAt": "2026-12-14T20:38:17.731Z"
+   "updatedAt": "2026-12-14T20:38:17.731Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": null,
-   "days": [],
-   "updatedAt": "2026-12-14T21:25:05.211Z"
+   "sourceUpdated": "22:00 14.12.2026",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "groups": {
+      "1.1": [
+       {
+        "from": 690,
+        "to": 900,
+        "type": "off"
+       }
+      ],
+      "1.2": [
+       {
+        "from": 690,
+        "to": 900,
+        "type": "off"
+       },
+       {
+        "from": 1110,
+        "to": 1170,
+        "type": "off"
+       }
+      ],
+      "2.1": [
+       {
+        "from": 690,
+        "to": 900,
+        "type": "off"
+       },
+       {
+        "from": 1110,
+        "to": 1320,
+        "type": "off"
+       }
+      ],
+      "2.2": [
+       {
+        "from": 480,
+        "to": 690,
+        "type": "off"
+       },
+       {
+        "from": 1110,
+        "to": 1320,
+        "type": "off"
+       }
+      ],
+      "3.1": [
+       {
+        "from": 480,
+        "to": 690,
+        "type": "off"
+       },
+       {
+        "from": 1110,
+        "to": 1320,
+        "type": "off"
+       }
+      ],
+      "3.2": [
+       {
+        "from": 900,
+        "to": 1110,
+        "type": "off"
+       }
+      ],
+      "4.1": [
+       {
+        "from": 660,
+        "to": 900,
+        "type": "off"
+       },
+       {
+        "from": 1200,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "4.2": [
+       {
+        "from": 540,
+        "to": 660,
+        "type": "off"
+       },
+       {
+        "from": 1110,
+        "to": 1260,
+        "type": "off"
+       }
+      ],
+      "5.1": [
+       {
+        "from": 900,
+        "to": 1110,
+        "type": "off"
+       }
+      ],
+      "5.2": [
+       {
+        "from": 480,
+        "to": 690,
+        "type": "off"
+       },
+       {
+        "from": 1020,
+        "to": 1200,
+        "type": "off"
+       }
+      ],
+      "6.1": [
+       {
+        "from": 900,
+        "to": 1110,
+        "type": "off"
+       },
+       {
+        "from": 1320,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "6.2": [
+       {
+        "from": 900,
+        "to": 1110,
+        "type": "off"
+       }
+      ]
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "groups": {
+      "1.1": [
+       {
+        "from": 570,
+        "to": 750,
+        "type": "off"
+       },
+       {
+        "from": 960,
+        "to": 1200,
+        "type": "off"
+       }
+      ],
+      "1.2": [
+       {
+        "from": 840,
+        "to": 1080,
+        "type": "off"
+       },
+       {
+        "from": 1320,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "2.1": [
+       {
+        "from": 900,
+        "to": 1140,
+        "type": "off"
+       },
+       {
+        "from": 1380,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "2.2": [
+       {
+        "from": 360,
+        "to": 570,
+        "type": "off"
+       },
+       {
+        "from": 750,
+        "to": 900,
+        "type": "off"
+       }
+      ],
+      "3.1": [
+       {
+        "from": 750,
+        "to": 960,
+        "type": "off"
+       },
+       {
+        "from": 1320,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "3.2": [
+       {
+        "from": 540,
+        "to": 750,
+        "type": "off"
+       },
+       {
+        "from": 990,
+        "to": 1200,
+        "type": "off"
+       }
+      ],
+      "4.1": [
+       {
+        "from": 960,
+        "to": 1170,
+        "type": "off"
+       }
+      ],
+      "4.2": [
+       {
+        "from": 360,
+        "to": 540,
+        "type": "off"
+       },
+       {
+        "from": 1140,
+        "to": 1320,
+        "type": "off"
+       }
+      ],
+      "5.1": [
+       {
+        "from": 540,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 1230,
+        "to": 1320,
+        "type": "off"
+       }
+      ],
+      "5.2": [
+       {
+        "from": 360,
+        "to": 540,
+        "type": "off"
+       },
+       {
+        "from": 750,
+        "to": 960,
+        "type": "off"
+       }
+      ],
+      "6.1": [
+       {
+        "from": 600,
+        "to": 750,
+        "type": "off"
+       },
+       {
+        "from": 1080,
+        "to": 1230,
+        "type": "off"
+       }
+      ],
+      "6.2": [
+       {
+        "from": 810,
+        "to": 990,
+        "type": "off"
+       },
+       {
+        "from": 1170,
+        "to": 1380,
+        "type": "off"
+       }
+      ]
+     }
+    }
+   ],
+   "updatedAt": "2026-12-14T21:37:04.360Z"
   },
   "mykolaiv": {
    "status": "ok",
@@ -3678,7 +3955,7 @@
    "updatedAt": "2026-12-14T20:13:08.697Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "14.12.2026 21:52",
    "days": [
     {
@@ -3990,11 +4267,12 @@
      }
     }
    ],
-   "updatedAt": "2026-12-14T21:25:05.211Z"
+   "updatedAt": "2026-12-14T21:25:05.211Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "14.12.2026 23:00",
+   "sourceUpdated": "14.12.2026 23:30",
    "days": [
     {
      "date": "2026-12-14",
@@ -4250,7 +4528,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-14T21:12:30.360Z"
+   "updatedAt": "2026-12-14T21:37:04.360Z"
   },
   "chernivtsi": {
    "days": [],
