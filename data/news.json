@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-8bbe541a9a96",
+    "topic": "science",
+    "date": "2026-12-14",
+    "title": "Фільм «Ти - Космос» здобув дві нагороди Effie Awards Ukraine",
+    "text": "Науково-фантастичний фільм «Ти - Космос» режисера Павла Острікова здобув дві нагороди Effie Awards Ukraine.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4195060-film-ti-kosmos-zdobuv-dvi-nagorodi-effie-awards-ukraine.html",
+    "image": ""
+  },
+  {
+    "id": "n-320999058197",
+    "topic": "sport",
+    "date": "2026-12-14",
+    "title": "УПЛ: футболісти «Оболоні» перемогли «Епіцентр» у передостанній грі року",
+    "text": "У чемпіонаті України з футболу серед команд Прем'єр-ліги (УПЛ) у понеділок завершився поєдинок між київською «Оболонню» та «Епіцентром» з Кам'янця-Подільського.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4195075-upl-futbolisti-oboloni-peremogli-epicentr-u-peredostannij-gri-roku.html",
+    "image": ""
+  },
+  {
     "id": "n-19fcd1f8a620",
     "topic": "rebuild",
     "date": "2026-12-14",
@@ -577,26 +597,6 @@
     "text": "Розмінування має входити в проєкти відновлення інфраструктури з першого етапу планування.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4193386-rozminuvanna-i-vidbudova-u-minekonomiki-proveli-zustric-iz-vikonavcim-direktorom-unops.html",
-    "image": ""
-  },
-  {
-    "id": "n-a32f209718cd",
-    "topic": "sport",
-    "date": "2026-12-09",
-    "title": "«Полісся» зміцнило лідерство у футбольній Прем'єр-лізі України",
-    "text": "Футболісти житомирського \"Полісся\" виграли у середу перенесений гостьовий матч 11-го туру проти ковалівського \"Колоса\" у чемпіонаті України серед клубів української…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4193399-polissa-zmicnilo-liderstvo-u-futbolnij-premerlizi-ukraini.html",
-    "image": ""
-  },
-  {
-    "id": "n-dbf2b21bec4d",
-    "topic": "rebuild",
-    "date": "2026-12-09",
-    "title": "Україна на конференції ООН в ОАЕ залучає міжнародний досвід для відновлення водного сектору",
-    "text": "Конференція ООН з питань водних ресурсів розпочалася в Абу-Дабі (ОАЕ); її цьогорічна мета – прискорити досягнення Цілі сталого розвитку 6 щодо забезпечення доступності…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4193390-ukraina-na-konferencii-oon-v-oae-zalucae-miznarodnij-dosvid-dla-vidnovlenna-vodnogo-sektoru.html",
     "image": ""
   }
 ]
