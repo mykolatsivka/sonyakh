@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-1b18b437ca5c",
+    "topic": "science",
+    "date": "2026-12-14",
+    "title": "Пам'ять — це не про минуле, це про сьогодні і про майбутнє",
+    "text": "Лауреатка премії УП100 Катерина Семенюк розмірковує про майбутнє України, цінність пам'яті та шлях до свободи після 2022 року.",
+    "source": "Українська правда",
+    "sourceUrl": "https://www.pravda.com.ua/columns/2026/12/14/8067690/",
+    "image": ""
+  },
+  {
+    "id": "n-ffd7dfc18e06",
+    "topic": "rebuild",
+    "date": "2026-12-14",
+    "title": "У норвезькому Буде відкрили українську книжкову з виданнями із Сумщини",
+    "text": "В муніципальній бібліотеці Stormen у норвезькому місті Буде відкрили українську книжкову поличку, до якої Сумська область передала 32 україномовні видання.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4195110-u-norvezkomu-bude-vidkrili-ukrainsku-knizkovu-z-vidannami-iz-sumsini.html",
+    "image": ""
+  },
+  {
     "id": "n-8bbe541a9a96",
     "topic": "science",
     "date": "2026-12-14",
@@ -577,26 +597,6 @@
     "text": "В Чернігові ввечері 9 грудня ворог поцілив в дитячий садок.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4193567-v-cernigovi-vorog-pociliv-v-ditacij-sadok.html",
-    "image": ""
-  },
-  {
-    "id": "n-7af7f4902455",
-    "topic": "rebuild",
-    "date": "2026-12-09",
-    "title": "У Львові відкрили новий центр з оформлення закордонних паспортів",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/u_lvovi_vidkrili_noviy_tsentr_z_vigotovlennya_zakordonnih_pasportiv_n1651911",
-    "image": ""
-  },
-  {
-    "id": "n-485f7e75b980",
-    "topic": "rebuild",
-    "date": "2026-12-09",
-    "title": "Розмінування і відбудова: у Мінекономіки провели зустріч із виконавчим директором ЮНОПС",
-    "text": "Розмінування має входити в проєкти відновлення інфраструктури з першого етапу планування.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4193386-rozminuvanna-i-vidbudova-u-minekonomiki-proveli-zustric-iz-vikonavcim-direktorom-unops.html",
     "image": ""
   }
 ]
