@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T01:30:52.045Z",
+ "updatedAt": "2026-12-14T01:53:52.091Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -318,7 +318,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "14.12.2026 03:00",
+   "sourceUpdated": "14.12.2026 03:30",
    "days": [
     {
      "date": "2026-12-14",
@@ -475,7 +475,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-14T01:06:01.885Z"
+   "updatedAt": "2026-12-14T01:53:52.091Z"
   },
   "zaporizhzhia": {
    "days": [],
