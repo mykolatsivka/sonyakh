@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-1ba6aa05320f",
+    "topic": "rebuild",
+    "date": "2026-12-15",
+    "title": "У Києві відновили рух відремонтованим мостом на проспекті Бажана",
+    "text": "У Києві відновили рух автомобілів та пішоходів відремонтованим шляхопроводом на проспекті Бажана біля метро «Осокорки».",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4195431-u-kievi-vidnovili-ruh-vidremontovanim-mostom-na-prospekti-bazana.html",
+    "image": ""
+  },
+  {
+    "id": "n-d8a5a8a5b1e9",
+    "topic": "science",
+    "date": "2026-12-15",
+    "title": "Мінкульт у 2027 році планує відновити держзакупівлі книжок для публічних бібліотек",
+    "text": "Міністерство культури України вперше з 2021 року планує відновити державні закупівлі книжок у 2027 році для публічних бібліотек.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4195439-minkult-u-2027-roci-planue-vidnoviti-derzzakupivli-knizok-dla-publicnih-bibliotek.html",
+    "image": ""
+  },
+  {
     "id": "n-9757c32906cb",
     "topic": "sport",
     "date": "2026-12-15",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/u_ssha_vidkrili_mist_tilki_dlya_tvarin_proyekt_dopomagaye_vryatuvati_populyatsiyu_pum_n1651875",
-    "image": ""
-  },
-  {
-    "id": "n-f0e078eecfae",
-    "topic": "people",
-    "date": "2026-12-10",
-    "title": "У Раді Європи представники 25 країн долучилися до різдвяного ярмарку на підтримку українських дітей",
-    "text": "У Палаці Європи у Страсбурзі відбувся благодійний різдвяний ярмарок за участю представників 25 країн.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4193992-u-radi-evropi-predstavniki-25-krain-dolucilisa-do-rizdvanogo-armarku-na-pidtrimku-ukrainskih-ditej.html",
-    "image": ""
-  },
-  {
-    "id": "n-af2b5c44bd82",
-    "topic": "science",
-    "date": "2026-12-10",
-    "title": "Оголошені учасники другого туру на здобуття Шевченківської премії",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/ogolosheni_uchasniki_drugogo_turu_na_zdobuttya_shevchenkivskoyi_premiyi_n1652012",
     "image": ""
   }
 ]
