@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-9757c32906cb",
+    "topic": "sport",
+    "date": "2026-12-15",
+    "title": "У Києві фінішував командний чемпіонат України з синхронного плавання",
+    "text": "Завершилися змагання командного чемпіонату України з синхронного плавання, який проходив у київському спортивному центрі Liko Sportlife Olimpiyskyi.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4195425-u-kievi-finisuvav-komandnij-cempionat-ukraini-z-sinhronnogo-plavanna.html",
+    "image": ""
+  },
+  {
     "id": "n-e38b5d1765fb",
     "topic": "science",
     "date": "2026-12-15",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/ogolosheni_uchasniki_drugogo_turu_na_zdobuttya_shevchenkivskoyi_premiyi_n1652012",
-    "image": ""
-  },
-  {
-    "id": "n-03254194087c",
-    "topic": "sport",
-    "date": "2026-12-10",
-    "title": "Українець Кравченко - у чвертьфіналі змагань ATP у Копенгагені",
-    "text": "Український тенісист Георгій Кравченко переміг у четвер у матчі другого раунду змагань ATP Challenger у столиці Данії із призовим фондом €56,700 і вийшов до 1/4 фіналу.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4193824-ukrainec-kravcenko-u-cvertfinali-zmagan-atp-u-kopengageni.html",
     "image": ""
   }
 ]
