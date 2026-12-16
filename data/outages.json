@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-16T12:27:52.447Z",
+ "updatedAt": "2026-12-16T12:38:05.146Z",
  "regions": {
   "dnipro": {
    "status": "ok",
-   "sourceUpdated": "15.12.2026 22:19",
+   "sourceUpdated": "16.12.2026 14:31",
    "days": [
     {
      "date": "2026-12-16",
@@ -211,7 +211,7 @@
        },
        {
         "from": 960,
-        "to": 1170,
+        "to": 1200,
         "type": "off"
        }
       ],
@@ -279,7 +279,7 @@
        },
        {
         "from": 1140,
-        "to": 1440,
+        "to": 1200,
         "type": "off"
        }
       ],
@@ -312,6 +312,11 @@
         "type": "off"
        },
        {
+        "from": 900,
+        "to": 990,
+        "type": "off"
+       },
+       {
         "from": 1140,
         "to": 1440,
         "type": "off"
@@ -330,7 +335,7 @@
        },
        {
         "from": 780,
-        "to": 990,
+        "to": 1170,
         "type": "off"
        },
        {
@@ -342,7 +347,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T12:27:52.447Z"
+   "updatedAt": "2026-12-16T12:38:05.146Z"
   },
   "donetsk": {
    "status": "stale",
@@ -353,7 +358,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "16.12.2026 14:00",
+   "sourceUpdated": "16.12.2026 14:30",
    "days": [
     {
      "date": "2026-12-16",
@@ -510,7 +515,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T12:14:41.787Z"
+   "updatedAt": "2026-12-16T12:38:05.146Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -2677,7 +2682,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "16.12.2026 14:00",
+   "sourceUpdated": "16.12.2026 14:30",
    "days": [
     {
      "date": "2026-12-16",
@@ -2809,7 +2814,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T12:14:41.787Z"
+   "updatedAt": "2026-12-16T12:38:05.146Z"
   },
   "chernivtsi": {
    "days": [],
