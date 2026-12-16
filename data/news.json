@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-04652ad107e5",
+    "topic": "sport",
+    "date": "2026-12-16",
+    "title": "«Парі Сен-Жермен» вдруге поспіль виграв Міжконтинентальний кубок ФІФА",
+    "text": "Футболісти французького клубу «Парі Сен-Жермен» відстояли звання чинного володаря Міжконтинентального кубка ФІФА.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4196106-pari-senzermen-vdruge-pospil-vigrav-mizkontinentalnij-kubok-fifa.html",
+    "image": ""
+  },
+  {
     "id": "n-8fb23596d0b4",
     "topic": "rebuild",
     "date": "2026-12-16",
@@ -587,16 +597,6 @@
     "text": "Благодійний аукціон у Вінниці «Клич Легіону» за один вечір зібрав понад 16,5 млн грн на підтримку захисників і захисниць в Силах оборони.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4194619-blagodijnij-aukcion-u-vinnici-zibrav-ponad-165-miljona-na-pidtrimku-vijskovih.html",
-    "image": ""
-  },
-  {
-    "id": "n-a4e3a0092eff",
-    "topic": "rebuild",
-    "date": "2026-12-12",
-    "title": "На Запоріжжі відновили рух усіма мостами",
-    "text": "У Запорізькій області рух усіма мостами вже відновлено.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4194599-na-zaporizzi-vidnovili-ruh-usima-mostami.html",
     "image": ""
   }
 ]
