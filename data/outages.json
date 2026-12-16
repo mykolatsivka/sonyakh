@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T00:48:26.020Z",
+ "updatedAt": "2026-12-16T01:10:58.619Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -351,8 +351,8 @@
    "updatedAt": "2026-12-16T00:48:26.020Z"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "16.12.2026 01:30",
+   "status": "ok",
+   "sourceUpdated": "16.12.2026 03:00",
    "days": [
     {
      "date": "2026-12-16",
@@ -509,8 +509,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-15T23:37:13.207Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-16T01:10:58.619Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1453,7 +1452,7 @@
   },
   "kyiv": {
    "status": "ok",
-   "sourceUpdated": "16.12.2026 00:31",
+   "sourceUpdated": "16.12.2026 03:05",
    "days": [
     {
      "date": "2026-12-16",
@@ -1461,7 +1460,7 @@
       "1.1": [
        {
         "from": 180,
-        "to": 510,
+        "to": 450,
         "type": "off"
        },
        {
@@ -1473,31 +1472,36 @@
       "1.2": [
        {
         "from": 180,
-        "to": 630,
+        "to": 450,
         "type": "off"
        },
        {
         "from": 780,
-        "to": 1110,
+        "to": 1230,
         "type": "off"
        }
       ],
       "2.1": [
        {
         "from": 180,
-        "to": 450,
+        "to": 510,
         "type": "off"
        },
        {
         "from": 840,
+        "to": 1110,
+        "type": "off"
+       },
+       {
+        "from": 1230,
         "to": 1260,
         "type": "off"
        }
       ],
       "2.2": [
        {
-        "from": 180,
-        "to": 450,
+        "from": 360,
+        "to": 630,
         "type": "off"
        },
        {
@@ -1630,7 +1634,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-15T22:39:18.696Z"
+   "updatedAt": "2026-12-16T01:10:58.619Z"
   },
   "lviv": {
    "status": "ok",
@@ -2677,7 +2681,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "16.12.2026 02:30",
+   "sourceUpdated": "16.12.2026 03:00",
    "days": [
     {
      "date": "2026-12-16",
@@ -2809,7 +2813,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T00:48:26.020Z"
+   "updatedAt": "2026-12-16T01:10:58.619Z"
   },
   "chernivtsi": {
    "days": [],
