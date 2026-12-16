@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-9427dfc51ed2",
+    "topic": "rebuild",
+    "date": "2026-12-16",
+    "title": "Безоплатний проїзд запустили в 22 містах - скільки людей скористалися програмою за першу добу",
+    "text": "У 22 містах, включених до програми «Державні маршрути підтримки», безоплатним проїздом за добу скористалися близько 1,3 млн людей.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4195773-bezoplatnij-proizd-zapustili-v-22-mistah-skilki-ludej-skoristalisa-programou-za-persu-dobu.html",
+    "image": ""
+  },
+  {
+    "id": "n-c878dc42acea",
+    "topic": "sport",
+    "date": "2026-12-16",
+    "title": "Штангіст Рубановський - срібний призер кваліфікаційного турніру Олімпіади",
+    "text": "У Досі (Катар) триває перший спеціальний рейтинговий турнір з важкої атлетики, результати якого впливатимуть на боротьбу за олімпійські ліцензії на Ігри-2028.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4195781-stangist-rubanovskij-sribnij-prizer-kvalifikacijnogo-turniru-olimpiadi.html",
+    "image": ""
+  },
+  {
     "id": "n-497c1c850b12",
     "topic": "science",
     "date": "2026-12-16",
@@ -577,26 +597,6 @@
     "text": "Не лише Агата Крісті: 8 найкращих фільмів-детективів у стилі письменниці",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/ne_lishe_agata_kristi_naykrashhi_detektivi_v_stili_pismennitsi_n1652050",
-    "image": ""
-  },
-  {
-    "id": "n-361df3a91586",
-    "topic": "people",
-    "date": "2026-12-11",
-    "title": "Конкурс «Найкращий книжковий дизайн 2026» оголосив переможців",
-    "text": "Міжнародний фестиваль «Книжковий Арсенал» визначив переможців десятого конкурсу «Найкращий книжковий дизайн - 2026».",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4194215-konkurs-najkrasij-knizkovij-dizajn-2026-ogolosiv-peremozciv.html",
-    "image": ""
-  },
-  {
-    "id": "n-940fe53d8fda",
-    "topic": "science",
-    "date": "2026-12-11",
-    "title": "Шестеро львівських студентів отримають по 100 тис. грн за найкращі результати НМТ",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/shestero_lvivskih_studentiv_otrimayut_po_100_tis_grn_za_naykrashhi_rezultati_nmt_n1652052",
     "image": ""
   }
 ]
