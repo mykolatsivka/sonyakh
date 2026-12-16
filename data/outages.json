@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-16T04:12:16.213Z",
+ "updatedAt": "2026-12-16T04:23:45.651Z",
  "regions": {
   "dnipro": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "15.12.2026 22:19",
    "days": [
     {
@@ -342,7 +342,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T00:48:26.020Z"
+   "updatedAt": "2026-12-16T00:48:26.020Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "donetsk": {
    "status": "stale",
@@ -520,7 +521,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "15.12.2026 21:37",
    "days": [
     {
@@ -1449,11 +1450,12 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T02:35:47.609Z"
+   "updatedAt": "2026-12-16T02:35:47.609Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
    "status": "ok",
-   "sourceUpdated": "16.12.2026 05:54",
+   "sourceUpdated": "16.12.2026 06:21",
    "days": [
     {
      "date": "2026-12-16",
@@ -1478,7 +1480,7 @@
        },
        {
         "from": 780,
-        "to": 1230,
+        "to": 1260,
         "type": "off"
        }
       ],
@@ -1492,16 +1494,11 @@
         "from": 840,
         "to": 1110,
         "type": "off"
-       },
-       {
-        "from": 1230,
-        "to": 1260,
-        "type": "off"
        }
       ],
       "2.2": [
        {
-        "from": 420,
+        "from": 360,
         "to": 630,
         "type": "off"
        },
@@ -1635,7 +1632,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T04:12:16.213Z"
+   "updatedAt": "2026-12-16T04:23:45.651Z"
   },
   "lviv": {
    "status": "ok",
@@ -2485,7 +2482,7 @@
    "updatedAt": "2026-12-16T02:49:35.092Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2026 05:22",
    "days": [
     {
@@ -2668,7 +2665,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T04:12:16.213Z"
+   "updatedAt": "2026-12-16T04:12:16.213Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
