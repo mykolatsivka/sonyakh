@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T04:35:31.015Z",
+ "updatedAt": "2026-12-16T04:49:33.126Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -520,7 +520,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "15.12.2026 21:37",
    "days": [
     {
@@ -1449,10 +1449,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T04:35:31.015Z"
+   "updatedAt": "2026-12-16T04:35:31.015Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2026 06:21",
    "days": [
     {
@@ -1630,7 +1631,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T04:23:45.651Z"
+   "updatedAt": "2026-12-16T04:23:45.651Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
@@ -1770,7 +1772,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "16.12.2026 04:47",
+   "sourceUpdated": "16.12.2026 06:40",
    "days": [
     {
      "date": "2026-12-16",
@@ -1876,12 +1878,12 @@
         "type": "maybe"
        },
        {
-        "from": 480,
-        "to": 510,
+        "from": 420,
+        "to": 450,
         "type": "maybe"
        },
        {
-        "from": 510,
+        "from": 450,
         "to": 570,
         "type": "off"
        },
@@ -1938,12 +1940,12 @@
         "type": "maybe"
        },
        {
-        "from": 480,
-        "to": 510,
+        "from": 420,
+        "to": 450,
         "type": "maybe"
        },
        {
-        "from": 510,
+        "from": 450,
         "to": 570,
         "type": "off"
        },
@@ -2477,11 +2479,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T02:49:35.092Z"
+   "updatedAt": "2026-12-16T04:49:33.126Z"
   },
   "odesa": {
    "status": "ok",
-   "sourceUpdated": "16.12.2026 05:22",
+   "sourceUpdated": "16.12.2026 06:41",
    "days": [
     {
      "date": "2026-12-16",
@@ -2541,6 +2543,11 @@
         "type": "off"
        },
        {
+        "from": 420,
+        "to": 480,
+        "type": "off"
+       },
+       {
         "from": 600,
         "to": 840,
         "type": "off"
@@ -2582,7 +2589,7 @@
       ],
       "4.2": [
        {
-        "from": 480,
+        "from": 420,
         "to": 840,
         "type": "off"
        },
@@ -2663,7 +2670,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T04:35:31.015Z"
+   "updatedAt": "2026-12-16T04:49:33.126Z"
   },
   "rivne": {
    "status": "ok",
