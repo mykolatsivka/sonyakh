@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-16T20:35:45.481Z",
+ "updatedAt": "2026-12-16T20:49:21.402Z",
  "regions": {
   "dnipro": {
-   "status": "stale",
-   "sourceUpdated": "15.12.2026 22:19",
+   "status": "ok",
+   "sourceUpdated": "16.12.2026 21:45",
    "days": [
     {
      "date": "2026-12-16",
@@ -191,11 +191,6 @@
         "from": 780,
         "to": 1170,
         "type": "off"
-       },
-       {
-        "from": 1320,
-        "to": 1440,
-        "type": "off"
        }
       ],
       "2.1": [
@@ -211,7 +206,7 @@
        },
        {
         "from": 960,
-        "to": 1170,
+        "to": 1200,
         "type": "off"
        }
       ],
@@ -279,6 +274,11 @@
        },
        {
         "from": 1140,
+        "to": 1200,
+        "type": "off"
+       },
+       {
+        "from": 1320,
         "to": 1440,
         "type": "off"
        }
@@ -312,6 +312,11 @@
         "type": "off"
        },
        {
+        "from": 900,
+        "to": 990,
+        "type": "off"
+       },
+       {
         "from": 1140,
         "to": 1440,
         "type": "off"
@@ -330,7 +335,7 @@
        },
        {
         "from": 780,
-        "to": 990,
+        "to": 1170,
         "type": "off"
        },
        {
@@ -340,10 +345,350 @@
        }
       ]
      }
+    },
+    {
+     "date": "2026-12-17",
+     "groups": {
+      "1.1": [
+       {
+        "from": 60,
+        "to": 450,
+        "type": "off"
+       },
+       {
+        "from": 600,
+        "to": 990,
+        "type": "off"
+       },
+       {
+        "from": 1140,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "10.1": [
+       {
+        "from": 0,
+        "to": 270,
+        "type": "off"
+       },
+       {
+        "from": 420,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 960,
+        "to": 1350,
+        "type": "off"
+       }
+      ],
+      "11.1": [
+       {
+        "from": 0,
+        "to": 270,
+        "type": "off"
+       },
+       {
+        "from": 420,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 960,
+        "to": 1350,
+        "type": "off"
+       }
+      ],
+      "12.1": [
+       {
+        "from": 0,
+        "to": 270,
+        "type": "off"
+       },
+       {
+        "from": 420,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 960,
+        "to": 1350,
+        "type": "off"
+       }
+      ],
+      "13.1": [
+       {
+        "from": 60,
+        "to": 450,
+        "type": "off"
+       },
+       {
+        "from": 600,
+        "to": 990,
+        "type": "off"
+       },
+       {
+        "from": 1140,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "14.1": [
+       {
+        "from": 60,
+        "to": 450,
+        "type": "off"
+       },
+       {
+        "from": 600,
+        "to": 990,
+        "type": "off"
+       },
+       {
+        "from": 1140,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "15.1": [
+       {
+        "from": 0,
+        "to": 90,
+        "type": "off"
+       },
+       {
+        "from": 240,
+        "to": 630,
+        "type": "off"
+       },
+       {
+        "from": 780,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1320,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "16.1": [
+       {
+        "from": 0,
+        "to": 90,
+        "type": "off"
+       },
+       {
+        "from": 240,
+        "to": 630,
+        "type": "off"
+       },
+       {
+        "from": 780,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1320,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "17.1": [
+       {
+        "from": 0,
+        "to": 270,
+        "type": "off"
+       },
+       {
+        "from": 420,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 960,
+        "to": 1350,
+        "type": "off"
+       }
+      ],
+      "18.1": [
+       {
+        "from": 0,
+        "to": 270,
+        "type": "off"
+       },
+       {
+        "from": 420,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 960,
+        "to": 1350,
+        "type": "off"
+       }
+      ],
+      "2.1": [
+       {
+        "from": 60,
+        "to": 450,
+        "type": "off"
+       },
+       {
+        "from": 600,
+        "to": 990,
+        "type": "off"
+       },
+       {
+        "from": 1140,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "3.1": [
+       {
+        "from": 60,
+        "to": 450,
+        "type": "off"
+       },
+       {
+        "from": 600,
+        "to": 990,
+        "type": "off"
+       },
+       {
+        "from": 1140,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "4.1": [
+       {
+        "from": 60,
+        "to": 450,
+        "type": "off"
+       },
+       {
+        "from": 600,
+        "to": 990,
+        "type": "off"
+       },
+       {
+        "from": 1140,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "5.1": [
+       {
+        "from": 0,
+        "to": 90,
+        "type": "off"
+       },
+       {
+        "from": 240,
+        "to": 630,
+        "type": "off"
+       },
+       {
+        "from": 780,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1320,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "6.1": [
+       {
+        "from": 0,
+        "to": 90,
+        "type": "off"
+       },
+       {
+        "from": 240,
+        "to": 630,
+        "type": "off"
+       },
+       {
+        "from": 780,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1320,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "7.1": [
+       {
+        "from": 0,
+        "to": 90,
+        "type": "off"
+       },
+       {
+        "from": 240,
+        "to": 630,
+        "type": "off"
+       },
+       {
+        "from": 780,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1320,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "8.1": [
+       {
+        "from": 0,
+        "to": 90,
+        "type": "off"
+       },
+       {
+        "from": 240,
+        "to": 630,
+        "type": "off"
+       },
+       {
+        "from": 780,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1320,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "9.1": [
+       {
+        "from": 0,
+        "to": 270,
+        "type": "off"
+       },
+       {
+        "from": 420,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 960,
+        "to": 1350,
+        "type": "off"
+       }
+      ]
+     }
     }
    ],
-   "updatedAt": "2026-12-16T20:21:42.550Z",
-   "error": "fetch failed"
+   "updatedAt": "2026-12-16T20:49:21.402Z"
   },
   "donetsk": {
    "status": "stale",
@@ -521,7 +866,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2026 20:07",
    "days": [
     {
@@ -2350,11 +2695,10 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T20:11:23.561Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-16T20:49:21.402Z"
   },
   "kyiv": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2026 21:56",
    "days": [
     {
@@ -2706,8 +3050,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T20:21:42.550Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-16T20:49:21.402Z"
   },
   "lviv": {
    "status": "ok",
