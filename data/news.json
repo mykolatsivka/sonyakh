@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-42391d229d76",
+    "topic": "science",
+    "date": "2026-12-16",
+    "title": "Значок супутника на екрані iPhone: що він означає і як ним користуватися",
+    "text": "Доступність послуги залежить від країни та регіону.",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/techno/gadgets/znachok-suputnika-na-ekrani-telefonu-koli-vin-z-yavlyayetsya-i-shcho-oznachaye-13593246.html",
+    "image": ""
+  },
+  {
+    "id": "n-b556b004ac3c",
+    "topic": "science",
+    "date": "2026-12-16",
+    "title": "У Львові оголосили трьох переможниць «Освітньої премії Львова», які отримають 100 тис. грн",
+    "text": "У Львові оголосили переможниць «Освітньої премії Львова – 2026»",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/osvitnya_premiya_lvova_2026_tri_peremozhnitsi_otrimayut_po_100_tisyach_griven_n1652414",
+    "image": ""
+  },
+  {
     "id": "n-436b1393a8a7",
     "topic": "sport",
     "date": "2026-12-16",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/v_abu_dabi_vidkrili_muzey_guggengayma_yak_viglyadaye_nezvichayna_budivlya_n1652096",
-    "image": ""
-  },
-  {
-    "id": "n-4b816a750543",
-    "topic": "sport",
-    "date": "2026-12-11",
-    "title": "В Ужгороді відбувся фінал чемпіонату України з кібербезпеки - технологічний спорт внесли до ЄСКУ",
-    "text": "В Ужгороді пройшов фінал чемпіонату України-2026 з технологічного спорту в дисципліні CTF (кібербезпека), у якому взяли участь 45 команд із різних регіонів країни.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4194415-v-uzgorodi-vidbuvsa-final-cempionatu-ukraini-z-kiberbezpeki-tehnologicnij-sport-vnesli-do-esku.html",
-    "image": ""
-  },
-  {
-    "id": "n-42a307ae9fa1",
-    "topic": "sport",
-    "date": "2026-12-11",
-    "title": "\"Черкаські Мавпи\" здобули вольову перемогу над \"Хмельницьким\" у баскетбольній Суперлізі",
-    "text": "У баскетбольній Суперлізі України відбувся черговий поєдинок регулярного чемпіонату.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4194397-cerkaski-mavpi-zdobuli-volovu-peremogu-nad-hmelnickim-u-basketbolnij-superlizi.html",
     "image": ""
   }
 ]
