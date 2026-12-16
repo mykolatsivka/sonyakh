@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-16T19:37:18.065Z",
+ "updatedAt": "2026-12-16T19:49:57.705Z",
  "regions": {
   "dnipro": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2026 14:31",
    "days": [
     {
@@ -347,7 +347,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T15:19:52.561Z"
+   "updatedAt": "2026-12-16T15:19:52.561Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "donetsk": {
    "status": "stale",
@@ -525,7 +526,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2026 20:07",
    "days": [
     {
@@ -2354,10 +2355,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T18:49:28.506Z"
+   "updatedAt": "2026-12-16T18:49:28.506Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2026 21:29",
    "days": [
     {
@@ -2530,11 +2532,12 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T19:37:18.065Z"
+   "updatedAt": "2026-12-16T19:37:18.065Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": "19:35 16.12.2026",
+   "sourceUpdated": "21:43 16.12.2026",
    "days": [
     {
      "date": "2026-12-16",
@@ -2620,7 +2623,7 @@
        },
        {
         "from": 1230,
-        "to": 1440,
+        "to": 1320,
         "type": "off"
        }
       ],
@@ -2780,7 +2783,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T19:19:48.382Z"
+   "updatedAt": "2026-12-16T19:49:57.705Z"
   },
   "mykolaiv": {
    "status": "ok",
@@ -4153,7 +4156,7 @@
    "updatedAt": "2026-12-16T19:19:48.382Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2026 21:23",
    "days": [
     {
@@ -4336,7 +4339,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-16T19:37:18.065Z"
+   "updatedAt": "2026-12-16T19:37:18.065Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
