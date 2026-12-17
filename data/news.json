@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-51d4d5fdc75d",
+    "topic": "animals",
+    "date": "2026-12-17",
+    "title": "У Києві затвердила нові правила утримання домашніх тварин: що змінилося",
+    "text": "Київська міська рада ухвалила нові правила утримання та поводження з домашніми тваринами у Києві.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4196479-u-kievi-zatverdila-novi-pravila-utrimanna-domasnih-tvarin-so-zminilosa.html",
+    "image": ""
+  },
+  {
+    "id": "n-0d763b686d43",
+    "topic": "science",
+    "date": "2026-12-17",
+    "title": "Пішов із життя відомий етнограф і дослідник культури Буковини Микола Шкрібляк",
+    "text": "16 грудня на 68-му році життя відійшов у вічність Микола Шкрібляк — відомий український етнограф, журналіст, дослідник народного мистецтва, майстер вишивки та писанкарства,…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4196476-pisov-iz-zitta-vidomij-etnograf-i-doslidnik-kulturi-bukovini-mikola-skriblak.html",
+    "image": ""
+  },
+  {
     "id": "n-050fc7569fd1",
     "topic": "rebuild",
     "date": "2026-12-17",
@@ -577,26 +597,6 @@
     "text": "В муніципальній бібліотеці Stormen у норвезькому місті Буде відкрили українську книжкову поличку, до якої Сумська область передала 32 україномовні видання.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4195110-u-norvezkomu-bude-vidkrili-ukrainsku-knizkovu-z-vidannami-iz-sumsini.html",
-    "image": ""
-  },
-  {
-    "id": "n-8bbe541a9a96",
-    "topic": "science",
-    "date": "2026-12-14",
-    "title": "Фільм «Ти - Космос» здобув дві нагороди Effie Awards Ukraine",
-    "text": "Науково-фантастичний фільм «Ти - Космос» режисера Павла Острікова здобув дві нагороди Effie Awards Ukraine.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4195060-film-ti-kosmos-zdobuv-dvi-nagorodi-effie-awards-ukraine.html",
-    "image": ""
-  },
-  {
-    "id": "n-320999058197",
-    "topic": "sport",
-    "date": "2026-12-14",
-    "title": "УПЛ: футболісти «Оболоні» перемогли «Епіцентр» у передостанній грі року",
-    "text": "У чемпіонаті України з футболу серед команд Прем'єр-ліги (УПЛ) у понеділок завершився поєдинок між київською «Оболонню» та «Епіцентром» з Кам'янця-Подільського.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4195075-upl-futbolisti-oboloni-peremogli-epicentr-u-peredostannij-gri-roku.html",
     "image": ""
   }
 ]
