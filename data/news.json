@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-0eb7891be632",
+    "topic": "sport",
+    "date": "2026-12-17",
+    "title": "Українець Михайлюк уперше в сезоні вийшов у стартовій п'ятірці «Юти»",
+    "text": "Захисник національної збірної України Святослав Михайлюк уперше в сезоні вийшов у стартовій п'ятірці клубу \"Юта\" у матчі регулярного чемпіонату північноамериканської…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4196198-ukrainec-mihajluk-uperse-v-sezoni-vijsov-u-startovij-patirci-uti.html",
+    "image": ""
+  },
+  {
+    "id": "n-07c24aef706e",
+    "topic": "science",
+    "date": "2026-12-17",
+    "title": "Триває голосування за восьмого фіналіста Нацвідбору на «Євробачення-2027»",
+    "text": "Розпочалось голосування за восьмого фіналіста Нацвідбору на «Євробачення-2027»",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/rozpochalos_golosuvannya_za_vosmogo_finalista_natsvidboru_na_yevrobachennya_2027_n1652468",
+    "image": ""
+  },
+  {
     "id": "n-390dea52a7e8",
     "topic": "rebuild",
     "date": "2026-12-17",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/u_kitayi_stvorili_minimalistichnu_kavyarnyu_z_vignutimi_sklyanimi_stinami_posered_ozera_n1652008",
-    "image": ""
-  },
-  {
-    "id": "n-d47c814ff07e",
-    "topic": "rebuild",
-    "date": "2026-12-13",
-    "title": "Льодову арену «Гаківка» у Львові відкрили для безкоштовного катання на ковзанах",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/lodovu_arenu_gakivka_u_lvovi_vidkrili_dlya_bezkoshtovnogo_katannya_na_kovzanah_n1652171",
-    "image": ""
-  },
-  {
-    "id": "n-4ab84c8c9a4d",
-    "topic": "animals",
-    "date": "2026-12-13",
-    "title": "В Україну прилетіли красиві птахи з тайги: від ягід вони можуть п'яніти й падати з дерев, - орнітологиня",
-    "text": "Якщо ці птахи споживають червоні ягоди, то на їхньому оперенні буде червоний колір.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/ecology/chomu-omelyuhi-prilitayut-v-ukrajinu-chi-vishchuyut-ci-ptahi-holodnu-zimu-13590066.html",
     "image": ""
   }
 ]
