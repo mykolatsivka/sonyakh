@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-17T09:35:34.036Z",
+ "updatedAt": "2026-12-17T09:49:39.726Z",
  "regions": {
   "dnipro": {
    "status": "ok",
-   "sourceUpdated": "17.12.2026 11:27",
+   "sourceUpdated": "17.12.2026 11:44",
    "days": [
     {
      "date": "2026-12-17",
@@ -54,7 +54,7 @@
         "type": "off"
        },
        {
-        "from": 1200,
+        "from": 960,
         "to": 1350,
         "type": "off"
        }
@@ -72,7 +72,7 @@
        },
        {
         "from": 960,
-        "to": 1230,
+        "to": 1200,
         "type": "off"
        }
       ],
@@ -307,7 +307,7 @@
         "type": "off"
        },
        {
-        "from": 960,
+        "from": 780,
         "to": 1170,
         "type": "off"
        },
@@ -329,6 +329,11 @@
         "type": "off"
        },
        {
+        "from": 750,
+        "to": 810,
+        "type": "off"
+       },
+       {
         "from": 960,
         "to": 1350,
         "type": "off"
@@ -337,13 +342,14 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T09:35:34.036Z"
+   "updatedAt": "2026-12-17T09:49:39.726Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-17T09:35:34.036Z"
+   "updatedAt": "2026-12-17T09:35:34.036Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
