@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-17T21:49:30.987Z",
+ "updatedAt": "2026-12-17T22:08:44.128Z",
  "regions": {
   "dnipro": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "17.12.2026 22:46",
    "days": [
     {
@@ -658,20 +658,22 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T21:20:07.620Z"
+   "updatedAt": "2026-12-17T21:20:07.620Z",
+   "error": "fetch failed"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-17T21:49:30.987Z"
+   "updatedAt": "2026-12-17T21:49:30.987Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "17.12.2026 23:30",
+   "sourceUpdated": "18.12.2026 00:00",
    "days": [
     {
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "groups": {
       "1.1": [
        {
@@ -825,7 +827,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T21:35:57.024Z"
+   "updatedAt": "2026-12-17T22:08:44.128Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -835,7 +837,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "17.12.2026 22:03",
    "days": [
     {
@@ -2664,10 +2666,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T21:20:07.620Z"
+   "updatedAt": "2026-12-17T21:20:07.620Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "17.12.2026 23:39",
    "days": [
     {
@@ -3059,29 +3062,13 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T21:49:30.987Z"
+   "updatedAt": "2026-12-17T21:49:30.987Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
    "sourceUpdated": "20:09 17.12.2026",
    "days": [
-    {
-     "date": "2026-12-17",
-     "groups": {
-      "1.1": [],
-      "1.2": [],
-      "2.1": [],
-      "2.2": [],
-      "3.1": [],
-      "3.2": [],
-      "4.1": [],
-      "4.2": [],
-      "5.1": [],
-      "5.2": [],
-      "6.1": [],
-      "6.2": []
-     }
-    },
     {
      "date": "2026-12-18",
      "groups": {
@@ -3166,726 +3153,12 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T21:35:57.024Z"
+   "updatedAt": "2026-12-17T22:08:44.128Z"
   },
   "mykolaiv": {
    "status": "ok",
    "sourceUpdated": "17.12.2026 22:36",
    "days": [
-    {
-     "date": "2026-12-17",
-     "groups": {
-      "1.1": [
-       {
-        "from": 0,
-        "to": 30,
-        "type": "maybe"
-       },
-       {
-        "from": 30,
-        "to": 210,
-        "type": "off"
-       },
-       {
-        "from": 210,
-        "to": 240,
-        "type": "maybe"
-       },
-       {
-        "from": 420,
-        "to": 450,
-        "type": "maybe"
-       },
-       {
-        "from": 450,
-        "to": 570,
-        "type": "off"
-       },
-       {
-        "from": 570,
-        "to": 600,
-        "type": "maybe"
-       },
-       {
-        "from": 720,
-        "to": 750,
-        "type": "maybe"
-       },
-       {
-        "from": 750,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
-        "from": 1200,
-        "to": 1230,
-        "type": "maybe"
-       },
-       {
-        "from": 1230,
-        "to": 1290,
-        "type": "off"
-       },
-       {
-        "from": 1290,
-        "to": 1320,
-        "type": "maybe"
-       }
-      ],
-      "1.2": [
-       {
-        "from": 420,
-        "to": 450,
-        "type": "maybe"
-       },
-       {
-        "from": 450,
-        "to": 570,
-        "type": "off"
-       },
-       {
-        "from": 570,
-        "to": 600,
-        "type": "maybe"
-       },
-       {
-        "from": 720,
-        "to": 750,
-        "type": "maybe"
-       },
-       {
-        "from": 750,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
-        "from": 1080,
-        "to": 1110,
-        "type": "maybe"
-       },
-       {
-        "from": 1110,
-        "to": 1290,
-        "type": "off"
-       },
-       {
-        "from": 1290,
-        "to": 1320,
-        "type": "maybe"
-       }
-      ],
-      "2.1": [
-       {
-        "from": 0,
-        "to": 30,
-        "type": "maybe"
-       },
-       {
-        "from": 30,
-        "to": 60,
-        "type": "off"
-       },
-       {
-        "from": 60,
-        "to": 90,
-        "type": "maybe"
-       },
-       {
-        "from": 360,
-        "to": 390,
-        "type": "maybe"
-       },
-       {
-        "from": 390,
-        "to": 450,
-        "type": "off"
-       },
-       {
-        "from": 450,
-        "to": 480,
-        "type": "maybe"
-       },
-       {
-        "from": 540,
-        "to": 600,
-        "type": "maybe"
-       },
-       {
-        "from": 720,
-        "to": 750,
-        "type": "maybe"
-       },
-       {
-        "from": 750,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
-        "from": 1080,
-        "to": 1110,
-        "type": "maybe"
-       },
-       {
-        "from": 1110,
-        "to": 1290,
-        "type": "off"
-       },
-       {
-        "from": 1290,
-        "to": 1320,
-        "type": "maybe"
-       }
-      ],
-      "2.2": [
-       {
-        "from": 0,
-        "to": 30,
-        "type": "maybe"
-       },
-       {
-        "from": 30,
-        "to": 210,
-        "type": "off"
-       },
-       {
-        "from": 210,
-        "to": 240,
-        "type": "maybe"
-       },
-       {
-        "from": 360,
-        "to": 390,
-        "type": "maybe"
-       },
-       {
-        "from": 390,
-        "to": 450,
-        "type": "off"
-       },
-       {
-        "from": 450,
-        "to": 480,
-        "type": "maybe"
-       },
-       {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
-        "from": 1080,
-        "to": 1110,
-        "type": "maybe"
-       },
-       {
-        "from": 1110,
-        "to": 1290,
-        "type": "off"
-       },
-       {
-        "from": 1290,
-        "to": 1320,
-        "type": "maybe"
-       }
-      ],
-      "3.1": [
-       {
-        "from": 120,
-        "to": 150,
-        "type": "maybe"
-       },
-       {
-        "from": 150,
-        "to": 210,
-        "type": "off"
-       },
-       {
-        "from": 210,
-        "to": 240,
-        "type": "maybe"
-       },
-       {
-        "from": 480,
-        "to": 510,
-        "type": "maybe"
-       },
-       {
-        "from": 510,
-        "to": 630,
-        "type": "off"
-       },
-       {
-        "from": 630,
-        "to": 660,
-        "type": "maybe"
-       },
-       {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 1050,
-        "type": "off"
-       },
-       {
-        "from": 1050,
-        "to": 1080,
-        "type": "maybe"
-       },
-       {
-        "from": 1200,
-        "to": 1230,
-        "type": "maybe"
-       },
-       {
-        "from": 1230,
-        "to": 1290,
-        "type": "off"
-       },
-       {
-        "from": 1290,
-        "to": 1320,
-        "type": "maybe"
-       }
-      ],
-      "3.2": [
-       {
-        "from": 120,
-        "to": 150,
-        "type": "maybe"
-       },
-       {
-        "from": 150,
-        "to": 210,
-        "type": "off"
-       },
-       {
-        "from": 210,
-        "to": 240,
-        "type": "maybe"
-       },
-       {
-        "from": 480,
-        "to": 510,
-        "type": "maybe"
-       },
-       {
-        "from": 510,
-        "to": 690,
-        "type": "off"
-       },
-       {
-        "from": 690,
-        "to": 720,
-        "type": "maybe"
-       },
-       {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
-        "from": 1200,
-        "to": 1230,
-        "type": "maybe"
-       },
-       {
-        "from": 1230,
-        "to": 1320,
-        "type": "off"
-       },
-       {
-        "from": 1320,
-        "to": 1350,
-        "type": "maybe"
-       }
-      ],
-      "4.1": [
-       {
-        "from": 240,
-        "to": 270,
-        "type": "maybe"
-       },
-       {
-        "from": 270,
-        "to": 330,
-        "type": "off"
-       },
-       {
-        "from": 330,
-        "to": 360,
-        "type": "maybe"
-       },
-       {
-        "from": 480,
-        "to": 510,
-        "type": "maybe"
-       },
-       {
-        "from": 510,
-        "to": 690,
-        "type": "off"
-       },
-       {
-        "from": 690,
-        "to": 720,
-        "type": "maybe"
-       },
-       {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 1050,
-        "type": "off"
-       },
-       {
-        "from": 1050,
-        "to": 1080,
-        "type": "maybe"
-       },
-       {
-        "from": 1320,
-        "to": 1350,
-        "type": "maybe"
-       },
-       {
-        "from": 1350,
-        "to": 1410,
-        "type": "off"
-       },
-       {
-        "from": 1410,
-        "to": 1440,
-        "type": "maybe"
-       }
-      ],
-      "4.2": [
-       {
-        "from": 240,
-        "to": 270,
-        "type": "maybe"
-       },
-       {
-        "from": 270,
-        "to": 330,
-        "type": "off"
-       },
-       {
-        "from": 330,
-        "to": 360,
-        "type": "maybe"
-       },
-       {
-        "from": 480,
-        "to": 510,
-        "type": "maybe"
-       },
-       {
-        "from": 510,
-        "to": 690,
-        "type": "off"
-       },
-       {
-        "from": 690,
-        "to": 720,
-        "type": "maybe"
-       },
-       {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 1050,
-        "type": "off"
-       },
-       {
-        "from": 1050,
-        "to": 1080,
-        "type": "maybe"
-       },
-       {
-        "from": 1320,
-        "to": 1350,
-        "type": "maybe"
-       },
-       {
-        "from": 1350,
-        "to": 1410,
-        "type": "off"
-       },
-       {
-        "from": 1410,
-        "to": 1440,
-        "type": "maybe"
-       }
-      ],
-      "5.1": [
-       {
-        "from": 360,
-        "to": 390,
-        "type": "maybe"
-       },
-       {
-        "from": 390,
-        "to": 450,
-        "type": "off"
-       },
-       {
-        "from": 450,
-        "to": 480,
-        "type": "maybe"
-       },
-       {
-        "from": 600,
-        "to": 630,
-        "type": "maybe"
-       },
-       {
-        "from": 630,
-        "to": 810,
-        "type": "off"
-       },
-       {
-        "from": 810,
-        "to": 840,
-        "type": "maybe"
-       },
-       {
-        "from": 960,
-        "to": 990,
-        "type": "maybe"
-       },
-       {
-        "from": 990,
-        "to": 1140,
-        "type": "off"
-       },
-       {
-        "from": 1140,
-        "to": 1170,
-        "type": "maybe"
-       },
-       {
-        "from": 1320,
-        "to": 1350,
-        "type": "maybe"
-       },
-       {
-        "from": 1350,
-        "to": 1440,
-        "type": "off"
-       }
-      ],
-      "5.2": [
-       {
-        "from": 0,
-        "to": 30,
-        "type": "maybe"
-       },
-       {
-        "from": 30,
-        "to": 90,
-        "type": "off"
-       },
-       {
-        "from": 90,
-        "to": 120,
-        "type": "maybe"
-       },
-       {
-        "from": 360,
-        "to": 390,
-        "type": "maybe"
-       },
-       {
-        "from": 390,
-        "to": 450,
-        "type": "off"
-       },
-       {
-        "from": 450,
-        "to": 480,
-        "type": "maybe"
-       },
-       {
-        "from": 600,
-        "to": 630,
-        "type": "maybe"
-       },
-       {
-        "from": 630,
-        "to": 810,
-        "type": "off"
-       },
-       {
-        "from": 810,
-        "to": 840,
-        "type": "maybe"
-       },
-       {
-        "from": 960,
-        "to": 990,
-        "type": "maybe"
-       },
-       {
-        "from": 990,
-        "to": 1170,
-        "type": "off"
-       },
-       {
-        "from": 1170,
-        "to": 1200,
-        "type": "maybe"
-       }
-      ],
-      "6.1": [
-       {
-        "from": 0,
-        "to": 90,
-        "type": "off"
-       },
-       {
-        "from": 90,
-        "to": 120,
-        "type": "maybe"
-       },
-       {
-        "from": 600,
-        "to": 630,
-        "type": "maybe"
-       },
-       {
-        "from": 630,
-        "to": 810,
-        "type": "off"
-       },
-       {
-        "from": 810,
-        "to": 840,
-        "type": "maybe"
-       },
-       {
-        "from": 960,
-        "to": 990,
-        "type": "maybe"
-       },
-       {
-        "from": 990,
-        "to": 1170,
-        "type": "off"
-       },
-       {
-        "from": 1170,
-        "to": 1200,
-        "type": "maybe"
-       },
-       {
-        "from": 1320,
-        "to": 1350,
-        "type": "maybe"
-       }
-      ],
-      "6.2": [
-       {
-        "from": 0,
-        "to": 30,
-        "type": "maybe"
-       },
-       {
-        "from": 30,
-        "to": 60,
-        "type": "off"
-       },
-       {
-        "from": 60,
-        "to": 90,
-        "type": "maybe"
-       },
-       {
-        "from": 600,
-        "to": 630,
-        "type": "maybe"
-       },
-       {
-        "from": 630,
-        "to": 810,
-        "type": "off"
-       },
-       {
-        "from": 810,
-        "to": 840,
-        "type": "maybe"
-       },
-       {
-        "from": 960,
-        "to": 990,
-        "type": "maybe"
-       },
-       {
-        "from": 990,
-        "to": 1170,
-        "type": "off"
-       },
-       {
-        "from": 1170,
-        "to": 1200,
-        "type": "maybe"
-       },
-       {
-        "from": 1320,
-        "to": 1350,
-        "type": "maybe"
-       },
-       {
-        "from": 1350,
-        "to": 1440,
-        "type": "off"
-       }
-      ]
-     }
-    },
     {
      "date": "2026-12-18",
      "groups": {
@@ -4571,7 +3844,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T20:36:45.342Z"
+   "updatedAt": "2026-12-17T22:08:44.128Z"
   },
   "odesa": {
    "status": "stale",
@@ -4980,7 +4253,7 @@
    "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "17.12.2026 23:30",
    "days": [
     {
@@ -5202,7 +4475,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T21:35:57.024Z"
+   "updatedAt": "2026-12-17T21:35:57.024Z",
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "chernivtsi": {
    "days": [],
