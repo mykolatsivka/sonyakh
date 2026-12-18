@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-8226acfae925",
+    "topic": "rebuild",
+    "date": "2026-12-18",
+    "title": "На землі львівської бізнесменки у Франківську планують збудувати торгово-офісний центр",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/na_zemli_lvivskoyi_biznesmenki_u_frankivsku_planuyut_zbuduvati_torgovo_ofisniy_tsentr_n1652604",
+    "image": ""
+  },
+  {
+    "id": "n-7ffafa328fe1",
+    "topic": "science",
+    "date": "2026-12-18",
+    "title": "Ціна свободи",
+    "text": "Як звільнені з полону українці відчувають ціну свободи.",
+    "source": "Українська правда",
+    "sourceUrl": "https://www.pravda.com.ua/columns/2026/12/18/8067906/",
+    "image": ""
+  },
+  {
     "id": "n-e79f4e879729",
     "topic": "science",
     "date": "2026-12-18",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/v_ukrayini_u_2026_rotsi_pobuduvali_rekordni_589_mvt_novih_vitrovih_elektrostantsiy_n1652308",
-    "image": ""
-  },
-  {
-    "id": "n-1ba6aa05320f",
-    "topic": "rebuild",
-    "date": "2026-12-15",
-    "title": "У Києві відновили рух відремонтованим мостом на проспекті Бажана",
-    "text": "У Києві відновили рух автомобілів та пішоходів відремонтованим шляхопроводом на проспекті Бажана біля метро «Осокорки».",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4195431-u-kievi-vidnovili-ruh-vidremontovanim-mostom-na-prospekti-bazana.html",
-    "image": ""
-  },
-  {
-    "id": "n-d8a5a8a5b1e9",
-    "topic": "science",
-    "date": "2026-12-15",
-    "title": "Мінкульт у 2027 році планує відновити держзакупівлі книжок для публічних бібліотек",
-    "text": "Міністерство культури України вперше з 2021 року планує відновити державні закупівлі книжок у 2027 році для публічних бібліотек.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4195439-minkult-u-2027-roci-planue-vidnoviti-derzzakupivli-knizok-dla-publicnih-bibliotek.html",
     "image": ""
   }
 ]
