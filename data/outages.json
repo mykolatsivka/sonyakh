@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T23:49:27.885Z",
+ "updatedAt": "2026-12-18T00:26:17.308Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -300,14 +300,15 @@
    "updatedAt": "2026-12-17T22:20:11.099Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-17T23:34:59.890Z"
+   "updatedAt": "2026-12-17T23:34:59.890Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "18.12.2026 01:30",
+   "sourceUpdated": "18.12.2026 02:00",
    "days": [
     {
      "date": "2026-12-18",
@@ -464,7 +465,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T23:34:59.890Z"
+   "updatedAt": "2026-12-18T00:26:17.308Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -474,7 +475,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "17.12.2026 22:03",
    "days": [
     {
@@ -1403,10 +1404,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T23:34:59.890Z"
+   "updatedAt": "2026-12-17T23:34:59.890Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "18.12.2026 00:46",
    "days": [
     {
@@ -1619,7 +1621,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T23:34:59.890Z"
+   "updatedAt": "2026-12-17T23:34:59.890Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
@@ -2809,7 +2812,7 @@
    "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "18.12.2026 01:30",
    "days": [
     {
@@ -2902,7 +2905,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T23:34:59.890Z"
+   "updatedAt": "2026-12-17T23:34:59.890Z",
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "chernivtsi": {
    "days": [],
