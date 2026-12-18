@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:10:08.595Z",
+ "updatedAt": "2026-12-18T10:20:04.507Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -510,7 +510,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "17.12.2026 22:03",
    "days": [
     {
@@ -1439,7 +1439,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-18T08:49:15.749Z"
+   "updatedAt": "2026-12-18T08:49:15.749Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
    "status": "ok",
@@ -2422,7 +2423,7 @@
    "updatedAt": "2026-12-18T09:49:17.355Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "18.12.2026 08:11",
    "days": [
     {
@@ -2600,7 +2601,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-18T06:17:22.449Z"
+   "updatedAt": "2026-12-18T06:17:22.449Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
