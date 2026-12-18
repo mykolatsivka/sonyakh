@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T01:11:35.720Z",
+ "updatedAt": "2026-12-18T01:22:40.512Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -300,14 +300,13 @@
    "updatedAt": "2026-12-17T22:20:11.099Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-17T23:34:59.890Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-18T01:22:40.512Z"
   },
   "zhytomyr": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "18.12.2026 03:00",
    "days": [
     {
@@ -465,7 +464,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-18T01:11:35.720Z"
+   "updatedAt": "2026-12-18T01:11:35.720Z",
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "zaporizhzhia": {
    "days": [],
@@ -475,7 +475,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "17.12.2026 22:03",
    "days": [
     {
@@ -1404,12 +1404,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T23:34:59.890Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-18T01:22:40.512Z"
   },
   "kyiv": {
-   "status": "stale",
-   "sourceUpdated": "18.12.2026 00:46",
+   "status": "ok",
+   "sourceUpdated": "18.12.2026 02:57",
    "days": [
     {
      "date": "2026-12-18",
@@ -1533,11 +1532,6 @@
         "type": "off"
        },
        {
-        "from": 1080,
-        "to": 1110,
-        "type": "off"
-       },
-       {
         "from": 1260,
         "to": 1440,
         "type": "off"
@@ -1546,16 +1540,11 @@
       "4.2": [
        {
         "from": 30,
-        "to": 270,
+        "to": 180,
         "type": "off"
        },
        {
         "from": 690,
-        "to": 1080,
-        "type": "off"
-       },
-       {
-        "from": 1110,
         "to": 1140,
         "type": "off"
        },
@@ -1579,7 +1568,7 @@
       ],
       "5.2": [
        {
-        "from": 240,
+        "from": 300,
         "to": 660,
         "type": "off"
        },
@@ -1621,8 +1610,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-17T23:34:59.890Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-18T01:22:40.512Z"
   },
   "lviv": {
    "status": "ok",
