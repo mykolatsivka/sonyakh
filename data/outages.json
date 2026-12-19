@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:09:07.221Z",
+ "updatedAt": "2026-12-19T10:19:53.232Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -287,8 +287,8 @@
    "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "19.12.2026 11:30",
+   "status": "ok",
+   "sourceUpdated": "19.12.2026 12:00",
    "days": [
     {
      "date": "2026-12-19",
@@ -445,8 +445,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-19T09:35:28.608Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-19T10:19:53.232Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1580,75 +1579,9 @@
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": "10:40 19.12.2026",
-   "days": [
-    {
-     "date": "2026-12-19",
-     "groups": {
-      "1.1": [],
-      "1.2": [
-       {
-        "from": 870,
-        "to": 1080,
-        "type": "off"
-       }
-      ],
-      "2.1": [
-       {
-        "from": 870,
-        "to": 1080,
-        "type": "off"
-       }
-      ],
-      "2.2": [
-       {
-        "from": 870,
-        "to": 1080,
-        "type": "off"
-       }
-      ],
-      "3.1": [
-       {
-        "from": 870,
-        "to": 1080,
-        "type": "off"
-       }
-      ],
-      "3.2": [
-       {
-        "from": 1080,
-        "to": 1200,
-        "type": "off"
-       }
-      ],
-      "4.1": [],
-      "4.2": [],
-      "5.1": [
-       {
-        "from": 1080,
-        "to": 1200,
-        "type": "off"
-       }
-      ],
-      "5.2": [],
-      "6.1": [
-       {
-        "from": 1080,
-        "to": 1200,
-        "type": "off"
-       }
-      ],
-      "6.2": [
-       {
-        "from": 1080,
-        "to": 1200,
-        "type": "off"
-       }
-      ]
-     }
-    }
-   ],
-   "updatedAt": "2026-12-19T08:49:42.082Z"
+   "sourceUpdated": null,
+   "days": [],
+   "updatedAt": "2026-12-19T10:19:53.232Z"
   },
   "mykolaiv": {
    "status": "ok",
