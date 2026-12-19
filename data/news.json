@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-d2dffbfed1a7",
+    "topic": "sport",
+    "date": "2026-12-19",
+    "title": "\"Київ-Баскет\" здолав в овертаймі \"Хмельницький\", перемоги \"Харківських Соколів\" та БК \"Рівне\"",
+    "text": "У баскетбольній Суперлізі України відбулися чергові поєдинки регулярного чемпіонату.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197130-kiivbasket-zdolav-v-overtajmi-hmelnickij-peremogi-harkivskih-sokoliv-ta-bk-rivne.html",
+    "image": ""
+  },
+  {
     "id": "n-42d3b29040a9",
     "topic": "animals",
     "date": "2026-12-19",
@@ -587,16 +597,6 @@
     "text": "Виконавчий комітет Міжнародного олімпійського комітету (МОК) рекомендував 38 дисциплін для включення до спортивної програми Олімпійських ігор 2032 року в Брисбені.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4195625-stali-vidomi-38-disciplin-programi-olimpiadi2032-u-brisbeni-se-18-na-rozgladi.html",
-    "image": ""
-  },
-  {
-    "id": "n-98d060491707",
-    "topic": "rebuild",
-    "date": "2026-12-15",
-    "title": "В Угорщині відкрили 42-гу «Українську книжкову поличку»",
-    "text": "У бібліотеці міста Чемер поблизу Будапешта відкрили «Українську книжкову поличку» та передали закладу понад 50 книжок сучасної української художньої та дитячої літератури.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4195594-v-ugorsini-vidkrili-42gu-ukrainsku-knizkovu-policku.html",
     "image": ""
   }
 ]
