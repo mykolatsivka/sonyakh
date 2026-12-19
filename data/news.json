@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-2e4db856f3b2",
+    "topic": "animals",
+    "date": "2026-12-19",
+    "title": "На Західному Бузі зимує близько сотні лебедів: фахівець розповів, чим їх можна годувати",
+    "text": "Фахівець попередив, що не можна самостійно ловити лебедів і переносити їх на інші водойми без спеціального дозволу Державної екоінспекції.",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/ecology/lebedi-zimuyut-na-richci-zahidniy-bug-chim-jih-mozhna-pidgodovuvati-novini-lvova-13596870.html",
+    "image": ""
+  },
+  {
     "id": "n-0b6e589130f8",
     "topic": "sport",
     "date": "2026-12-19",
@@ -587,16 +597,6 @@
     "text": "Матчі повинні пройти 2-4 березня.",
     "source": "УНІАН",
     "sourceUrl": "https://sport.unian.ua/z-kim-zigrayut-shahtar-ta-polissya-rezultati-zherebkuvannya-chvertfinalu-kubka-ukrajini-13592418.html",
-    "image": ""
-  },
-  {
-    "id": "n-590616ff1d0f",
-    "topic": "animals",
-    "date": "2026-12-15",
-    "title": "Український лелека в Африці 26 днів не виходив на зв'язок: тепер надійшла радісна новина",
-    "text": "За словами дослідників, птахи демонструють різні моделі просторової поведінки.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/ecology/mandri-ukrajinskih-lelek-hartbit-za-26-dniv-movchannya-podolav-do-1500-km-i-distavsya-par-13592286.html",
     "image": ""
   }
 ]
