@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T16:20:08.435Z",
+ "updatedAt": "2026-12-19T16:36:22.312Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -280,14 +280,15 @@
    "updatedAt": "2026-12-19T16:20:08.435Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-19T16:20:08.435Z"
+   "updatedAt": "2026-12-19T16:20:08.435Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "19.12.2026 18:00",
+   "sourceUpdated": "19.12.2026 18:30",
    "days": [
     {
      "date": "2026-12-19",
@@ -444,7 +445,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-19T16:10:11.457Z"
+   "updatedAt": "2026-12-19T16:36:22.312Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -454,7 +455,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "18.12.2026 21:50",
    "days": [
     {
@@ -1408,10 +1409,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-19T15:08:55.045Z"
+   "updatedAt": "2026-12-19T15:08:55.045Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "19.12.2026 17:48",
    "days": [
     {
@@ -1554,31 +1556,14 @@
      }
     }
    ],
-   "updatedAt": "2026-12-19T16:10:11.457Z"
+   "updatedAt": "2026-12-19T16:10:11.457Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": "17:47 19.12.2026",
-   "days": [
-    {
-     "date": "2026-12-19",
-     "groups": {
-      "1.1": [],
-      "1.2": [],
-      "2.1": [],
-      "2.2": [],
-      "3.1": [],
-      "3.2": [],
-      "4.1": [],
-      "4.2": [],
-      "5.1": [],
-      "5.2": [],
-      "6.1": [],
-      "6.2": []
-     }
-    }
-   ],
-   "updatedAt": "2026-12-19T15:49:22.842Z"
+   "sourceUpdated": null,
+   "days": [],
+   "updatedAt": "2026-12-19T16:36:22.312Z"
   },
   "mykolaiv": {
    "status": "ok",
@@ -1901,7 +1886,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "19.12.2026 18:00",
+   "sourceUpdated": "19.12.2026 18:30",
    "days": [
     {
      "date": "2026-12-19",
@@ -1993,7 +1978,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-19T16:10:11.457Z"
+   "updatedAt": "2026-12-19T16:36:22.312Z"
   },
   "chernivtsi": {
    "days": [],
