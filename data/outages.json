@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T11:35:23.889Z",
+ "updatedAt": "2026-12-19T11:49:28.618Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -1641,7 +1641,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "19.12.2026 12:01",
+   "sourceUpdated": "19.12.2026 13:42",
    "days": [
     {
      "date": "2026-12-19",
@@ -1695,12 +1695,12 @@
       ],
       "1.2": [
        {
-        "from": 900,
-        "to": 930,
+        "from": 960,
+        "to": 990,
         "type": "maybe"
        },
        {
-        "from": 930,
+        "from": 990,
         "to": 1050,
         "type": "off"
        },
@@ -1727,12 +1727,12 @@
       ],
       "2.1": [
        {
-        "from": 840,
-        "to": 870,
+        "from": 960,
+        "to": 990,
         "type": "maybe"
        },
        {
-        "from": 870,
+        "from": 990,
         "to": 1050,
         "type": "off"
        },
@@ -1759,12 +1759,12 @@
       ],
       "2.2": [
        {
-        "from": 840,
-        "to": 870,
+        "from": 960,
+        "to": 990,
         "type": "maybe"
        },
        {
-        "from": 870,
+        "from": 990,
         "to": 1050,
         "type": "off"
        },
@@ -1904,21 +1904,6 @@
       ],
       "5.1": [
        {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
         "from": 1080,
         "to": 1110,
         "type": "maybe"
@@ -1936,21 +1921,6 @@
       ],
       "5.2": [
        {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
         "from": 1080,
         "to": 1110,
         "type": "maybe"
@@ -1967,21 +1937,6 @@
        }
       ],
       "6.1": [
-       {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
        {
         "from": 1080,
         "to": 1110,
@@ -2015,21 +1970,6 @@
         "type": "maybe"
        },
        {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
         "from": 1080,
         "to": 1110,
         "type": "maybe"
@@ -2048,7 +1988,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-19T10:09:07.221Z"
+   "updatedAt": "2026-12-19T11:49:28.618Z"
   },
   "odesa": {
    "status": "ok",
