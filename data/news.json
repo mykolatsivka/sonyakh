@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-42d3b29040a9",
+    "topic": "animals",
+    "date": "2026-12-19",
+    "title": "Лопатинським зубрам допоможуть пережити зиму",
+    "text": "Зубрам найбільшої в Україні Лопатинської субпопуляції допоможуть пережити зиму.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4197124-lopatinskim-zubram-dopomozut-pereziti-zimu.html",
+    "image": ""
+  },
+  {
     "id": "n-2e4db856f3b2",
     "topic": "animals",
     "date": "2026-12-19",
@@ -587,16 +597,6 @@
     "text": "У бібліотеці міста Чемер поблизу Будапешта відкрили «Українську книжкову поличку» та передали закладу понад 50 книжок сучасної української художньої та дитячої літератури.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4195594-v-ugorsini-vidkrili-42gu-ukrainsku-knizkovu-policku.html",
-    "image": ""
-  },
-  {
-    "id": "n-cad153cff9a5",
-    "topic": "sport",
-    "date": "2026-12-15",
-    "title": "З ким зіграють \"Шахтар\" та \"Полісся\": результати жеребкування чвертьфіналу Кубка України",
-    "text": "Матчі повинні пройти 2-4 березня.",
-    "source": "УНІАН",
-    "sourceUrl": "https://sport.unian.ua/z-kim-zigrayut-shahtar-ta-polissya-rezultati-zherebkuvannya-chvertfinalu-kubka-ukrajini-13592418.html",
     "image": ""
   }
 ]
