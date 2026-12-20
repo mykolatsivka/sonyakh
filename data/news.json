@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-4c7d33d53b12",
+    "topic": "sport",
+    "date": "2026-12-20",
+    "title": "Гандболістки Франції виграли Євро-2026",
+    "text": "У Чехії, Польщі, Словаччині, Румунії та Туреччині завершився XVIII чемпіонат Європи з гандболу серед жінок.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197315-gandbolistki-francii-vigrali-evro2026.html",
+    "image": ""
+  },
+  {
     "id": "n-28065eeff5e2",
     "topic": "people",
     "date": "2026-12-20",
@@ -587,16 +597,6 @@
     "text": "Естонія виділить 4,5 млн євро на відновлення залізничного транспорту України, естонські компанії за потреби можуть надати 69 локомотивів.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4195887-estonia-vidilae-45-miljona-na-vidnovlenna-zaliznicnogo-transportu-v-ukraini.html",
-    "image": ""
-  },
-  {
-    "id": "n-734e7decdbea",
-    "topic": "sport",
-    "date": "2026-12-16",
-    "title": "Збірна України з футзалу матчі відбору ЧС-2028 гратиме у Польщі",
-    "text": "Збірна України з футзалу визначилася з місцем проведення номінально домашніх матчів основного раунду європейської кваліфікації чемпіонату світу-2028.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4195866-zbirna-ukraini-z-futzalu-matci-vidboru-cs2028-gratime-u-polsi.html",
     "image": ""
   }
 ]
