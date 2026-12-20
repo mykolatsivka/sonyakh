@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-5a3bd9e48616",
+    "topic": "sport",
+    "date": "2026-12-20",
+    "title": "У чемпіонаті України з хокею на перше місце вийшов «Кременчук»",
+    "text": "Після завершення паузи на ігри хокейних збірних відбувся поєдинок у чемпіонаті України з хокею.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197180-u-cempionati-ukraini-z-hokeu-na-perse-misce-vijsov-kremencuk.html",
+    "image": ""
+  },
+  {
     "id": "n-49b0c2982726",
     "topic": "sport",
     "date": "2026-12-20",
@@ -587,16 +597,6 @@
     "text": "У Досі (Катар) триває перший спеціальний рейтинговий турнір з важкої атлетики, результати якого впливатимуть на боротьбу за олімпійські ліцензії на Ігри-2028.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4195781-stangist-rubanovskij-sribnij-prizer-kvalifikacijnogo-turniru-olimpiadi.html",
-    "image": ""
-  },
-  {
-    "id": "n-497c1c850b12",
-    "topic": "science",
-    "date": "2026-12-16",
-    "title": "Скарби різних епох: митниця передала 27 артефактів шістьом музеям",
-    "text": "Митники передали музеям 27 культурних цінностей, вилучених під час спроб незаконного переміщення через кордон",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4195358-skarbi-riznih-epoh-mitnica-peredala-27-artefaktiv-sistom-muzeam.html",
     "image": ""
   }
 ]
