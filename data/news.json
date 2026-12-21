@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-c5c99c6cfb98",
+    "topic": "sport",
+    "date": "2026-12-21",
+    "title": "Українські шпажистки виграли командне «золото» юніорського Кубка світу",
+    "text": "Жіноча збірна України зі шпаги завоювала золоту медаль у командному турнірі на етапі юніорського Кубка світу з фехтування в Будапешті.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197459-ukrainski-spazistki-vigrali-komandne-zoloto-uniorskogo-kubka-svitu.html",
+    "image": ""
+  },
+  {
     "id": "n-c9f0145e595a",
     "topic": "sport",
     "date": "2026-12-21",
@@ -587,16 +597,6 @@
     "text": "У Львові оголосили переможниць «Освітньої премії Львова – 2026»",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/osvitnya_premiya_lvova_2026_tri_peremozhnitsi_otrimayut_po_100_tisyach_griven_n1652414",
-    "image": ""
-  },
-  {
-    "id": "n-436b1393a8a7",
-    "topic": "sport",
-    "date": "2026-12-16",
-    "title": "Український боксер Приймачов - володар титулу WBC Greater Turan",
-    "text": "Український боксер надважкої вагової категорії Олег Приймачов здобув перемогу над представником Туреччини Метіном Турунчем і здобув литул WBC Greater Turan.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4195909-ukrainskij-bokser-prijmacov-volodar-titulu-wbc-greater-turan.html",
     "image": ""
   }
 ]
