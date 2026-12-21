@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-b3d244827b98",
+    "topic": "science",
+    "date": "2026-12-21",
+    "title": "«Дія» працюватиме без мобільного покриття через супутник",
+    "text": "Завдяки технології Starlink Direct to Cell сервіси «Дії» будуть доступні за відсутності мобільного покриття.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4197474-dia-pracuvatime-bez-mobilnogo-pokritta-cerez-suputnik.html",
+    "image": ""
+  },
+  {
     "id": "n-c5c99c6cfb98",
     "topic": "sport",
     "date": "2026-12-21",
@@ -587,16 +597,6 @@
     "text": "Доступність послуги залежить від країни та регіону.",
     "source": "УНІАН",
     "sourceUrl": "https://www.unian.ua/techno/gadgets/znachok-suputnika-na-ekrani-telefonu-koli-vin-z-yavlyayetsya-i-shcho-oznachaye-13593246.html",
-    "image": ""
-  },
-  {
-    "id": "n-b556b004ac3c",
-    "topic": "science",
-    "date": "2026-12-16",
-    "title": "У Львові оголосили трьох переможниць «Освітньої премії Львова», які отримають 100 тис. грн",
-    "text": "У Львові оголосили переможниць «Освітньої премії Львова – 2026»",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/osvitnya_premiya_lvova_2026_tri_peremozhnitsi_otrimayut_po_100_tisyach_griven_n1652414",
     "image": ""
   }
 ]
