@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T16:49:24.382Z",
+ "updatedAt": "2026-12-21T17:08:51.221Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -285,14 +285,15 @@
    "updatedAt": "2026-12-21T16:21:29.218Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-21T16:49:24.382Z"
+   "updatedAt": "2026-12-21T16:49:24.382Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "21.12.2026 18:30",
+   "status": "ok",
+   "sourceUpdated": "21.12.2026 19:00",
    "days": [
     {
      "date": "2026-12-21",
@@ -449,8 +450,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T16:36:45.939Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-21T17:08:51.221Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -460,7 +460,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "20.12.2026 20:28",
    "days": [
     {
@@ -1389,8 +1389,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T16:21:29.218Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-21T17:08:51.221Z"
   },
   "kyiv": {
    "status": "ok",
@@ -1550,27 +1549,9 @@
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": "15:41 21.12.2026",
-   "days": [
-    {
-     "date": "2026-12-21",
-     "groups": {
-      "1.1": [],
-      "1.2": [],
-      "2.1": [],
-      "2.2": [],
-      "3.1": [],
-      "3.2": [],
-      "4.1": [],
-      "4.2": [],
-      "5.1": [],
-      "5.2": [],
-      "6.1": [],
-      "6.2": []
-     }
-    }
-   ],
-   "updatedAt": "2026-12-21T15:49:24.933Z"
+   "sourceUpdated": null,
+   "days": [],
+   "updatedAt": "2026-12-21T17:08:51.221Z"
   },
   "mykolaiv": {
    "status": "ok",
@@ -1852,7 +1833,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "21.12.2026 18:30",
+   "sourceUpdated": "21.12.2026 19:00",
    "days": [
     {
      "date": "2026-12-21",
@@ -1944,7 +1925,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T16:36:45.939Z"
+   "updatedAt": "2026-12-21T17:08:51.221Z"
   },
   "chernivtsi": {
    "days": [],
