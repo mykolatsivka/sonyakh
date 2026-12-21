@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T21:09:12.235Z",
+ "updatedAt": "2026-12-21T21:19:52.800Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -561,13 +561,14 @@
    "updatedAt": "2026-12-21T19:20:01.243Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-21T21:09:12.235Z"
+   "updatedAt": "2026-12-21T21:09:12.235Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "21.12.2026 23:00",
    "days": [
     {
@@ -725,7 +726,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T21:09:12.235Z"
+   "updatedAt": "2026-12-21T21:09:12.235Z",
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "zaporizhzhia": {
    "days": [],
@@ -735,7 +737,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "21.12.2026 20:35",
    "days": [
     {
@@ -2514,10 +2516,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T20:49:39.920Z"
+   "updatedAt": "2026-12-21T20:49:39.920Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "21.12.2026 20:58",
    "days": [
     {
@@ -2804,7 +2807,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T19:08:30.148Z"
+   "updatedAt": "2026-12-21T19:08:30.148Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
@@ -3569,7 +3573,7 @@
    "updatedAt": "2026-12-21T19:49:07.436Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "21.12.2026 20:47",
    "days": [
     {
@@ -3753,7 +3757,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T20:10:31.005Z"
+   "updatedAt": "2026-12-21T20:10:31.005Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
