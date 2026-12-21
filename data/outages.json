@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:35:53.009Z",
+ "updatedAt": "2026-12-21T11:49:28.893Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -298,7 +298,7 @@
     }
    ],
    "updatedAt": "2026-12-21T10:49:19.525Z",
-   "error": "The operation was aborted due to timeout"
+   "error": "HTTP 503"
   },
   "donetsk": {
    "status": "stale",
@@ -1603,7 +1603,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "21.12.2026 11:37",
+   "sourceUpdated": "21.12.2026 13:37",
    "days": [
     {
      "date": "2026-12-21",
@@ -1659,21 +1659,6 @@
       ],
       "2.1": [
        {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
         "from": 1080,
         "to": 1110,
         "type": "maybe"
@@ -1703,21 +1688,6 @@
        {
         "from": 570,
         "to": 600,
-        "type": "maybe"
-       },
-       {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
         "type": "maybe"
        },
        {
@@ -1753,21 +1723,6 @@
         "type": "maybe"
        },
        {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
-       {
         "from": 1200,
         "to": 1230,
         "type": "maybe"
@@ -1784,21 +1739,6 @@
        }
       ],
       "3.2": [
-       {
-        "from": 840,
-        "to": 870,
-        "type": "maybe"
-       },
-       {
-        "from": 870,
-        "to": 930,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 960,
-        "type": "maybe"
-       },
        {
         "from": 1200,
         "to": 1230,
@@ -1817,12 +1757,12 @@
       ],
       "4.1": [
        {
-        "from": 840,
-        "to": 870,
+        "from": 960,
+        "to": 990,
         "type": "maybe"
        },
        {
-        "from": 870,
+        "from": 990,
         "to": 1050,
         "type": "off"
        },
@@ -1849,12 +1789,12 @@
       ],
       "4.2": [
        {
-        "from": 840,
-        "to": 870,
+        "from": 960,
+        "to": 990,
         "type": "maybe"
        },
        {
-        "from": 870,
+        "from": 990,
         "to": 1050,
         "type": "off"
        },
@@ -2025,7 +1965,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T09:36:32.768Z"
+   "updatedAt": "2026-12-21T11:49:28.893Z"
   },
   "odesa": {
    "status": "stale",
@@ -2074,7 +2014,7 @@
     }
    ],
    "updatedAt": "2026-12-21T09:49:44.962Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "error": "HTTP 503"
   },
   "rivne": {
    "status": "ok",
