@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:12:24.964Z",
+ "updatedAt": "2026-12-21T18:25:07.291Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -285,15 +285,14 @@
    "updatedAt": "2026-12-21T16:21:29.218Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-21T17:49:19.526Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-21T18:25:07.291Z"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "21.12.2026 19:00",
+   "status": "ok",
+   "sourceUpdated": "21.12.2026 20:00",
    "days": [
     {
      "date": "2026-12-21",
@@ -450,8 +449,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T17:08:51.221Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-21T18:25:07.291Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1550,27 +1548,9 @@
   },
   "lviv": {
    "status": "ok",
-   "sourceUpdated": "15:41 21.12.2026",
-   "days": [
-    {
-     "date": "2026-12-21",
-     "groups": {
-      "1.1": [],
-      "1.2": [],
-      "2.1": [],
-      "2.2": [],
-      "3.1": [],
-      "3.2": [],
-      "4.1": [],
-      "4.2": [],
-      "5.1": [],
-      "5.2": [],
-      "6.1": [],
-      "6.2": []
-     }
-    }
-   ],
-   "updatedAt": "2026-12-21T17:20:06.648Z"
+   "sourceUpdated": null,
+   "days": [],
+   "updatedAt": "2026-12-21T18:25:07.291Z"
   },
   "mykolaiv": {
    "status": "ok",
@@ -1724,7 +1704,7 @@
    "updatedAt": "2026-12-21T17:36:46.802Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "21.12.2026 11:41",
    "days": [
     {
@@ -1769,7 +1749,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T16:21:29.218Z"
+   "updatedAt": "2026-12-21T16:21:29.218Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
