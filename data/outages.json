@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:25:07.291Z",
+ "updatedAt": "2026-12-21T18:35:58.615Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -291,7 +291,7 @@
    "updatedAt": "2026-12-21T18:25:07.291Z"
   },
   "zhytomyr": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "21.12.2026 20:00",
    "days": [
     {
@@ -449,7 +449,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T18:25:07.291Z"
+   "updatedAt": "2026-12-21T18:25:07.291Z",
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1554,7 +1555,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "21.12.2026 19:36",
+   "sourceUpdated": "21.12.2026 20:28",
    "days": [
     {
      "date": "2026-12-21",
@@ -1699,12 +1700,581 @@
        }
       ]
      }
+    },
+    {
+     "date": "2026-12-22",
+     "groups": {
+      "1.1": [
+       {
+        "from": 600,
+        "to": 630,
+        "type": "maybe"
+       },
+       {
+        "from": 630,
+        "to": 690,
+        "type": "off"
+       },
+       {
+        "from": 690,
+        "to": 720,
+        "type": "maybe"
+       },
+       {
+        "from": 840,
+        "to": 870,
+        "type": "maybe"
+       },
+       {
+        "from": 870,
+        "to": 1050,
+        "type": "off"
+       },
+       {
+        "from": 1050,
+        "to": 1080,
+        "type": "maybe"
+       },
+       {
+        "from": 1200,
+        "to": 1230,
+        "type": "maybe"
+       },
+       {
+        "from": 1230,
+        "to": 1290,
+        "type": "off"
+       },
+       {
+        "from": 1290,
+        "to": 1320,
+        "type": "maybe"
+       }
+      ],
+      "1.2": [
+       {
+        "from": 600,
+        "to": 630,
+        "type": "maybe"
+       },
+       {
+        "from": 630,
+        "to": 690,
+        "type": "off"
+       },
+       {
+        "from": 690,
+        "to": 720,
+        "type": "maybe"
+       },
+       {
+        "from": 840,
+        "to": 870,
+        "type": "maybe"
+       },
+       {
+        "from": 870,
+        "to": 930,
+        "type": "off"
+       },
+       {
+        "from": 930,
+        "to": 960,
+        "type": "maybe"
+       },
+       {
+        "from": 1200,
+        "to": 1230,
+        "type": "maybe"
+       },
+       {
+        "from": 1230,
+        "to": 1290,
+        "type": "off"
+       },
+       {
+        "from": 1290,
+        "to": 1320,
+        "type": "maybe"
+       }
+      ],
+      "2.1": [
+       {
+        "from": 480,
+        "to": 510,
+        "type": "maybe"
+       },
+       {
+        "from": 510,
+        "to": 570,
+        "type": "off"
+       },
+       {
+        "from": 570,
+        "to": 600,
+        "type": "maybe"
+       },
+       {
+        "from": 840,
+        "to": 870,
+        "type": "maybe"
+       },
+       {
+        "from": 870,
+        "to": 1050,
+        "type": "off"
+       },
+       {
+        "from": 1050,
+        "to": 1080,
+        "type": "maybe"
+       },
+       {
+        "from": 1200,
+        "to": 1230,
+        "type": "maybe"
+       },
+       {
+        "from": 1230,
+        "to": 1290,
+        "type": "off"
+       },
+       {
+        "from": 1290,
+        "to": 1320,
+        "type": "maybe"
+       }
+      ],
+      "2.2": [
+       {
+        "from": 600,
+        "to": 630,
+        "type": "maybe"
+       },
+       {
+        "from": 630,
+        "to": 690,
+        "type": "off"
+       },
+       {
+        "from": 690,
+        "to": 720,
+        "type": "maybe"
+       },
+       {
+        "from": 840,
+        "to": 870,
+        "type": "maybe"
+       },
+       {
+        "from": 870,
+        "to": 930,
+        "type": "off"
+       },
+       {
+        "from": 930,
+        "to": 960,
+        "type": "maybe"
+       },
+       {
+        "from": 1320,
+        "to": 1350,
+        "type": "maybe"
+       },
+       {
+        "from": 1350,
+        "to": 1410,
+        "type": "off"
+       },
+       {
+        "from": 1410,
+        "to": 1440,
+        "type": "maybe"
+       }
+      ],
+      "3.1": [
+       {
+        "from": 360,
+        "to": 390,
+        "type": "maybe"
+       },
+       {
+        "from": 390,
+        "to": 450,
+        "type": "off"
+       },
+       {
+        "from": 450,
+        "to": 480,
+        "type": "maybe"
+       },
+       {
+        "from": 720,
+        "to": 750,
+        "type": "maybe"
+       },
+       {
+        "from": 750,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 810,
+        "to": 840,
+        "type": "maybe"
+       },
+       {
+        "from": 960,
+        "to": 990,
+        "type": "maybe"
+       },
+       {
+        "from": 990,
+        "to": 1050,
+        "type": "off"
+       },
+       {
+        "from": 1050,
+        "to": 1080,
+        "type": "maybe"
+       }
+      ],
+      "3.2": [
+       {
+        "from": 360,
+        "to": 390,
+        "type": "maybe"
+       },
+       {
+        "from": 390,
+        "to": 450,
+        "type": "off"
+       },
+       {
+        "from": 450,
+        "to": 480,
+        "type": "maybe"
+       },
+       {
+        "from": 720,
+        "to": 750,
+        "type": "maybe"
+       },
+       {
+        "from": 750,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 810,
+        "to": 840,
+        "type": "maybe"
+       },
+       {
+        "from": 960,
+        "to": 990,
+        "type": "maybe"
+       },
+       {
+        "from": 990,
+        "to": 1050,
+        "type": "off"
+       },
+       {
+        "from": 1050,
+        "to": 1080,
+        "type": "maybe"
+       }
+      ],
+      "4.1": [
+       {
+        "from": 600,
+        "to": 630,
+        "type": "maybe"
+       },
+       {
+        "from": 630,
+        "to": 690,
+        "type": "off"
+       },
+       {
+        "from": 690,
+        "to": 720,
+        "type": "maybe"
+       },
+       {
+        "from": 960,
+        "to": 990,
+        "type": "maybe"
+       },
+       {
+        "from": 990,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1170,
+        "to": 1200,
+        "type": "maybe"
+       },
+       {
+        "from": 1320,
+        "to": 1350,
+        "type": "maybe"
+       },
+       {
+        "from": 1350,
+        "to": 1410,
+        "type": "off"
+       },
+       {
+        "from": 1410,
+        "to": 1440,
+        "type": "maybe"
+       }
+      ],
+      "4.2": [
+       {
+        "from": 600,
+        "to": 630,
+        "type": "maybe"
+       },
+       {
+        "from": 630,
+        "to": 690,
+        "type": "off"
+       },
+       {
+        "from": 690,
+        "to": 720,
+        "type": "maybe"
+       },
+       {
+        "from": 960,
+        "to": 990,
+        "type": "maybe"
+       },
+       {
+        "from": 990,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1170,
+        "to": 1200,
+        "type": "maybe"
+       },
+       {
+        "from": 1320,
+        "to": 1350,
+        "type": "maybe"
+       },
+       {
+        "from": 1350,
+        "to": 1410,
+        "type": "off"
+       },
+       {
+        "from": 1410,
+        "to": 1440,
+        "type": "maybe"
+       }
+      ],
+      "5.1": [
+       {
+        "from": 480,
+        "to": 510,
+        "type": "maybe"
+       },
+       {
+        "from": 510,
+        "to": 570,
+        "type": "off"
+       },
+       {
+        "from": 570,
+        "to": 600,
+        "type": "maybe"
+       },
+       {
+        "from": 720,
+        "to": 750,
+        "type": "maybe"
+       },
+       {
+        "from": 750,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 810,
+        "to": 840,
+        "type": "maybe"
+       },
+       {
+        "from": 1080,
+        "to": 1110,
+        "type": "maybe"
+       },
+       {
+        "from": 1110,
+        "to": 1290,
+        "type": "off"
+       },
+       {
+        "from": 1290,
+        "to": 1320,
+        "type": "maybe"
+       }
+      ],
+      "5.2": [
+       {
+        "from": 480,
+        "to": 510,
+        "type": "maybe"
+       },
+       {
+        "from": 510,
+        "to": 570,
+        "type": "off"
+       },
+       {
+        "from": 570,
+        "to": 600,
+        "type": "maybe"
+       },
+       {
+        "from": 840,
+        "to": 870,
+        "type": "maybe"
+       },
+       {
+        "from": 870,
+        "to": 930,
+        "type": "off"
+       },
+       {
+        "from": 930,
+        "to": 960,
+        "type": "maybe"
+       },
+       {
+        "from": 1080,
+        "to": 1110,
+        "type": "maybe"
+       },
+       {
+        "from": 1110,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1170,
+        "to": 1200,
+        "type": "maybe"
+       }
+      ],
+      "6.1": [
+       {
+        "from": 480,
+        "to": 510,
+        "type": "maybe"
+       },
+       {
+        "from": 510,
+        "to": 570,
+        "type": "off"
+       },
+       {
+        "from": 570,
+        "to": 600,
+        "type": "maybe"
+       },
+       {
+        "from": 720,
+        "to": 750,
+        "type": "maybe"
+       },
+       {
+        "from": 750,
+        "to": 930,
+        "type": "off"
+       },
+       {
+        "from": 930,
+        "to": 960,
+        "type": "maybe"
+       },
+       {
+        "from": 1080,
+        "to": 1110,
+        "type": "maybe"
+       },
+       {
+        "from": 1110,
+        "to": 1290,
+        "type": "off"
+       },
+       {
+        "from": 1290,
+        "to": 1320,
+        "type": "maybe"
+       }
+      ],
+      "6.2": [
+       {
+        "from": 480,
+        "to": 510,
+        "type": "maybe"
+       },
+       {
+        "from": 510,
+        "to": 570,
+        "type": "off"
+       },
+       {
+        "from": 570,
+        "to": 600,
+        "type": "maybe"
+       },
+       {
+        "from": 720,
+        "to": 750,
+        "type": "maybe"
+       },
+       {
+        "from": 750,
+        "to": 810,
+        "type": "off"
+       },
+       {
+        "from": 810,
+        "to": 840,
+        "type": "maybe"
+       },
+       {
+        "from": 1080,
+        "to": 1110,
+        "type": "maybe"
+       },
+       {
+        "from": 1110,
+        "to": 1170,
+        "type": "off"
+       },
+       {
+        "from": 1170,
+        "to": 1200,
+        "type": "maybe"
+       }
+      ]
+     }
     }
    ],
-   "updatedAt": "2026-12-21T17:36:46.802Z"
+   "updatedAt": "2026-12-21T18:35:58.615Z"
   },
   "odesa": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "21.12.2026 11:41",
    "days": [
     {
@@ -1749,12 +2319,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-21T16:21:29.218Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-21T18:35:58.615Z"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "21.12.2026 20:00",
+   "sourceUpdated": "21.12.2026 20:30",
    "days": [
     {
      "date": "2026-12-21",
@@ -1844,9 +2413,98 @@
        }
       ]
      }
+    },
+    {
+     "date": "2026-12-22",
+     "groups": {
+      "1.1": [
+       {
+        "from": 480,
+        "to": 600,
+        "type": "off"
+       }
+      ],
+      "1.2": [
+       {
+        "from": 480,
+        "to": 600,
+        "type": "off"
+       }
+      ],
+      "2.1": [
+       {
+        "from": 600,
+        "to": 720,
+        "type": "off"
+       }
+      ],
+      "2.2": [
+       {
+        "from": 600,
+        "to": 720,
+        "type": "off"
+       }
+      ],
+      "3.1": [
+       {
+        "from": 720,
+        "to": 840,
+        "type": "off"
+       }
+      ],
+      "3.2": [
+       {
+        "from": 720,
+        "to": 840,
+        "type": "off"
+       }
+      ],
+      "4.1": [
+       {
+        "from": 840,
+        "to": 960,
+        "type": "off"
+       }
+      ],
+      "4.2": [
+       {
+        "from": 840,
+        "to": 960,
+        "type": "off"
+       }
+      ],
+      "5.1": [
+       {
+        "from": 960,
+        "to": 1080,
+        "type": "off"
+       }
+      ],
+      "5.2": [
+       {
+        "from": 960,
+        "to": 1080,
+        "type": "off"
+       }
+      ],
+      "6.1": [
+       {
+        "from": 1080,
+        "to": 1200,
+        "type": "off"
+       }
+      ],
+      "6.2": [
+       {
+        "from": 1080,
+        "to": 1200,
+        "type": "off"
+       }
+      ]
+     }
     }
    ],
-   "updatedAt": "2026-12-21T18:12:24.964Z"
+   "updatedAt": "2026-12-21T18:35:58.615Z"
   },
   "chernivtsi": {
    "days": [],
