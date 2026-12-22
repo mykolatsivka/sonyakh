@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:49:26.526Z",
+ "updatedAt": "2026-12-22T12:14:13.165Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -1855,8 +1855,8 @@
    "updatedAt": "2026-12-22T10:11:05.726Z"
   },
   "rivne": {
-   "status": "stale",
-   "sourceUpdated": "22.12.2026 13:30",
+   "status": "ok",
+   "sourceUpdated": "22.12.2026 14:00",
    "days": [
     {
      "date": "2026-12-22",
@@ -1948,8 +1948,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T11:35:49.523Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-22T12:14:13.165Z"
   },
   "chernivtsi": {
    "days": [],
