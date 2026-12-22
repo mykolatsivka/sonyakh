@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:20:43.056Z",
+ "updatedAt": "2026-12-22T20:35:50.819Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -431,7 +431,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "22.12.2026 21:15",
    "days": [
     {
@@ -2160,12 +2160,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T20:10:30.900Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-22T20:35:50.819Z"
   },
   "kyiv": {
    "status": "ok",
-   "sourceUpdated": "22.12.2026 20:45",
+   "sourceUpdated": "22.12.2026 22:30",
    "days": [
     {
      "date": "2026-12-22",
@@ -2269,11 +2268,6 @@
         "from": 720,
         "to": 870,
         "type": "off"
-       },
-       {
-        "from": 1320,
-        "to": 1440,
-        "type": "off"
        }
       ],
       "5.1": [
@@ -2367,23 +2361,33 @@
        },
        {
         "from": 1080,
+        "to": 1200,
+        "type": "off"
+       },
+       {
+        "from": 1230,
         "to": 1260,
         "type": "off"
        }
       ],
       "4.1": [
        {
-        "from": 360,
+        "from": 390,
         "to": 630,
         "type": "off"
        },
        {
         "from": 1020,
-        "to": 1200,
+        "to": 1230,
         "type": "off"
        }
       ],
       "4.2": [
+       {
+        "from": 360,
+        "to": 390,
+        "type": "off"
+       },
        {
         "from": 1020,
         "to": 1260,
@@ -2441,7 +2445,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T20:10:30.900Z"
+   "updatedAt": "2026-12-22T20:35:50.819Z"
   },
   "lviv": {
    "status": "ok",
@@ -2979,7 +2983,7 @@
    "updatedAt": "2026-12-22T18:49:48.278Z"
   },
   "odesa": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "22.12.2026 20:49",
    "days": [
     {
@@ -3120,12 +3124,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T19:20:54.132Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-22T20:35:50.819Z"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "22.12.2026 22:00",
+   "sourceUpdated": "22.12.2026 22:30",
    "days": [
     {
      "date": "2026-12-22",
@@ -3258,7 +3261,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T20:10:30.900Z"
+   "updatedAt": "2026-12-22T20:35:50.819Z"
   },
   "chernivtsi": {
    "days": [],
