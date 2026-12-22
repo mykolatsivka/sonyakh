@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:18:37.596Z",
+ "updatedAt": "2026-12-22T06:41:58.087Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -293,7 +293,7 @@
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "22.12.2026 08:00",
+   "sourceUpdated": "22.12.2026 08:30",
    "days": [
     {
      "date": "2026-12-22",
@@ -450,7 +450,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T06:18:37.596Z"
+   "updatedAt": "2026-12-22T06:41:58.087Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -460,7 +460,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "21.12.2026 20:35",
    "days": [
     {
@@ -1314,12 +1314,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T04:36:07.323Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-22T06:41:58.087Z"
   },
   "kyiv": {
    "status": "ok",
-   "sourceUpdated": "22.12.2026 07:48",
+   "sourceUpdated": "22.12.2026 08:38",
    "days": [
     {
      "date": "2026-12-22",
@@ -1367,7 +1366,7 @@
       ],
       "2.2": [
        {
-        "from": 540,
+        "from": 600,
         "to": 810,
         "type": "off"
        },
@@ -1384,7 +1383,7 @@
         "type": "off"
        },
        {
-        "from": 540,
+        "from": 600,
         "to": 960,
         "type": "off"
        },
@@ -1401,7 +1400,7 @@
         "type": "off"
        },
        {
-        "from": 540,
+        "from": 600,
         "to": 810,
         "type": "off"
        },
@@ -1476,7 +1475,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T06:18:37.596Z"
+   "updatedAt": "2026-12-22T06:41:58.087Z"
   },
   "lviv": {
    "status": "ok",
@@ -2169,7 +2168,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "22.12.2026 08:00",
+   "sourceUpdated": "22.12.2026 08:30",
    "days": [
     {
      "date": "2026-12-22",
@@ -2261,7 +2260,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T06:18:37.596Z"
+   "updatedAt": "2026-12-22T06:41:58.087Z"
   },
   "chernivtsi": {
    "days": [],
