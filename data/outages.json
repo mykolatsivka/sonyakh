@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-22T21:08:40.644Z",
+ "updatedAt": "2026-12-22T21:20:16.539Z",
  "regions": {
   "dnipro": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "22.12.2026 22:59",
    "days": [
     {
@@ -498,7 +498,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T21:08:40.644Z"
+   "updatedAt": "2026-12-22T21:08:40.644Z",
+   "error": "fetch failed"
   },
   "donetsk": {
    "status": "stale",
@@ -508,8 +509,8 @@
    "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "22.12.2026 20:30",
+   "status": "ok",
+   "sourceUpdated": "22.12.2026 23:00",
    "days": [
     {
      "date": "2026-12-22",
@@ -666,8 +667,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T18:36:24.906Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-22T21:20:16.539Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -677,7 +677,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "22.12.2026 21:15",
    "days": [
     {
@@ -2406,10 +2406,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T21:08:40.644Z"
+   "updatedAt": "2026-12-22T21:08:40.644Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "kyiv": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "22.12.2026 22:30",
    "days": [
     {
@@ -2691,7 +2692,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T21:08:40.644Z"
+   "updatedAt": "2026-12-22T21:08:40.644Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "lviv": {
    "status": "ok",
@@ -3229,7 +3231,7 @@
    "updatedAt": "2026-12-22T18:49:48.278Z"
   },
   "odesa": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "22.12.2026 20:49",
    "days": [
     {
@@ -3370,8 +3372,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T20:35:50.819Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-22T21:20:16.539Z"
   },
   "rivne": {
    "status": "ok",
