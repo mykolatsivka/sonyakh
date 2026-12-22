@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T05:22:23.708Z",
+ "updatedAt": "2026-12-22T05:35:53.934Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -285,15 +285,14 @@
    "updatedAt": "2026-12-22T03:36:09.808Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-22T04:12:05.806Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-22T05:35:53.934Z"
   },
   "zhytomyr": {
    "status": "ok",
-   "sourceUpdated": "22.12.2026 07:00",
+   "sourceUpdated": "22.12.2026 07:30",
    "days": [
     {
      "date": "2026-12-22",
@@ -450,7 +449,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T05:22:23.708Z"
+   "updatedAt": "2026-12-22T05:35:53.934Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1318,7 +1317,7 @@
   },
   "kyiv": {
    "status": "ok",
-   "sourceUpdated": "22.12.2026 06:05",
+   "sourceUpdated": "22.12.2026 07:33",
    "days": [
     {
      "date": "2026-12-22",
@@ -1330,7 +1329,7 @@
         "type": "off"
        },
        {
-        "from": 480,
+        "from": 510,
         "to": 570,
         "type": "off"
        },
@@ -1347,7 +1346,7 @@
         "type": "off"
        },
        {
-        "from": 480,
+        "from": 510,
         "to": 630,
         "type": "off"
        },
@@ -1371,7 +1370,7 @@
       ],
       "2.2": [
        {
-        "from": 480,
+        "from": 510,
         "to": 810,
         "type": "off"
        },
@@ -1451,7 +1450,7 @@
       ],
       "5.1": [
        {
-        "from": 480,
+        "from": 510,
         "to": 570,
         "type": "off"
        },
@@ -1485,7 +1484,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T04:36:07.323Z"
+   "updatedAt": "2026-12-22T05:35:53.934Z"
   },
   "lviv": {
    "status": "ok",
@@ -2178,7 +2177,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "22.12.2026 07:00",
+   "sourceUpdated": "22.12.2026 07:30",
    "days": [
     {
      "date": "2026-12-22",
@@ -2270,7 +2269,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-22T05:10:59.147Z"
+   "updatedAt": "2026-12-22T05:35:53.934Z"
   },
   "chernivtsi": {
    "days": [],
