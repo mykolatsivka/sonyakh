@@ -1,19 +1,14 @@
 {
- "updatedAt": "2026-12-23T12:40:10.803Z",
+ "updatedAt": "2026-12-23T12:49:19.676Z",
  "regions": {
   "dnipro": {
    "status": "ok",
-   "sourceUpdated": "23.12.2026 11:49",
+   "sourceUpdated": "23.12.2026 14:46",
    "days": [
     {
      "date": "2026-12-23",
      "groups": {
       "1.1": [
-       {
-        "from": 930,
-        "to": 1170,
-        "type": "off"
-       },
        {
         "from": 1350,
         "to": 1440,
@@ -25,22 +20,12 @@
         "from": 510,
         "to": 540,
         "type": "off"
-       },
-       {
-        "from": 1140,
-        "to": 1380,
-        "type": "off"
        }
       ],
       "11.1": [
        {
         "from": 510,
         "to": 540,
-        "type": "off"
-       },
-       {
-        "from": 1140,
-        "to": 1380,
         "type": "off"
        }
       ],
@@ -53,11 +38,6 @@
        {
         "from": 510,
         "to": 540,
-        "type": "off"
-       },
-       {
-        "from": 1140,
-        "to": 1380,
         "type": "off"
        }
       ],
@@ -189,22 +169,12 @@
         "from": 420,
         "to": 540,
         "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 1200,
-        "type": "off"
        }
       ],
       "6.1": [
        {
         "from": 420,
         "to": 540,
-        "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 1170,
         "type": "off"
        }
       ],
@@ -213,25 +183,14 @@
         "from": 300,
         "to": 540,
         "type": "off"
-       },
-       {
-        "from": 930,
-        "to": 1170,
-        "type": "off"
        }
       ],
-      "8.1": [
-       {
-        "from": 930,
-        "to": 1200,
-        "type": "off"
-       }
-      ],
+      "8.1": [],
       "9.1": []
      }
     }
    ],
-   "updatedAt": "2026-12-23T10:10:34.023Z"
+   "updatedAt": "2026-12-23T12:49:19.676Z"
   },
   "donetsk": {
    "status": "stale",
@@ -241,8 +200,8 @@
    "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "23.12.2026 12:00",
+   "status": "ok",
+   "sourceUpdated": "23.12.2026 14:30",
    "days": [
     {
      "date": "2026-12-23",
@@ -399,8 +358,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-23T10:21:34.832Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-23T12:49:19.676Z"
   },
   "zaporizhzhia": {
    "days": [],
