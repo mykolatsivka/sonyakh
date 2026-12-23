@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-23T14:49:32.529Z",
+ "updatedAt": "2026-12-23T15:10:01.068Z",
  "regions": {
   "dnipro": {
    "status": "ok",
-   "sourceUpdated": "23.12.2026 14:46",
+   "sourceUpdated": "23.12.2026 17:04",
    "days": [
     {
      "date": "2026-12-23",
@@ -19,6 +19,11 @@
        {
         "from": 510,
         "to": 540,
+        "type": "off"
+       },
+       {
+        "from": 1200,
+        "to": 1380,
         "type": "off"
        }
       ],
@@ -169,12 +174,22 @@
         "from": 420,
         "to": 540,
         "type": "off"
+       },
+       {
+        "from": 1020,
+        "to": 1230,
+        "type": "off"
        }
       ],
       "6.1": [
        {
         "from": 420,
         "to": 540,
+        "type": "off"
+       },
+       {
+        "from": 1020,
+        "to": 1230,
         "type": "off"
        }
       ],
@@ -186,11 +201,17 @@
        }
       ],
       "8.1": [],
-      "9.1": []
+      "9.1": [
+       {
+        "from": 1200,
+        "to": 1380,
+        "type": "off"
+       }
+      ]
      }
     }
    ],
-   "updatedAt": "2026-12-23T12:49:19.676Z"
+   "updatedAt": "2026-12-23T15:10:01.068Z"
   },
   "donetsk": {
    "status": "ok",
@@ -199,8 +220,8 @@
    "updatedAt": "2026-12-23T14:36:10.080Z"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "23.12.2026 14:30",
+   "status": "ok",
+   "sourceUpdated": "23.12.2026 17:00",
    "days": [
     {
      "date": "2026-12-23",
@@ -357,8 +378,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-23T12:49:19.676Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-23T15:10:01.068Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1841,7 +1861,7 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "23.12.2026 16:30",
+   "sourceUpdated": "23.12.2026 17:00",
    "days": [
     {
      "date": "2026-12-23",
@@ -1885,7 +1905,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-23T14:36:10.080Z"
+   "updatedAt": "2026-12-23T15:10:01.068Z"
   },
   "chernivtsi": {
    "days": [],
