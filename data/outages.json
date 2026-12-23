@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:49:42.967Z",
+ "updatedAt": "2026-12-23T21:09:15.234Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -3304,7 +3304,7 @@
    "updatedAt": "2026-12-23T19:20:20.662Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "23.12.2026 22:40",
    "days": [
     {
@@ -3402,11 +3402,12 @@
      }
     }
    ],
-   "updatedAt": "2026-12-23T20:49:42.967Z"
+   "updatedAt": "2026-12-23T20:49:42.967Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "23.12.2026 22:30",
+   "sourceUpdated": "23.12.2026 23:00",
    "days": [
     {
      "date": "2026-12-23",
@@ -3450,7 +3451,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-23T20:36:27.045Z"
+   "updatedAt": "2026-12-23T21:09:15.234Z"
   },
   "chernivtsi": {
    "days": [],
