@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-23T07:11:40.213Z",
+ "updatedAt": "2026-12-23T07:24:26.962Z",
  "regions": {
   "dnipro": {
    "status": "ok",
-   "sourceUpdated": "22.12.2026 22:59",
+   "sourceUpdated": "23.12.2026 09:15",
    "days": [
     {
      "date": "2026-12-23",
@@ -23,7 +23,7 @@
       "10.1": [
        {
         "from": 510,
-        "to": 750,
+        "to": 540,
         "type": "off"
        },
        {
@@ -35,7 +35,7 @@
       "11.1": [
        {
         "from": 510,
-        "to": 750,
+        "to": 540,
         "type": "off"
        },
        {
@@ -52,7 +52,7 @@
        },
        {
         "from": 510,
-        "to": 750,
+        "to": 540,
         "type": "off"
        },
        {
@@ -244,7 +244,7 @@
       ],
       "9.1": [
        {
-        "from": 600,
+        "from": 750,
         "to": 960,
         "type": "off"
        }
@@ -252,17 +252,16 @@
      }
     }
    ],
-   "updatedAt": "2026-12-23T06:51:57.721Z"
+   "updatedAt": "2026-12-23T07:24:26.962Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-23T06:51:57.721Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-23T07:24:26.962Z"
   },
   "zhytomyr": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "23.12.2026 09:00",
    "days": [
     {
@@ -420,7 +419,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-23T07:11:40.213Z"
+   "updatedAt": "2026-12-23T07:11:40.213Z",
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "zaporizhzhia": {
    "days": [],
