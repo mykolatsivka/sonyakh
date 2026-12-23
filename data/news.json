@@ -1,5 +1,45 @@
 [
   {
+    "id": "n-10a87bccf24d",
+    "topic": "rebuild",
+    "date": "2026-12-23",
+    "title": "У центрі Винників планують збудувати ЖК на 220 мешканців з підземним паркінгом та садочком",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/u_tsentri_vinnik_planuyut_zbuduvati_zhk_na_220_meshkantsiv_z_pidzemnim_parkingom_ta_sadochkom_n1652886",
+    "image": ""
+  },
+  {
+    "id": "n-98b4376e9dd7",
+    "topic": "science",
+    "date": "2026-12-23",
+    "title": "Єдиний фрегат України: \"Гетьман Сагайдачний\" має отримати друге життя як головний корабель-музей ВМС України",
+    "text": "Фрегат ВМС України \"Гетьман Сагайдачний\" – символ флоту, що заслуговує збереження.",
+    "source": "Українська правда",
+    "sourceUrl": "https://www.pravda.com.ua/columns/2026/12/23/8069064/",
+    "image": ""
+  },
+  {
+    "id": "n-dc6b720a45c8",
+    "topic": "people",
+    "date": "2026-12-23",
+    "title": "Український фільм «Родинне свято» покажуть у Німеччині",
+    "text": "У Німеччині відбудуться покази української різдвяної комедії \"Родинне свято\".",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4198169-ukrainskij-film-rodinne-svato-pokazut-u-nimeccini.html",
+    "image": ""
+  },
+  {
+    "id": "n-a20e7fb43faf",
+    "topic": "people",
+    "date": "2026-12-23",
+    "title": "Все добре в міру: як не переїсти за святковим столом і як собі допомогти, коли це таки сталося",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/yak_ne_pereyisti_za_svyatkovim_stolom_poradi_diyetologa_n1652885",
+    "image": ""
+  },
+  {
     "id": "n-135cdc12b584",
     "topic": "science",
     "date": "2026-12-23",
@@ -557,46 +597,6 @@
     "text": "У Вінниці визначили переможців архітектурного конкурсу Fata Morgana, а у Житомирі презентували концепцію музею сучасного мистецтва.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4196516-u-vinnici-ta-zitomiri-viznacili-peremozciv-arhitekturnogo-konkursu-fata-morgana-j-prezentuvali-koncepciu-novogo-muzeu.html",
-    "image": ""
-  },
-  {
-    "id": "n-51d4d5fdc75d",
-    "topic": "animals",
-    "date": "2026-12-17",
-    "title": "У Києві затвердила нові правила утримання домашніх тварин: що змінилося",
-    "text": "Київська міська рада ухвалила нові правила утримання та поводження з домашніми тваринами у Києві.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4196479-u-kievi-zatverdila-novi-pravila-utrimanna-domasnih-tvarin-so-zminilosa.html",
-    "image": ""
-  },
-  {
-    "id": "n-0d763b686d43",
-    "topic": "science",
-    "date": "2026-12-17",
-    "title": "Пішов із життя відомий етнограф і дослідник культури Буковини Микола Шкрібляк",
-    "text": "16 грудня на 68-му році життя відійшов у вічність Микола Шкрібляк — відомий український етнограф, журналіст, дослідник народного мистецтва, майстер вишивки та писанкарства,…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4196476-pisov-iz-zitta-vidomij-etnograf-i-doslidnik-kulturi-bukovini-mikola-skriblak.html",
-    "image": ""
-  },
-  {
-    "id": "n-050fc7569fd1",
-    "topic": "rebuild",
-    "date": "2026-12-17",
-    "title": "Переселенці напекли у Львові пампухів до відкриття міської різдвяної шопки",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/pereselentsi_napekli_u_lvovi_pampuhiv_do_vidkrittya_miskoyi_rizdvyanoyi_shopki_n1652530",
-    "image": ""
-  },
-  {
-    "id": "n-02f3fd0dfa6f",
-    "topic": "rebuild",
-    "date": "2026-12-17",
-    "title": "У Києві відкрили перше мобільне укриття від партнерів",
-    "text": "У Києві відкрили перше мобільне укриття, передане Коаліцією укриттів цивільного захисту для України.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4196457-u-kievi-vidkrili-perse-mobilne-ukritta-vid-partneriv.html",
     "image": ""
   }
 ]
