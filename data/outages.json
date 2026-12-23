@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T03:36:24.685Z",
+ "updatedAt": "2026-12-23T03:49:35.155Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -255,11 +255,10 @@
    "updatedAt": "2026-12-22T22:09:27.925Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-23T02:36:46.722Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-23T03:49:35.155Z"
   },
   "zhytomyr": {
    "status": "stale",
