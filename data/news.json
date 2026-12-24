@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-a87b3c0bf29a",
+    "topic": "sport",
+    "date": "2026-12-24",
+    "title": "Баскетболістки Будівельника і Київ-Баскета обмінялися перемогами у Суперлізі",
+    "text": "Жіночі столичні клуби «Будівельник» та «Київ-Баскет» обмінялися перемогами у матчах чемпіонату української Суперліги.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198462-basketbolistki-budivelnika-i-kiivbasketa-obminalisa-peremogami-u-superlizi.html",
+    "image": ""
+  },
+  {
+    "id": "n-076ef671f791",
+    "topic": "rebuild",
+    "date": "2026-12-24",
+    "title": "На кордоні з Румунією відновили рух авто через пункт пропуску «Солотвино - Сігету-Мармацієй»",
+    "text": "Автомобільний рух через пункт пропуску «Солотвино - Сігету-Мармацієй» на українсько-румунському кордоні відновили.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4198472-na-kordoni-z-rumunieu-vidnovili-ruh-avto-cerez-punkt-propusku-solotvino-sigetumarmaciej.html",
+    "image": ""
+  },
+  {
+    "id": "n-c575c9746cd3",
+    "topic": "rebuild",
+    "date": "2026-12-24",
+    "title": "У Мумбаї відкрили першу «Українську книжкову поличку» в Індії",
+    "text": "В історичній бібліотеці J.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4198478-u-mumbai-vidkrili-persu-ukrainsku-knizkovu-policku-v-indii.html",
+    "image": ""
+  },
+  {
     "id": "n-15a5c2c2c2a9",
     "topic": "science",
     "date": "2026-12-24",
@@ -567,36 +597,6 @@
     "text": "Організатори Відкритого чемпіонату Австралії з тенісу-2026 (Australian Open) у Мельбурні оголосили список учасниць парного турніру.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4196692-patero-ukrainok-vistuplat-u-parnomu-rozradi-australian-open.html",
-    "image": ""
-  },
-  {
-    "id": "n-09008ec0b3ba",
-    "topic": "rebuild",
-    "date": "2026-12-18",
-    "title": "Футбол: УПЛ відкрила голосування за найкращих тренера та гравця грудня",
-    "text": "Українська футбольна Прем’єр-ліга традиційно проводить голосування для визначення найкращих тренера та гравця місяця у чемпіонаті УПЛ.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4196653-futbol-upl-vidkrila-golosuvanna-za-najkrasih-trenera-ta-gravca-grudna.html",
-    "image": ""
-  },
-  {
-    "id": "n-7a4c4f316214",
-    "topic": "science",
-    "date": "2026-12-18",
-    "title": "Лавреаткою Премії Шевельова стала Катерина Яковленко",
-    "text": "Премію імені Юрія Шевельова за найкращу українську книжку есеїстики цьогоріч отримала письменниця, журналістка та дослідниця сучасного мистецтва Катерина Яковленко.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4196603-lavreatkou-premii-sevelova-stala-katerina-akovlenko.html",
-    "image": ""
-  },
-  {
-    "id": "n-fcdd1ce28d43",
-    "topic": "animals",
-    "date": "2026-12-18",
-    "title": "Рідкісні кадри: полярник показав зворушливий ритуал пінгвінів Дженту",
-    "text": "Такі птахи виконали головну роль у комедії з зіркою Джимом Керрі.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/ecology/polyarnik-oprilyudniv-ridkisni-kadri-z-zhittya-podruzhzhya-pingviniv-dzhentu-video-13595019.html",
     "image": ""
   }
 ]
