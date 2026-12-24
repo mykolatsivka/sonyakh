@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-24T13:10:24.407Z",
+ "updatedAt": "2026-12-24T13:20:22.128Z",
  "regions": {
   "dnipro": {
    "status": "ok",
-   "sourceUpdated": "23.12.2026 22:28",
+   "sourceUpdated": "24.12.2026 15:08",
    "days": [
     {
      "date": "2026-12-24",
@@ -11,7 +11,7 @@
       "1.1": [
        {
         "from": 600,
-        "to": 990,
+        "to": 900,
         "type": "off"
        }
       ],
@@ -20,27 +20,10 @@
         "from": 420,
         "to": 570,
         "type": "off"
-       },
-       {
-        "from": 960,
-        "to": 1230,
-        "type": "off"
        }
       ],
-      "11.1": [
-       {
-        "from": 960,
-        "to": 1230,
-        "type": "off"
-       }
-      ],
-      "12.1": [
-       {
-        "from": 960,
-        "to": 1230,
-        "type": "off"
-       }
-      ],
+      "11.1": [],
+      "12.1": [],
       "13.1": [
        {
         "from": 0,
@@ -192,7 +175,7 @@
        },
        {
         "from": 840,
-        "to": 990,
+        "to": 900,
         "type": "off"
        },
        {
@@ -204,7 +187,12 @@
       "6.1": [
        {
         "from": 750,
-        "to": 990,
+        "to": 900,
+        "type": "off"
+       },
+       {
+        "from": 960,
+        "to": 1200,
         "type": "off"
        },
        {
@@ -216,7 +204,7 @@
       "7.1": [
        {
         "from": 750,
-        "to": 990,
+        "to": 900,
         "type": "off"
        },
        {
@@ -228,6 +216,11 @@
       "8.1": [
        {
         "from": 750,
+        "to": 900,
+        "type": "off"
+       },
+       {
+        "from": 960,
         "to": 1200,
         "type": "off"
        }
@@ -237,17 +230,12 @@
         "from": 330,
         "to": 570,
         "type": "off"
-       },
-       {
-        "from": 960,
-        "to": 1230,
-        "type": "off"
        }
       ]
      }
     }
    ],
-   "updatedAt": "2026-12-23T22:09:32.475Z"
+   "updatedAt": "2026-12-24T13:20:22.128Z"
   },
   "donetsk": {
    "status": "ok",
@@ -256,8 +244,8 @@
    "updatedAt": "2026-12-24T12:50:05.237Z"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "24.12.2026 13:30",
+   "status": "ok",
+   "sourceUpdated": "24.12.2026 15:00",
    "days": [
     {
      "date": "2026-12-24",
@@ -414,8 +402,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-24T11:50:18.641Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-24T13:20:22.128Z"
   },
   "zaporizhzhia": {
    "days": [],
