@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:26:44.672Z",
+ "updatedAt": "2026-12-24T02:36:50.470Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -250,15 +250,14 @@
    "updatedAt": "2026-12-23T22:09:32.475Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-24T01:38:32.987Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-24T02:36:50.470Z"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "24.12.2026 00:00",
+   "status": "ok",
+   "sourceUpdated": "24.12.2026 04:30",
    "days": [
     {
      "date": "2026-12-24",
@@ -415,8 +414,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-23T22:09:32.475Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-24T02:36:50.470Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1458,7 +1456,7 @@
    "updatedAt": "2026-12-24T01:21:09.200Z"
   },
   "kyiv": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "23.12.2026 21:17",
    "days": [
     {
@@ -1641,8 +1639,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-24T01:21:09.200Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-24T02:36:50.470Z"
   },
   "lviv": {
    "status": "ok",
@@ -1835,7 +1832,7 @@
    "updatedAt": "2026-12-23T22:09:32.475Z"
   },
   "odesa": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "23.12.2026 22:40",
    "days": [
     {
@@ -1892,15 +1889,13 @@
      }
     }
    ],
-   "updatedAt": "2026-12-24T00:45:54.980Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-24T02:36:50.470Z"
   },
   "rivne": {
-   "status": "stale",
-   "sourceUpdated": "24.12.2026 04:00",
+   "status": "ok",
+   "sourceUpdated": "24.12.2026 04:30",
    "days": [],
-   "updatedAt": "2026-12-24T02:14:16.859Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-24T02:36:50.470Z"
   },
   "chernivtsi": {
    "days": [],
