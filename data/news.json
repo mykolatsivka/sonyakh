@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-4f2196de8526",
+    "topic": "rebuild",
+    "date": "2026-12-24",
+    "title": "У «Дії» запрацював цифровий гаманець із документами, які визнаватимуть у ЄС",
+    "text": "Уряд запустив експериментальний проєкт цифрового гаманця з документами за стандартами Єврокомісії – що підтверджує особу, посвідчення водія та з відомостями про місце проживання.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4198659-u-dii-zapracuvav-cifrovij-gamanec-iz-dokumentami-aki-viznavatimut-u-es.html",
+    "image": ""
+  },
+  {
+    "id": "n-e02deff4deff",
+    "topic": "rebuild",
+    "date": "2026-12-24",
+    "title": "Україна залучить ₴1,1 мільярда грантової допомоги від Японії на зміцнення енергетичної стійкості",
+    "text": "Україна та Японія підписали міжурядову угоду про надання 4 млрд японських єн грантової допомоги на зміцнення енергетичної стійкості.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4198654-ukraina-zalucit-11-milarda-grantovoi-dopomogi-vid-aponii-na-zmicnenna-energeticnoi-stijkosti.html",
+    "image": ""
+  },
+  {
     "id": "n-503e6cc68aad",
     "topic": "animals",
     "date": "2026-12-24",
@@ -577,26 +597,6 @@
     "text": "Премія для перекладачів з української мови на мови світу Drahomán Prize оголосила довгий список номінантів 2026 року.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4196838-premia-drahoman-prize-ogolosila-dovgij-spisok-nominantiv-2026-roku.html",
-    "image": ""
-  },
-  {
-    "id": "n-8226acfae925",
-    "topic": "rebuild",
-    "date": "2026-12-18",
-    "title": "На землі львівської бізнесменки у Франківську планують збудувати торгово-офісний центр",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/na_zemli_lvivskoyi_biznesmenki_u_frankivsku_planuyut_zbuduvati_torgovo_ofisniy_tsentr_n1652604",
-    "image": ""
-  },
-  {
-    "id": "n-7ffafa328fe1",
-    "topic": "science",
-    "date": "2026-12-18",
-    "title": "Ціна свободи",
-    "text": "Як звільнені з полону українці відчувають ціну свободи.",
-    "source": "Українська правда",
-    "sourceUrl": "https://www.pravda.com.ua/columns/2026/12/18/8067906/",
     "image": ""
   }
 ]
