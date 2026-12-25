@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-ad45e5c29b76",
+    "topic": "sport",
+    "date": "2026-12-25",
+    "title": "Олександр Усик посідає друге місце у боксерському рейтингу P4P",
+    "text": "Американський глобальний спортивний медіахолдинг ESPN опублікував оновлений рейтинг найкращих боксерів незалежно від вагової категорії (P4P).",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198776-oleksandr-usik-posidae-druge-misce-u-bokserskomu-rejtingu-p4p.html",
+    "image": ""
+  },
+  {
+    "id": "n-ab73ef8ebdef",
+    "topic": "science",
+    "date": "2026-12-25",
+    "title": "В Одесі відбулася прем’єра нової музичної версії відомої колядки",
+    "text": "",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4198774-v-odesi-vidbulasa-premera-novoi-muzicnoi-versii-vidomoi-koladki.html",
+    "image": ""
+  },
+  {
+    "id": "n-879b5f3bd0f4",
+    "topic": "people",
+    "date": "2026-12-25",
+    "title": "У Феррарі відбудеться Фестиваль вертепів українських громад Північної Італії",
+    "text": "2 січня 2027 року в італійському місті Феррара відбудеться Фестиваль вертепів Північної Італії, який об’єднає українські громади з різних міст регіону.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4198777-u-ferrari-vidbudetsa-festival-vertepiv-ukrainskih-gromad-pivnicnoi-italii.html",
+    "image": ""
+  },
+  {
     "id": "n-41cd57586082",
     "topic": "people",
     "date": "2026-12-25",
@@ -567,36 +597,6 @@
     "text": "Фахівець попередив, що не можна самостійно ловити лебедів і переносити їх на інші водойми без спеціального дозволу Державної екоінспекції.",
     "source": "УНІАН",
     "sourceUrl": "https://www.unian.ua/ecology/lebedi-zimuyut-na-richci-zahidniy-bug-chim-jih-mozhna-pidgodovuvati-novini-lvova-13596870.html",
-    "image": ""
-  },
-  {
-    "id": "n-0b6e589130f8",
-    "topic": "sport",
-    "date": "2026-12-19",
-    "title": "Василь Костюк відкрив зал «Одісей» – інвестиції в майбутніх чемпіонів",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/vasil_kostyuk_vidkriv_zal_odisey_investitsiyi_v_maybutnih_chempioniv_n1652635",
-    "image": ""
-  },
-  {
-    "id": "n-1718b97aceee",
-    "topic": "science",
-    "date": "2026-12-19",
-    "title": "У Дубаї відреставрували найстарішу будівлю міста: що вдалося зберегти",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/naystarishu_zberezhenu_budivlyu_u_dubayi_vidrestavruvali_yak_arhitektori_zberegli_originalnu_arhitekturu_n1652603",
-    "image": ""
-  },
-  {
-    "id": "n-1d70894ddb49",
-    "topic": "people",
-    "date": "2026-12-19",
-    "title": "Німеччина зробить всіх громадян потенційними донорами органів, якщо вони не заперечили",
-    "text": "",
-    "source": "Українська правда",
-    "sourceUrl": "https://www.pravda.com.ua/news/2026/12/19/8068480/",
     "image": ""
   }
 ]
