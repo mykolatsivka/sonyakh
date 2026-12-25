@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-0d6b022ff0c3",
+    "topic": "sport",
+    "date": "2026-12-25",
+    "title": "Український голкіпер Домчак - 15-й у рейтингу найкращих гравців Чехії",
+    "text": "Воротар ФК «Славія» (Прага) Назар Домчак посів 15-те місце у списку найкращих гравців чемпіонату Чехії з футболу у віці до 23 років.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198969-ukrainskij-golkiper-domcak-15j-u-rejtingu-najkrasih-gravciv-cehii.html",
+    "image": ""
+  },
+  {
+    "id": "n-4832b5d00997",
+    "topic": "rebuild",
+    "date": "2026-12-25",
+    "title": "На вул. Мечникова у Львові відремонтували укриття за програмою співфінансування",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/na_vul_mechnikova_u_lvovi_vidremontuvali_ukrittya_za_programoyu_spivfinansuvannya_n1653022",
+    "image": ""
+  },
+  {
     "id": "n-87c2ebeafb0a",
     "topic": "rebuild",
     "date": "2026-12-25",
@@ -577,26 +597,6 @@
     "text": "Фільм Disney та Marvel «Месники: Сходження Доктора Дума» у перший вікенд прокату у Північній Америці зібрав рекордні $365 мільйонів.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4197301-film-mesniki-shodzenna-doktora-duma-zibrav-rekordnu-kasu-za-persi-vihidni-prokatu.html",
-    "image": ""
-  },
-  {
-    "id": "n-51906f5bb558",
-    "topic": "science",
-    "date": "2026-12-20",
-    "title": "Обертілліах. Змішана естафета принесла Україні першу нагороду у біатлонному сезоні",
-    "text": "У австрійському Обертілліасі відбувся третій етап Кубка IBU з біатлону.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197271-obertilliah-zmisana-estafeta-prinesla-ukraini-persu-nagorodu-u-biatlonnomu-sezoni.html",
-    "image": ""
-  },
-  {
-    "id": "n-5a3bd9e48616",
-    "topic": "sport",
-    "date": "2026-12-20",
-    "title": "У чемпіонаті України з хокею на перше місце вийшов «Кременчук»",
-    "text": "Після завершення паузи на ігри хокейних збірних відбувся поєдинок у чемпіонаті України з хокею.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197180-u-cempionati-ukraini-z-hokeu-na-perse-misce-vijsov-kremencuk.html",
     "image": ""
   }
 ]
