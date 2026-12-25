@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:20:16.949Z",
+ "updatedAt": "2026-12-25T11:35:37.848Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -344,7 +344,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "24.12.2026 21:10",
    "days": [
     {
@@ -1423,11 +1423,10 @@
      }
     }
    ],
-   "updatedAt": "2026-12-25T10:20:16.598Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-25T11:35:37.848Z"
   },
   "kyiv": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "24.12.2026 20:12",
    "days": [
     {
@@ -1625,8 +1624,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-25T10:20:16.598Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-25T11:35:37.848Z"
   },
   "lviv": {
    "status": "ok",
@@ -1740,7 +1738,7 @@
   },
   "odesa": {
    "status": "ok",
-   "sourceUpdated": "24.12.2026 21:27",
+   "sourceUpdated": "25.12.2026 13:19",
    "days": [
     {
      "date": "2026-12-25",
@@ -1757,30 +1755,12 @@
       "2.2": [],
       "3.1": [],
       "3.2": [],
-      "4.1": [
-       {
-        "from": 840,
-        "to": 990,
-        "type": "off"
-       }
-      ],
-      "4.2": [
-       {
-        "from": 840,
-        "to": 990,
-        "type": "off"
-       }
-      ],
-      "5.1": [
-       {
-        "from": 960,
-        "to": 1140,
-        "type": "off"
-       }
-      ],
+      "4.1": [],
+      "4.2": [],
+      "5.1": [],
       "5.2": [
        {
-        "from": 960,
+        "from": 1110,
         "to": 1200,
         "type": "off"
        }
@@ -1790,14 +1770,13 @@
      }
     }
    ],
-   "updatedAt": "2026-12-25T02:37:35.435Z"
+   "updatedAt": "2026-12-25T11:35:37.848Z"
   },
   "rivne": {
-   "status": "stale",
-   "sourceUpdated": "25.12.2026 12:30",
+   "status": "ok",
+   "sourceUpdated": "25.12.2026 13:30",
    "days": [],
-   "updatedAt": "2026-12-25T10:36:36.877Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-25T11:35:37.848Z"
   },
   "chernivtsi": {
    "days": [],
