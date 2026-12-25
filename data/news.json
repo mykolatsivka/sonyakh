@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-0c6f5dfeb542",
+    "topic": "sport",
+    "date": "2026-12-25",
+    "title": "Тетяна Тарасюк - чемпіонка України з біатлону у масстарті",
+    "text": "У Яворові на Львівщині триває чемпіонат України з біатлону-2026.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198819-tetana-tarasuk-cempionka-ukraini-z-biatlonu-u-masstarti.html",
+    "image": ""
+  },
+  {
     "id": "n-ad45e5c29b76",
     "topic": "sport",
     "date": "2026-12-25",
@@ -587,16 +597,6 @@
     "text": "Зубрам найбільшої в Україні Лопатинської субпопуляції допоможуть пережити зиму.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4197124-lopatinskim-zubram-dopomozut-pereziti-zimu.html",
-    "image": ""
-  },
-  {
-    "id": "n-2e4db856f3b2",
-    "topic": "animals",
-    "date": "2026-12-19",
-    "title": "На Західному Бузі зимує близько сотні лебедів: фахівець розповів, чим їх можна годувати",
-    "text": "Фахівець попередив, що не можна самостійно ловити лебедів і переносити їх на інші водойми без спеціального дозволу Державної екоінспекції.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/ecology/lebedi-zimuyut-na-richci-zahidniy-bug-chim-jih-mozhna-pidgodovuvati-novini-lvova-13596870.html",
     "image": ""
   }
 ]
