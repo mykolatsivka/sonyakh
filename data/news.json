@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-fb6b04bd1008",
+    "topic": "sport",
+    "date": "2026-12-25",
+    "title": "Українці Маштаков та Шилов зіграють у півфіналі турніру WTT в Анталії",
+    "text": "Українські тенісисти Микита Маштаков та Георгій Шилов зіграють між собою півфінальний поєдинок World Tennis Tour (WTT) категорії M15 у турецькому місті Анталія.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198847-ukrainci-mastakov-ta-silov-zigraut-u-pivfinali-turniru-wtt-v-antalii.html",
+    "image": ""
+  },
+  {
     "id": "n-0c6f5dfeb542",
     "topic": "sport",
     "date": "2026-12-25",
@@ -587,16 +597,6 @@
     "text": "У баскетбольній Суперлізі України відбулися чергові поєдинки регулярного чемпіонату.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197130-kiivbasket-zdolav-v-overtajmi-hmelnickij-peremogi-harkivskih-sokoliv-ta-bk-rivne.html",
-    "image": ""
-  },
-  {
-    "id": "n-42d3b29040a9",
-    "topic": "animals",
-    "date": "2026-12-19",
-    "title": "Лопатинським зубрам допоможуть пережити зиму",
-    "text": "Зубрам найбільшої в Україні Лопатинської субпопуляції допоможуть пережити зиму.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4197124-lopatinskim-zubram-dopomozut-pereziti-zimu.html",
     "image": ""
   }
 ]
