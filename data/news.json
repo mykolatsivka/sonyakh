@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-781a9b215b94",
+    "topic": "science",
+    "date": "2026-12-26",
+    "title": "Netflix оголосив дату прем’єри п’ятого сезону «Бріджертонів»",
+    "text": "П’ятий сезон серіалу «Бріджертони» вийде на Netflix 13 травня 2027 року.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4199102-netflix-ogolosiv-datu-premeri-patogo-sezonu-bridzertoniv.html",
+    "image": ""
+  },
+  {
     "id": "n-dffd10e9d31a",
     "topic": "sport",
     "date": "2026-12-26",
@@ -587,16 +597,6 @@
     "text": "Капітан жіночої збірної України з баскетболу Аліна Ягупова допомогла клманді \"Чукурува Мерсін\" здобути перемогу над \"Боташом\" - 86:75 в матчі чемпіонату Туреччини.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197372-ukrainski-basketbolistki-rezultativno-zigrali-za-svoi-zarubizni-klubi.html",
-    "image": ""
-  },
-  {
-    "id": "n-4c7d33d53b12",
-    "topic": "sport",
-    "date": "2026-12-20",
-    "title": "Гандболістки Франції виграли Євро-2026",
-    "text": "У Чехії, Польщі, Словаччині, Румунії та Туреччині завершився XVIII чемпіонат Європи з гандболу серед жінок.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197315-gandbolistki-francii-vigrali-evro2026.html",
     "image": ""
   }
 ]
