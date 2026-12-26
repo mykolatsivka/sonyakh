@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:35:18.585Z",
+ "updatedAt": "2026-12-26T17:49:21.052Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -231,7 +231,7 @@
    "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "kyiv-city": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "25.12.2026 21:57",
    "days": [
     {
@@ -1185,7 +1185,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-26T16:35:19.511Z"
+   "updatedAt": "2026-12-26T16:35:19.511Z",
+   "error": "fetch failed (ENOTFOUND)"
   },
   "kyiv": {
    "status": "ok",
