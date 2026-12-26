@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T21:35:30.929Z",
+ "updatedAt": "2026-12-26T21:49:23.723Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -56,14 +56,15 @@
    "updatedAt": "2026-12-26T17:35:18.585Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-26T21:20:04.485Z"
+   "updatedAt": "2026-12-26T21:20:04.485Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "26.12.2026 18:30",
+   "status": "ok",
+   "sourceUpdated": "26.12.2026 23:30",
    "days": [
     {
      "date": "2026-12-26",
@@ -220,8 +221,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-26T16:49:26.276Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-26T21:49:23.723Z"
   },
   "zaporizhzhia": {
    "days": [],
