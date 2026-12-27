@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-641f67a21b62",
+    "topic": "sport",
+    "date": "2026-12-27",
+    "title": "Волейбол: «Перуджа» Плотницького продовжила серію перемог до 41 поспіль",
+    "text": "Догравальник збірної України Олег Плотницький із «Перуджею» виграв перший матч після титулу клубного чемпіонату світу з волейболу.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4199344-volejbol-perudza-plotnickogo-prodovzila-seriu-peremog-do-41-pospil.html",
+    "image": ""
+  },
+  {
     "id": "n-df08e8d3f87e",
     "topic": "people",
     "date": "2026-12-27",
@@ -587,16 +597,6 @@
     "text": "Фахівці “Київводоканалу” локалізували витік на вулиці Будівельників у Києві, споживачам відновили водопостачання.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4197525-kiivvodokanal-lokalizuvav-vitik-na-livomu-berezi-stolici-vodopostacanna-vidnovili.html",
-    "image": ""
-  },
-  {
-    "id": "n-7947456a6364",
-    "topic": "sport",
-    "date": "2026-12-21",
-    "title": "Видатна олімпійська чемпіонка Олена Підгрушна вдруге стала мамою за півтора року",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/vidatna_olimpiyska_chempionka_olena_pidgrushna_vdruge_stala_mamoyu_za_pivtora_roku_n1652727",
     "image": ""
   }
 ]
