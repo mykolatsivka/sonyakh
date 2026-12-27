@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-3afe7d07be9a",
+    "topic": "animals",
+    "date": "2026-12-27",
+    "title": "В Австралії відгородилися від диких собак парканом завдовжки 5600 км: до чого це призвело",
+    "text": "Огорожа проходить через три австралійські штати.",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/ecology/parkan-proti-dingo-v-avstraliji-yak-vin-zminiv-miscevu-ekosistemu-13603857.html",
+    "image": ""
+  },
+  {
     "id": "n-e75bb9046e5b",
     "topic": "people",
     "date": "2026-12-27",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/yak_skazati_lyublyu_bez_sliv_top_idey_podarunkiv_dlya_drugoyi_polovinki_n1652725",
-    "image": ""
-  },
-  {
-    "id": "n-b3d244827b98",
-    "topic": "science",
-    "date": "2026-12-21",
-    "title": "«Дія» працюватиме без мобільного покриття через супутник",
-    "text": "Завдяки технології Starlink Direct to Cell сервіси «Дії» будуть доступні за відсутності мобільного покриття.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4197474-dia-pracuvatime-bez-mobilnogo-pokritta-cerez-suputnik.html",
     "image": ""
   }
 ]
