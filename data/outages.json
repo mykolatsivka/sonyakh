@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T13:36:16.077Z",
+ "updatedAt": "2026-12-28T13:49:26.620Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -205,14 +205,15 @@
    "updatedAt": "2026-12-28T11:10:23.781Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-28T13:36:16.077Z"
+   "updatedAt": "2026-12-28T13:36:16.077Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "28.12.2026 11:00",
+   "status": "ok",
+   "sourceUpdated": "28.12.2026 15:30",
    "days": [
     {
      "date": "2026-12-28",
@@ -369,8 +370,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-28T09:27:56.510Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-28T13:49:26.620Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1323,7 +1323,7 @@
   },
   "kyiv": {
    "status": "ok",
-   "sourceUpdated": "28.12.2026 10:48",
+   "sourceUpdated": "28.12.2026 15:35",
    "days": [
     {
      "date": "2026-12-28",
@@ -1336,11 +1336,6 @@
        },
        {
         "from": 540,
-        "to": 1080,
-        "type": "off"
-       },
-       {
-        "from": 1170,
         "to": 1440,
         "type": "off"
        }
@@ -1353,11 +1348,6 @@
        },
        {
         "from": 540,
-        "to": 1080,
-        "type": "off"
-       },
-       {
-        "from": 1170,
         "to": 1440,
         "type": "off"
        }
@@ -1370,11 +1360,6 @@
        },
        {
         "from": 390,
-        "to": 960,
-        "type": "off"
-       },
-       {
-        "from": 1050,
         "to": 1440,
         "type": "off"
        }
@@ -1387,11 +1372,6 @@
        },
        {
         "from": 390,
-        "to": 960,
-        "type": "off"
-       },
-       {
-        "from": 1050,
         "to": 1440,
         "type": "off"
        }
@@ -1448,7 +1428,7 @@
        },
        {
         "from": 630,
-        "to": 1170,
+        "to": 1200,
         "type": "off"
        },
        {
@@ -1470,7 +1450,7 @@
        },
        {
         "from": 630,
-        "to": 1170,
+        "to": 1200,
         "type": "off"
        },
        {
@@ -1491,7 +1471,7 @@
         "type": "off"
        },
        {
-        "from": 960,
+        "from": 930,
         "to": 1380,
         "type": "off"
        }
@@ -1508,7 +1488,7 @@
         "type": "off"
        },
        {
-        "from": 960,
+        "from": 930,
         "to": 1380,
         "type": "off"
        }
@@ -1550,7 +1530,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-28T11:49:32.638Z"
+   "updatedAt": "2026-12-28T13:49:26.620Z"
   },
   "lviv": {
    "status": "ok",
