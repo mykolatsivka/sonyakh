@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-7628567d2501",
+    "topic": "rebuild",
+    "date": "2026-12-28",
+    "title": "У Львові відкрили вуличну виставку про безбар’єрність",
+    "text": "У Львові на площі перед пам’ятником Іванові Франку відкрили вуличну виставку «Безбар’єрність - це коли можеш за словами бачити людину».",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4199635-u-lvovi-vidkrili-vistavku-bezbarernist-ce-koli-mozes-za-slovami-baciti-ludinu.html",
+    "image": ""
+  },
+  {
+    "id": "n-508db3817ba5",
+    "topic": "rebuild",
+    "date": "2026-12-28",
+    "title": "У Самборі планують збудувати новий житловий комплекс у районі цегельного заводу",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/u_sambori_planuyut_zbuduvati_noviy_zhitloviy_kompleks_u_rayoni_tsegelnogo_zavodu_n1653122",
+    "image": ""
+  },
+  {
     "id": "n-d40fe65a41a3",
     "topic": "sport",
     "date": "2026-12-28",
@@ -577,26 +597,6 @@
     "text": "Представниця вільної боротьби Анастасія Алпєєва була визнана найкращою спортсменкою 2026 року за версією Національного олімпійського комітету України (НОК).",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197976-anastasia-alpeeva-najkrasa-sportsmenka-2026-roku-za-versieu-nok-ukraini.html",
-    "image": ""
-  },
-  {
-    "id": "n-887bf559a6d4",
-    "topic": "sport",
-    "date": "2026-12-22",
-    "title": "Національному олімпійському комітету України - 36 років",
-    "text": "Національному олімпійському комітету України (НОК) виповнилося 36 років.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197887-nacionalnomu-olimpijskomu-komitetu-ukraini-36-rokiv.html",
-    "image": ""
-  },
-  {
-    "id": "n-d054fc90f358",
-    "topic": "rebuild",
-    "date": "2026-12-22",
-    "title": "Фестиваль Liatoshynsky Space змінює концепцію: коли заплановане відкриття",
-    "text": "Фестиваль Liatoshynsky Space перенесли із січня на квітень, відкриття заходу відбудеться 9 квітня 2027 року.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4197823-festival-liatoshynsky-space-zminue-koncepciu-koli-zaplanovane-vidkritta.html",
     "image": ""
   }
 ]
