@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T10:10:35.565Z",
+ "updatedAt": "2026-12-28T10:20:23.475Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -205,10 +205,11 @@
    "updatedAt": "2026-12-28T07:13:29.978Z"
   },
   "donetsk": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-28T10:10:35.565Z"
+   "updatedAt": "2026-12-28T10:10:35.565Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "zhytomyr": {
    "status": "stale",
@@ -1895,7 +1896,7 @@
    "updatedAt": "2026-12-27T22:09:10.283Z"
   },
   "odesa": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "28.12.2026 08:47",
    "days": [
     {
@@ -2015,7 +2016,8 @@
      }
     }
    ],
-   "updatedAt": "2026-12-28T06:51:32.598Z"
+   "updatedAt": "2026-12-28T06:51:32.598Z",
+   "error": "сайт не віддав графік (можливо, захист від роботів)"
   },
   "rivne": {
    "status": "ok",
