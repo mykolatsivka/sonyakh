@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-634c4680fee4",
+    "topic": "sport",
+    "date": "2026-12-28",
+    "title": "Світоліна і Костюк завершують рік у першій десятці світового рейтингу",
+    "text": "Лідерки українського тенісу Еліна Світоліна та Марта Костюк закінчують 2026 рік у першій десятці рейтингу Жіночої тенісної асоціації (WTA).",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4199492-svitolina-i-kostuk-zaversuut-rik-u-top10-svitovogo-rejtingu.html",
+    "image": ""
+  },
+  {
+    "id": "n-5a97ee1981fa",
+    "topic": "people",
+    "date": "2026-12-28",
+    "title": "18-річній мешканці Стрия у Львові успішно пересадили нирку від посмертного донора",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/18_richniy_meshkantsi_striya_u_lvovi_uspishno_peresadili_nirku_vid_posmertnogo_donora_n1653079",
+    "image": ""
+  },
+  {
     "id": "n-c58ba4b1b747",
     "topic": "sport",
     "date": "2026-12-28",
@@ -577,26 +597,6 @@
     "text": "",
     "source": "Українська правда",
     "sourceUrl": "https://www.pravda.com.ua/news/2026/12/22/8068834/",
-    "image": ""
-  },
-  {
-    "id": "n-92820903851f",
-    "topic": "rebuild",
-    "date": "2026-12-22",
-    "title": "У «Дія.Офісі» запустили ШІ-сервіс для держслужбовців",
-    "text": "У «Дія.Офісі» запрацював перший сервіс на базі штучного інтелекту EU AI Tool, який прискорить адаптацію українського законодавства до права ЄС.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4197699-u-diaofisi-zapustili-siservis-dla-derzsluzbovciv.html",
-    "image": ""
-  },
-  {
-    "id": "n-6a465d023488",
-    "topic": "rebuild",
-    "date": "2026-12-21",
-    "title": "Bihus.Info: У Києві із запланованих 46 укриттів у закладах освіти офіційно запрацювали 6",
-    "text": "Журналісти Bihus.Info з'ясували, що в Києві із запланованих 46 протирадіаційних укриттів для закладів освіти лише 6 готові до використання.",
-    "source": "Українська правда",
-    "sourceUrl": "https://www.pravda.com.ua/news/2026/12/21/8068806/",
     "image": ""
   }
 ]
