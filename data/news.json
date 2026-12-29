@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-ceacd56749a0",
+    "topic": "people",
+    "date": "2026-12-29",
+    "title": "Понад 2000 дітей отримали підтримку за чотири роки: \"Аптека 9-1-1\" продовжує благодійний проєкт \"Фармчарівники\"",
+    "text": "Від здійснення дитячих мрій до забезпечення теплими речами на зиму: команда \"Аптеки 9-1-1\" разом із БФ \"Благомай\" уже четвертий рік реалізує благодійну ініціативу…",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/society/ponad-2000-ditey-otrimali-pidtrimku-za-chotiri-roki-apteka-9-1-1-prodovzhuye-blagodiyniy-proyekt-farmcharivniki-13601835.html",
+    "image": ""
+  },
+  {
+    "id": "n-77209d206122",
+    "topic": "rebuild",
+    "date": "2026-12-29",
+    "title": "В Івано-Франківську відкрили мурал, присвячений військовому та музиканту Юрку Стецику",
+    "text": "В Івано-Франківську на вулиці Тичини відкрили мурал зі світильником, присвячений бійцю Юрку Стецику із позивним «Пікассо».",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4199983-v-ivanofrankivsku-vidkrili-mural-prisvacenij-vijskovomu-ta-muzikantu-urku-steciku.html",
+    "image": ""
+  },
+  {
+    "id": "n-09858018fa04",
+    "topic": "science",
+    "date": "2026-12-29",
+    "title": "Чотирьох обдарованих львівських школярів запросили долучитися до вирішення міських проблем",
+    "text": "15 львівських школярів отримають по 30 тис.",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/premiyi_dlya_obdarovanoyi_molodi_lvova_2026_mer_zaproponuvav_chotirom_doluchitisya_do_roboti_mista_n1653246",
+    "image": ""
+  },
+  {
     "id": "n-4dd7420cb73d",
     "topic": "rebuild",
     "date": "2026-12-29",
@@ -567,36 +597,6 @@
     "text": "Жіночі столичні клуби «Будівельник» та «Київ-Баскет» обмінялися перемогами у матчах чемпіонату української Суперліги.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198462-basketbolistki-budivelnika-i-kiivbasketa-obminalisa-peremogami-u-superlizi.html",
-    "image": ""
-  },
-  {
-    "id": "n-076ef671f791",
-    "topic": "rebuild",
-    "date": "2026-12-24",
-    "title": "На кордоні з Румунією відновили рух авто через пункт пропуску «Солотвино - Сігету-Мармацієй»",
-    "text": "Автомобільний рух через пункт пропуску «Солотвино - Сігету-Мармацієй» на українсько-румунському кордоні відновили.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-society/4198472-na-kordoni-z-rumunieu-vidnovili-ruh-avto-cerez-punkt-propusku-solotvino-sigetumarmaciej.html",
-    "image": ""
-  },
-  {
-    "id": "n-c575c9746cd3",
-    "topic": "rebuild",
-    "date": "2026-12-24",
-    "title": "У Мумбаї відкрили першу «Українську книжкову поличку» в Індії",
-    "text": "В історичній бібліотеці J.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4198478-u-mumbai-vidkrili-persu-ukrainsku-knizkovu-policku-v-indii.html",
-    "image": ""
-  },
-  {
-    "id": "n-15a5c2c2c2a9",
-    "topic": "science",
-    "date": "2026-12-24",
-    "title": "Україна та Угорщина обговорили можливість спільно реставрувати Королевське Євангеліє 1401 року",
-    "text": "На Закарпатті обговорили перспективи об’єднання зусиль України та Угорщини для реставрації Королевського Євангелія 1401 року — найдавнішої збереженої датованої кириличної…",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4198288-ukraina-ta-ugorsina-obgovorili-mozlivist-spilno-restavruvati-korolevske-evangelie-1401-roku.html",
     "image": ""
   }
 ]
