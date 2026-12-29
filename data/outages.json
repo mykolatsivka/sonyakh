@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-29T14:10:38.131Z",
+ "updatedAt": "2026-12-29T14:36:07.958Z",
  "regions": {
   "dnipro": {
    "status": "ok",
-   "sourceUpdated": "29.12.2026 14:49",
+   "sourceUpdated": "29.12.2026 16:31",
    "days": [
     {
      "date": "2026-12-29",
@@ -70,11 +70,6 @@
         "from": 480,
         "to": 720,
         "type": "off"
-       },
-       {
-        "from": 1110,
-        "to": 1200,
-        "type": "off"
        }
       ],
       "16.1": [
@@ -120,7 +115,7 @@
       "4.1": [
        {
         "from": 900,
-        "to": 1200,
+        "to": 1140,
         "type": "off"
        }
       ],
@@ -182,18 +177,17 @@
      }
     }
    ],
-   "updatedAt": "2026-12-29T13:10:17.620Z"
+   "updatedAt": "2026-12-29T14:36:07.958Z"
   },
   "donetsk": {
-   "status": "stale",
+   "status": "ok",
    "sourceUpdated": "16.12.2024 00:13",
    "days": [],
-   "updatedAt": "2026-12-29T12:39:48.774Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "updatedAt": "2026-12-29T14:36:07.958Z"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "29.12.2026 15:30",
+   "status": "ok",
+   "sourceUpdated": "29.12.2026 16:30",
    "days": [
     {
      "date": "2026-12-29",
@@ -350,8 +344,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-29T13:49:35.427Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-29T14:36:07.958Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1348,7 +1341,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "29.12.2026 15:56",
+   "sourceUpdated": "29.12.2026 16:32",
    "days": [
     {
      "date": "2026-12-29",
@@ -1389,12 +1382,12 @@
       ],
       "2.1": [
        {
-        "from": 1080,
-        "to": 1110,
+        "from": 1020,
+        "to": 1050,
         "type": "maybe"
        },
        {
-        "from": 1110,
+        "from": 1050,
         "to": 1170,
         "type": "off"
        },
@@ -1559,7 +1552,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-29T14:10:38.131Z"
+   "updatedAt": "2026-12-29T14:36:07.958Z"
   },
   "odesa": {
    "status": "ok",
@@ -1651,9 +1644,9 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "29.12.2026 16:00",
+   "sourceUpdated": "29.12.2026 16:30",
    "days": [],
-   "updatedAt": "2026-12-29T14:10:38.131Z"
+   "updatedAt": "2026-12-29T14:36:07.958Z"
   },
   "chernivtsi": {
    "days": [],
