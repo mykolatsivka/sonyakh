@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-4dd7420cb73d",
+    "topic": "rebuild",
+    "date": "2026-12-29",
+    "title": "У Києві відновили рух поїздів між станціями метро «Славутич» і «Червоний хутір»",
+    "text": "Відсьогодні, 29 грудня, рух поїздів на лівобережній ділянці зеленої гілки Київського метрополітену продовжили до станції \"Славутич\".",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4199964-u-kievi-vidnovili-ruh-poizdiv-miz-stanciami-metro-slavutic-i-cervonij-hutir.html",
+    "image": ""
+  },
+  {
+    "id": "n-8ad41029b7e1",
+    "topic": "science",
+    "date": "2026-12-29",
+    "title": "Для облаштування громадського простору біля музею Шухевича у Львові оголосили тендер",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/bilya_muzeyu_romana_shuhevicha_u_lvovi_oblashtuyut_gromadskiy_prostir_ogolosili_tender_n1653230",
+    "image": ""
+  },
+  {
     "id": "n-b85dd97df46c",
     "topic": "science",
     "date": "2026-12-29",
@@ -577,26 +597,6 @@
     "text": "На Закарпатті обговорили перспективи об’єднання зусиль України та Угорщини для реставрації Королевського Євангелія 1401 року — найдавнішої збереженої датованої кириличної…",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4198288-ukraina-ta-ugorsina-obgovorili-mozlivist-spilno-restavruvati-korolevske-evangelie-1401-roku.html",
-    "image": ""
-  },
-  {
-    "id": "n-dfa08296eade",
-    "topic": "people",
-    "date": "2026-12-24",
-    "title": "Волонтери з Нідерландів передали генератори ветеранам Тернопільщини",
-    "text": "Ветерани, які живуть у різних громадах Тернопільської області, отримали від волонтерів з Нідерландів партію генераторів.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4198413-volonteri-z-niderlandiv-peredali-generatori-veteranam-ternopilsini.html",
-    "image": ""
-  },
-  {
-    "id": "n-aef7cdb02751",
-    "topic": "rebuild",
-    "date": "2026-12-23",
-    "title": "У Львові відкрили виставку «Галицька Mozartiana» про культурне життя Галичини",
-    "text": "У Львові відкрили виставку «Галицька Mozartiana», присвячену культурному життю Галичини першої половини ХІХ століття.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4198363-u-lvovi-vidkrili-vistavku-galicka-mozartiana-pro-kulturne-zitta-galicini.html",
     "image": ""
   }
 ]
