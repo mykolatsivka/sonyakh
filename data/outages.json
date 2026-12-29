@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:37:18.607Z",
+ "updatedAt": "2026-12-29T08:49:04.400Z",
  "regions": {
   "dnipro": {
    "status": "ok",
@@ -191,8 +191,8 @@
    "updatedAt": "2026-12-29T08:37:18.607Z"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "29.12.2026 10:00",
+   "status": "ok",
+   "sourceUpdated": "29.12.2026 10:30",
    "days": [
     {
      "date": "2026-12-29",
@@ -349,8 +349,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-29T08:27:33.381Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-29T08:49:04.400Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1345,7 +1344,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "28.12.2026 20:54",
+   "sourceUpdated": "29.12.2026 10:39",
    "days": [
     {
      "date": "2026-12-29",
@@ -1567,12 +1566,12 @@
       ],
       "6.1": [
        {
-        "from": 600,
-        "to": 630,
+        "from": 630,
+        "to": 660,
         "type": "maybe"
        },
        {
-        "from": 630,
+        "from": 660,
         "to": 690,
         "type": "off"
        },
@@ -1599,21 +1598,6 @@
       ],
       "6.2": [
        {
-        "from": 600,
-        "to": 630,
-        "type": "maybe"
-       },
-       {
-        "from": 630,
-        "to": 690,
-        "type": "off"
-       },
-       {
-        "from": 690,
-        "to": 720,
-        "type": "maybe"
-       },
-       {
         "from": 1200,
         "to": 1230,
         "type": "maybe"
@@ -1632,11 +1616,11 @@
      }
     }
    ],
-   "updatedAt": "2026-12-28T22:10:29.433Z"
+   "updatedAt": "2026-12-29T08:49:04.400Z"
   },
   "odesa": {
    "status": "ok",
-   "sourceUpdated": "29.12.2026 09:53",
+   "sourceUpdated": "29.12.2026 10:46",
    "days": [
     {
      "date": "2026-12-29",
@@ -1655,10 +1639,28 @@
         "type": "off"
        }
       ],
-      "2.1": [],
+      "2.1": [
+       {
+        "from": 1020,
+        "to": 1260,
+        "type": "off"
+       }
+      ],
       "2.2": [],
-      "3.1": [],
-      "3.2": [],
+      "3.1": [
+       {
+        "from": 1230,
+        "to": 1440,
+        "type": "off"
+       }
+      ],
+      "3.2": [
+       {
+        "from": 660,
+        "to": 840,
+        "type": "off"
+       }
+      ],
       "4.1": [
        {
         "from": 600,
@@ -1675,12 +1677,18 @@
       ],
       "5.1": [],
       "5.2": [],
-      "6.1": [],
+      "6.1": [
+       {
+        "from": 810,
+        "to": 1050,
+        "type": "off"
+       }
+      ],
       "6.2": []
      }
     }
    ],
-   "updatedAt": "2026-12-29T08:14:36.814Z"
+   "updatedAt": "2026-12-29T08:49:04.400Z"
   },
   "rivne": {
    "status": "ok",
