@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-42230418f846",
+    "topic": "sport",
+    "date": "2026-12-29",
+    "title": "Баскетболіст Новицький зіграв у переможному матчі бухарестського «Динамо»",
+    "text": "Центровий національнї збірної України з баскетболу Ростислав Новицький допоміг своєму клубу \"Динамо\" (Бухарест) здобути домашню перемогу над клубом \"Мунічіпал Галац\" (90:76) у…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4199831-basketbolist-novickij-zigrav-u-peremoznomu-matci-buharestskogo-dinamo.html",
+    "image": ""
+  },
+  {
+    "id": "n-756ee3784c39",
+    "topic": "sport",
+    "date": "2026-12-29",
+    "title": "Відбувся останній матч року у чемпіонаті України з хокею",
+    "text": "Відбувся останній матч 2026 року у хокейному чемпіонаті України серед чоловічих клубів.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4199822-vidbuvsa-ostannij-matc-roku-u-cempionati-ukraini-z-hokeu.html",
+    "image": ""
+  },
+  {
     "id": "n-b285fa0e7ed2",
     "topic": "rebuild",
     "date": "2026-12-29",
@@ -577,26 +597,6 @@
     "text": "В Ужгороді відзначили 100-річний ювілей гімназії №14 - закладу, історія якого розпочалася у 1926 році з відкриття першої в Україні ромської школи.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4198052-v-uzgorodi-vidznacili-100ricca-najstarisoi-v-evropi-romskoi-skoli.html",
-    "image": ""
-  },
-  {
-    "id": "n-972c0519079a",
-    "topic": "rebuild",
-    "date": "2026-12-23",
-    "title": "У Львові викуплять 21 об'єкт нерухомості, щоб збудувати трамвайну лінію на Миколайчука",
-    "text": "",
-    "source": "Zaxid.net",
-    "sourceUrl": "https://zaxid.net/u_lvovi_vikuplyat_21_obyekt_neruhomosti_shhob_zbuduvati_tramvaynu_liniyu_na_mikolaychuka_n1652865",
-    "image": ""
-  },
-  {
-    "id": "n-4466453fd163",
-    "topic": "sport",
-    "date": "2026-12-22",
-    "title": "«Одещина» здолала «Дніпро» й повернулася у лідери чемпіонату України з хокею",
-    "text": "Триває чемпіонат України з хокею сезону-2026/27.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198035-odesina-zdolala-dnipro-j-povernulasa-u-lideri-cempionatu-ukraini-z-hokeu.html",
     "image": ""
   }
 ]
