@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-eac0c5379ce8",
+    "topic": "sport",
+    "date": "2026-12-29",
+    "title": "Баскетболістки дівочої збірної України - у фіналі турніру в Іспанії",
+    "text": "Дівоча збірна України U15 з баскетболу продовжує успішні виступи на традиційному міжнародному турнірі Torneig Internacional Ciutat d’Esplugues в Іспанії.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4199863-basketbolistki-divocoi-zbirnoi-ukraini-u-finali-turniru-v-ispanii.html",
+    "image": ""
+  },
+  {
+    "id": "n-e4e82de32b42",
+    "topic": "people",
+    "date": "2026-12-29",
+    "title": "В Анкарі з нагоди новорічних свят провели благодійний ярмарок та концерт дитячих студій",
+    "text": "У столиці Туреччини відбувся концерт вихованців українських дитячих студій, що діють при Українській спілці в Анкарі, та благодійний ярмарок на підтримку українських волонтерів.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4199851-v-ankari-z-nagodi-novoricnih-svat-proveli-blagodijnij-armarok-ta-koncert-ditacih-studij.html",
+    "image": ""
+  },
+  {
+    "id": "n-f29a10fe434e",
+    "topic": "rebuild",
+    "date": "2026-12-29",
+    "title": "Бурштин залучив понад 5 млн євро гранту на будівництво очисних споруд",
+    "text": "",
+    "source": "Zaxid.net",
+    "sourceUrl": "https://zaxid.net/burshtin_zaluchiv_ponad_5_mln_yevro_grantu_na_budivnitstvo_ochisnih_sporud_n1653179",
+    "image": ""
+  },
+  {
     "id": "n-42230418f846",
     "topic": "sport",
     "date": "2026-12-29",
@@ -567,36 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/u_lvivskomu_vetuniversiteti_vidkrili_innovatsiyniy_prostir_maloyi_akademiyi_nauk_n1652876",
-    "image": ""
-  },
-  {
-    "id": "n-800140ae4310",
-    "topic": "people",
-    "date": "2026-12-23",
-    "title": "Sushko Philanthropy долучилася до збору коштів для дитячого хоспісу в Україні",
-    "text": "У Ларнаці за участі сімейної благодійної ініціативи Анни та Миколи Сушків Sushko Philanthropy відбувся різдвяний концерт на підтримку \"Міста Добра\" та дитячого хоспісу \"Дім…",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/society/sushko-philanthropy-doluchilasya-do-zboru-koshtiv-dlya-dityachogo-hospisu-v-ukrajini-13600197.html",
-    "image": ""
-  },
-  {
-    "id": "n-94e15bd5a7c7",
-    "topic": "science",
-    "date": "2026-12-23",
-    "title": "ЗМІ: у Сербії обрали кандидата на посаду прем’єра",
-    "text": "",
-    "source": "Українська правда",
-    "sourceUrl": "https://www.pravda.com.ua/news/2026/12/23/8069037/",
-    "image": ""
-  },
-  {
-    "id": "n-d86ed88a0b83",
-    "topic": "people",
-    "date": "2026-12-23",
-    "title": "В Ужгороді відзначили 100-річчя найстарішої в Європі ромської школи",
-    "text": "В Ужгороді відзначили 100-річний ювілей гімназії №14 - закладу, історія якого розпочалася у 1926 році з відкриття першої в Україні ромської школи.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4198052-v-uzgorodi-vidznacili-100ricca-najstarisoi-v-evropi-romskoi-skoli.html",
     "image": ""
   }
 ]
