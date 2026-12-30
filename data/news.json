@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-a93915e39c00",
+    "topic": "animals",
+    "date": "2026-12-30",
+    "title": "Українська лелека Стефанія за тиждень подолала понад 1000 км в Африці: куди вона дісталася",
+    "text": "Чотири українські лелеки зустрічають завершення року в різних куточках Африки.",
+    "source": "УНІАН",
+    "sourceUrl": "https://www.unian.ua/ecology/ukrajinski-leleki-v-africi-de-boy-stefaniya-hartbit-i-shikidim-zustrinut-noviy-rik-13606860.html",
+    "image": ""
+  },
+  {
     "id": "n-088c228f01ad",
     "topic": "rebuild",
     "date": "2026-12-29",
@@ -587,16 +597,6 @@
     "text": "Організатори Відкритого чемпіонату Австралії (Australian Open) оприлюднили заявковий список основної сітки юніорського турніру серед дівчат.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198508-dvi-ukrainski-tenisistki-gratimut-v-osnovi-uniorskogo-australian-open.html",
-    "image": ""
-  },
-  {
-    "id": "n-5eea37f02776",
-    "topic": "sport",
-    "date": "2026-12-24",
-    "title": "Михайлюк у НБА допоміг Юті обіграти Нью-Йорк, Шульга дебютував у Єврокубку",
-    "text": "Захисник збірної України з баскетболу Святослав Михайлюк відіграв 22 хвилини у переможному виїзному матчі \"Юти\" проти \"Нью-Йорка\" (127:114) у чемпіонаті НБА.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198522-mihajluk-u-nba-dopomig-uti-obigrati-nujork-sulga-debutuvav-u-evrokubku.html",
     "image": ""
   }
 ]
