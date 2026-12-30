@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T09:11:48.491Z",
+ "updatedAt": "2026-12-30T09:23:45.801Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -1344,7 +1344,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "30.12.2026 11:01",
+   "sourceUpdated": "30.12.2026 11:23",
    "days": [
     {
      "date": "2026-12-30",
@@ -1451,12 +1451,12 @@
        },
        {
         "from": 750,
-        "to": 810,
+        "to": 930,
         "type": "off"
        },
        {
-        "from": 810,
-        "to": 840,
+        "from": 930,
+        "to": 960,
         "type": "maybe"
        },
        {
@@ -1498,12 +1498,12 @@
        },
        {
         "from": 750,
-        "to": 810,
+        "to": 930,
         "type": "off"
        },
        {
-        "from": 810,
-        "to": 840,
+        "from": 930,
+        "to": 960,
         "type": "maybe"
        },
        {
@@ -1537,6 +1537,21 @@
         "from": 690,
         "to": 720,
         "type": "maybe"
+       },
+       {
+        "from": 840,
+        "to": 870,
+        "type": "maybe"
+       },
+       {
+        "from": 870,
+        "to": 930,
+        "type": "off"
+       },
+       {
+        "from": 930,
+        "to": 960,
+        "type": "maybe"
        }
       ],
       "3.2": [
@@ -1556,12 +1571,12 @@
         "type": "maybe"
        },
        {
-        "from": 960,
-        "to": 990,
+        "from": 840,
+        "to": 870,
         "type": "maybe"
        },
        {
-        "from": 990,
+        "from": 870,
         "to": 1050,
         "type": "off"
        },
@@ -1588,12 +1603,12 @@
         "type": "maybe"
        },
        {
-        "from": 960,
-        "to": 990,
+        "from": 840,
+        "to": 870,
         "type": "maybe"
        },
        {
-        "from": 990,
+        "from": 870,
         "to": 1050,
         "type": "off"
        },
@@ -1617,6 +1632,21 @@
        {
         "from": 690,
         "to": 720,
+        "type": "maybe"
+       },
+       {
+        "from": 840,
+        "to": 870,
+        "type": "maybe"
+       },
+       {
+        "from": 870,
+        "to": 930,
+        "type": "off"
+       },
+       {
+        "from": 930,
+        "to": 960,
         "type": "maybe"
        },
        {
@@ -1766,7 +1796,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-30T09:11:48.491Z"
+   "updatedAt": "2026-12-30T09:23:45.801Z"
   },
   "odesa": {
    "status": "stale",
