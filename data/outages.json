@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T16:21:25.394Z",
+ "updatedAt": "2026-12-30T16:36:46.925Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -1334,7 +1334,7 @@
     }
    ],
    "updatedAt": "2026-12-29T08:14:36.814Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "error": "HTTP 403"
   },
   "lviv": {
    "status": "ok",
@@ -1925,9 +1925,9 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "30.12.2026 18:00",
+   "sourceUpdated": "30.12.2026 18:30",
    "days": [],
-   "updatedAt": "2026-12-30T16:11:17.340Z"
+   "updatedAt": "2026-12-30T16:36:46.925Z"
   },
   "chernivtsi": {
    "days": [],
