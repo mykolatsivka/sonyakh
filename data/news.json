@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-45ec924ca350",
+    "topic": "sport",
+    "date": "2026-12-30",
+    "title": "Норвегія перемогла у Різдвяній гонці з біатлону",
+    "text": "У німецькому Гельзенкірхені відбувся останній біатлонний старт у 2026 році - Різдвяна гонка.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4200487-norvegia-peremogla-u-rizdvanij-gonci-z-biatlonu.html",
+    "image": ""
+  },
+  {
     "id": "n-b7829422e3fe",
     "topic": "science",
     "date": "2026-12-30",
@@ -587,16 +597,6 @@
     "text": "Американський глобальний спортивний медіахолдинг ESPN опублікував оновлений рейтинг найкращих боксерів незалежно від вагової категорії (P4P).",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198776-oleksandr-usik-posidae-druge-misce-u-bokserskomu-rejtingu-p4p.html",
-    "image": ""
-  },
-  {
-    "id": "n-ab73ef8ebdef",
-    "topic": "science",
-    "date": "2026-12-25",
-    "title": "В Одесі відбулася прем’єра нової музичної версії відомої колядки",
-    "text": "",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4198774-v-odesi-vidbulasa-premera-novoi-muzicnoi-versii-vidomoi-koladki.html",
     "image": ""
   }
 ]
