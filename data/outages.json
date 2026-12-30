@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:08:51.347Z",
+ "updatedAt": "2026-12-30T19:20:17.220Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -188,8 +188,8 @@
    "error": "HTTP 403"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "30.12.2026 20:30",
+   "status": "ok",
+   "sourceUpdated": "30.12.2026 21:00",
    "days": [
     {
      "date": "2026-12-30",
@@ -346,8 +346,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-30T18:36:47.542Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2026-12-30T19:20:17.220Z"
   },
   "zaporizhzhia": {
    "days": [],
@@ -1344,7 +1343,7 @@
   },
   "mykolaiv": {
    "status": "ok",
-   "sourceUpdated": "30.12.2026 19:02",
+   "sourceUpdated": "30.12.2026 21:11",
    "days": [
     {
      "date": "2026-12-30",
@@ -1623,21 +1622,6 @@
         "from": 1050,
         "to": 1080,
         "type": "maybe"
-       },
-       {
-        "from": 1320,
-        "to": 1350,
-        "type": "maybe"
-       },
-       {
-        "from": 1350,
-        "to": 1410,
-        "type": "off"
-       },
-       {
-        "from": 1410,
-        "to": 1440,
-        "type": "maybe"
        }
       ],
       "5.1": [
@@ -1766,27 +1750,12 @@
         "from": 1110,
         "to": 1140,
         "type": "maybe"
-       },
-       {
-        "from": 1320,
-        "to": 1350,
-        "type": "maybe"
-       },
-       {
-        "from": 1350,
-        "to": 1410,
-        "type": "off"
-       },
-       {
-        "from": 1410,
-        "to": 1440,
-        "type": "maybe"
        }
       ]
      }
     }
    ],
-   "updatedAt": "2026-12-30T17:09:18.747Z"
+   "updatedAt": "2026-12-30T19:20:17.220Z"
   },
   "odesa": {
    "status": "stale",
