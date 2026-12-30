@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T13:10:23.912Z",
+ "updatedAt": "2026-12-30T13:20:46.642Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -178,7 +178,7 @@
     }
    ],
    "updatedAt": "2026-12-29T17:09:27.791Z",
-   "error": "fetch failed"
+   "error": "HTTP 403"
   },
   "donetsk": {
    "status": "stale",
@@ -1334,7 +1334,7 @@
     }
    ],
    "updatedAt": "2026-12-29T08:14:36.814Z",
-   "error": "сайт не віддав графік (можливо, захист від роботів)"
+   "error": "HTTP 403"
   },
   "lviv": {
    "status": "ok",
