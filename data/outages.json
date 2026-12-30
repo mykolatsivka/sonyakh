@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T22:09:28.117Z",
+ "updatedAt": "2026-12-30T22:35:30.774Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -1450,9 +1450,9 @@
   },
   "rivne": {
    "status": "ok",
-   "sourceUpdated": "31.12.2026 00:00",
+   "sourceUpdated": "31.12.2026 00:30",
    "days": [],
-   "updatedAt": "2026-12-30T22:09:28.117Z"
+   "updatedAt": "2026-12-30T22:35:30.774Z"
   },
   "chernivtsi": {
    "days": [],
