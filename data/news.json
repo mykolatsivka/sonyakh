@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-d6a5e29023bc",
+    "topic": "sport",
+    "date": "2026-12-31",
+    "title": "Анна Музичук стала 12-ю на чемпіонаті світу з бліцу у Стамбулі",
+    "text": "У Стамбулі фінішував чемпіонат світу з бліцу (FIDE World Blitz Championships 2026).",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4200583-anna-muzicuk-stala-12u-na-cempionati-svitu-z-blicu-u-stambuli.html",
+    "image": ""
+  },
+  {
     "id": "n-b93b03eed173",
     "topic": "rebuild",
     "date": "2026-12-31",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/na_vul_mechnikova_u_lvovi_vidremontuvali_ukrittya_za_programoyu_spivfinansuvannya_n1653022",
-    "image": ""
-  },
-  {
-    "id": "n-87c2ebeafb0a",
-    "topic": "rebuild",
-    "date": "2026-12-25",
-    "title": "Модульні мости та залізниця: Британія готує нову програму підтримки відновлення України",
-    "text": "Велика Британія на 2027 рік готує нову комплексну програму відновлення України.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4198958-modulni-mosti-ta-zaliznica-britania-gotue-novu-programu-pidtrimki-vidnovlenna-ukraini.html",
     "image": ""
   }
 ]
