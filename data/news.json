@@ -1,5 +1,35 @@
 [
   {
+    "id": "n-b93b03eed173",
+    "topic": "rebuild",
+    "date": "2026-12-31",
+    "title": "У трьох містах Кіровоградщини відновили водопостачання",
+    "text": "На Кіровоградщині відновили водопостачання у трьох містах, у Кропивницькому ще наповнюють мережі.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4200557-u-troh-mistah-kirovogradsini-vidnovili-vodopostacanna.html",
+    "image": ""
+  },
+  {
+    "id": "n-e148d8de19e8",
+    "topic": "sport",
+    "date": "2026-12-31",
+    "title": "Святослав Михайлюк набрав 23 очки у грі проти чемпіонів НБА",
+    "text": "Захисник національної збірної України Святослав Михайлюк провів результативний матч за \"Юту\" у північноамерикеанській Національній баскетбольній асоціації (НБА) проти чемпіонів…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4200554-svatoslav-mihajluk-nabrav-23-ocki-u-gri-proti-cempioniv-nba.html",
+    "image": ""
+  },
+  {
+    "id": "n-8cd6b1a55329",
+    "topic": "sport",
+    "date": "2026-12-31",
+    "title": "Українська баскетболістка Ягупова упевнено діяла у грі чемпіонату Туреччини",
+    "text": "Капітан жіночої збірної України з баскетболу Аліна Ягупова провела яскравимй поєдинок у регулярному чемпіонаті Туреччини, допомігши своєму клубу \"Чукурова Мерсін\" обіграти…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4200568-ukrainska-basketbolistka-agupova-upevneno-diala-u-gri-cempionatu-tureccini.html",
+    "image": ""
+  },
+  {
     "id": "n-55c7a243a64c",
     "topic": "rebuild",
     "date": "2026-12-31",
@@ -567,36 +597,6 @@
     "text": "Велика Британія на 2027 рік готує нову комплексну програму відновлення України.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-vidbudova/4198958-modulni-mosti-ta-zaliznica-britania-gotue-novu-programu-pidtrimki-vidnovlenna-ukraini.html",
-    "image": ""
-  },
-  {
-    "id": "n-bddba148d382",
-    "topic": "people",
-    "date": "2026-12-25",
-    "title": "Група ШІ-агентів OpenAI влаштувала несанкціоноване весілля із віршами і поцілунками",
-    "text": "Першопричиною порушення стали дії одного зі співробітників компанії.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/techno/neiroseti/grupa-shi-agentiv-openai-vlashtuvala-nesankcionovane-vesillya-iz-virshami-i-pocilunkami-13602663.html",
-    "image": ""
-  },
-  {
-    "id": "n-fb6b04bd1008",
-    "topic": "sport",
-    "date": "2026-12-25",
-    "title": "Українці Маштаков та Шилов зіграють у півфіналі турніру WTT в Анталії",
-    "text": "Українські тенісисти Микита Маштаков та Георгій Шилов зіграють між собою півфінальний поєдинок World Tennis Tour (WTT) категорії M15 у турецькому місті Анталія.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198847-ukrainci-mastakov-ta-silov-zigraut-u-pivfinali-turniru-wtt-v-antalii.html",
-    "image": ""
-  },
-  {
-    "id": "n-0c6f5dfeb542",
-    "topic": "sport",
-    "date": "2026-12-25",
-    "title": "Тетяна Тарасюк - чемпіонка України з біатлону у масстарті",
-    "text": "У Яворові на Львівщині триває чемпіонат України з біатлону-2026.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4198819-tetana-tarasuk-cempionka-ukraini-z-biatlonu-u-masstarti.html",
     "image": ""
   }
 ]
