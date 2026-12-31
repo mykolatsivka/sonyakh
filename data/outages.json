@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:09:02.954Z",
+ "updatedAt": "2026-12-31T21:35:14.065Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -1484,10 +1484,11 @@
    "error": "HTTP 403"
   },
   "rivne": {
-   "status": "ok",
+   "status": "stale",
    "sourceUpdated": "31.12.2026 23:00",
    "days": [],
-   "updatedAt": "2026-12-31T21:09:02.954Z"
+   "updatedAt": "2026-12-31T21:09:02.954Z",
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   "chernivtsi": {
    "days": [],
