@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-411a09ae915d",
+    "topic": "science",
+    "date": "2027-01-01",
+    "title": "У нацпарку «Слобожанський» розповіли, як відкрили новий вид міксоміцетів",
+    "text": "Новий вид одноклітинних організмів - міксоміцет лампродерма слобожанська - на території Національного природного парку \"Слобожанський\" виявили, коли планували дослідити вже…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4200983-u-nacparku-slobozanskij-rozpovili-ak-vidkrili-novij-vid-miksomicetiv.html",
+    "image": ""
+  },
+  {
     "id": "n-725846c43428",
     "topic": "rebuild",
     "date": "2027-01-01",
@@ -587,16 +597,6 @@
     "text": "Волонтери із Загреба відвідали українських військових, які проходять лікування та реабілітацію у Хорватії, привітали їх зі Святвечором і Різдвом та передали святкові подарунки.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-diaspora/4199415-volonteri-iz-zagreba-privitali-z-rizdvom-ukrainskih-vijskovih-na-likuvanni-v-horvatii.html",
-    "image": ""
-  },
-  {
-    "id": "n-641f67a21b62",
-    "topic": "sport",
-    "date": "2026-12-27",
-    "title": "Волейбол: «Перуджа» Плотницького продовжила серію перемог до 41 поспіль",
-    "text": "Догравальник збірної України Олег Плотницький із «Перуджею» виграв перший матч після титулу клубного чемпіонату світу з волейболу.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4199344-volejbol-perudza-plotnickogo-prodovzila-seriu-peremog-do-41-pospil.html",
     "image": ""
   }
 ]
