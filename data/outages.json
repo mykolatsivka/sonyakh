@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:11:16.765Z",
+ "updatedAt": "2027-01-01T05:23:48.128Z",
  "regions": {
   "dnipro": {
    "status": "stale",
@@ -188,8 +188,8 @@
    "error": "HTTP 403"
   },
   "zhytomyr": {
-   "status": "stale",
-   "sourceUpdated": "01.01.2027 06:30",
+   "status": "ok",
+   "sourceUpdated": "01.01.2027 07:00",
    "days": [
     {
      "date": "2027-01-01",
@@ -346,8 +346,7 @@
      }
     }
    ],
-   "updatedAt": "2027-01-01T04:36:07.435Z",
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "updatedAt": "2027-01-01T05:23:48.128Z"
   },
   "zaporizhzhia": {
    "days": [],
