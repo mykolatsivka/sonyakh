@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-1461010baaa5",
+    "topic": "sport",
+    "date": "2027-01-01",
+    "title": "Кубок світу з біатлону: оголосили склад команди України на естафеті четвертого етапу",
+    "text": "Міжнародний союз біатлоністів (IBU) оприлюднив стартові списки учасників четвертого етапу Кубка світу з біатлону сезону 2026/27 у словенській Поклюці, який розпочнеться…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4201047-kubok-svitu-z-biatlonu-ogolosili-sklad-komandi-ukraini-na-estafeti-cetvertogo-etapu.html",
+    "image": ""
+  },
+  {
     "id": "n-940dd2a91787",
     "topic": "people",
     "date": "2027-01-01",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/lvivyanka_stala_pretendentkoyu_na_peremogu_v_chempionati_svitu_z_rapidu_do_liderki_piv_ochka_n1653077",
-    "image": ""
-  },
-  {
-    "id": "n-1582265ae3a2",
-    "topic": "people",
-    "date": "2026-12-27",
-    "title": "Британія вважає, що для проведення референдуму щодо возз’єднання Ірландії немає підстав",
-    "text": "",
-    "source": "Українська правда",
-    "sourceUrl": "https://www.pravda.com.ua/news/2026/12/27/8069655/",
     "image": ""
   }
 ]
