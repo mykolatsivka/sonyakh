@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-8b057fb90209",
+    "topic": "sport",
+    "date": "2027-01-01",
+    "title": "Ястремська потрапила до списку учасниць основної сітки Australian Open",
+    "text": "Українська тенісистка Даяна Ястремська потрапила до списку учасниць основної сітки Відкритого чемпіонату Австралії (Australian Open).",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4200953-astremska-potrapila-do-spisku-ucasnic-osnovnoi-sitki-australian-open.html",
+    "image": ""
+  },
+  {
     "id": "n-844ceca8de63",
     "topic": "rebuild",
     "date": "2027-01-01",
@@ -587,16 +597,6 @@
     "text": "14 лютого в Румунії розпочнеться XVIII зимовий Європейський юнацький олімпійський фестиваль (ЄЮОФ).",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4199292-u-seredini-lutogo-u-rumunii-startue-evropejskij-unackij-olimpijskij-festival.html",
-    "image": ""
-  },
-  {
-    "id": "n-3afe7d07be9a",
-    "topic": "animals",
-    "date": "2026-12-27",
-    "title": "В Австралії відгородилися від диких собак парканом завдовжки 5600 км: до чого це призвело",
-    "text": "Огорожа проходить через три австралійські штати.",
-    "source": "УНІАН",
-    "sourceUrl": "https://www.unian.ua/ecology/parkan-proti-dingo-v-avstraliji-yak-vin-zminiv-miscevu-ekosistemu-13603857.html",
     "image": ""
   }
 ]
