@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-5c709adb841b",
+    "topic": "sport",
+    "date": "2027-01-01",
+    "title": "Спорт-2027. Календар головних подій року",
+    "text": "Жіночий чемпіонат світу з футболу, світові першості з баскетболу, гандболу, волейболу, Всесвітні Універсіади, Юнацькі європейські спортивні фестивалі, фінал Ліги Націй УЄФА,…",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4197856-sport2027-kalendar-golovnih-podij-roku.html",
+    "image": ""
+  },
+  {
     "id": "n-34f69bd01a42",
     "topic": "animals",
     "date": "2027-01-01",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/novorichne_menyu_yak_pravilno_splanuvati_na_shho_zvernuti_uvagu_n1652979",
-    "image": ""
-  },
-  {
-    "id": "n-b48fd9192615",
-    "topic": "science",
-    "date": "2026-12-27",
-    "title": "Українські музейники в межах навчальної програми відвідали культурні установи Польщі й Німеччини",
-    "text": "Українські музейники з різних міст узяли участь у двотижневому навчальному візиті до Польщі та ФРН, під час якого ознайомилися з роботою понад 20 музеїв і культурних установ.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4199222-ukrainski-muzejniki-v-mezah-navcalnoi-programi-vidvidali-kulturni-ustanovi-polsi-j-nimeccini.html",
     "image": ""
   }
 ]
