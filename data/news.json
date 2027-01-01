@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-34f69bd01a42",
+    "topic": "animals",
+    "date": "2027-01-01",
+    "title": "У Карпатах камери зафіксували ведмежу родину",
+    "text": "У Буковинських Карпатах ведмеді не поспішають залягати у барлоги.",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4200720-u-karpatah-kameri-zafiksuvali-vedmezu-rodinu.html",
+    "image": ""
+  },
+  {
     "id": "n-dfb3d6ef5766",
     "topic": "animals",
     "date": "2026-12-31",
@@ -587,16 +597,6 @@
     "text": "Українські музейники з різних міст узяли участь у двотижневому навчальному візиті до Польщі та ФРН, під час якого ознайомилися з роботою понад 20 музеїв і культурних установ.",
     "source": "Укрінформ",
     "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4199222-ukrainski-muzejniki-v-mezah-navcalnoi-programi-vidvidali-kulturni-ustanovi-polsi-j-nimeccini.html",
-    "image": ""
-  },
-  {
-    "id": "n-1ec4bf1d3941",
-    "topic": "people",
-    "date": "2026-12-26",
-    "title": "У Львові відбувся благодійний Забіг Звіздарів",
-    "text": "У Львові 26 грудня близько 300 учасників долучилися до різдвяного Забігу Звіздарів.",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-regions/4199179-u-lvovi-vidbuvsa-blagodijnij-zabig-zvizdariv.html",
     "image": ""
   }
 ]
