@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-eb21f36341ca",
+    "topic": "sport",
+    "date": "2027-01-02",
+    "title": "Українська волейболістка повторила рекорд сезону за ейсами у Польщі",
+    "text": "Українська волейболістка Андріана Павлик стала MVP (найбільш цінною гравчинею) матчу чемпіонату Польщі у складі «УНІ Ополе» проти «Бельсько-Б'яли» (3:1).",
+    "source": "Укрінформ",
+    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4201147-ukrainska-volejbolistka-povtorila-rekord-sezonu-za-ejsami-u-polsi.html",
+    "image": ""
+  },
+  {
     "id": "n-744772aabaf9",
     "topic": "rebuild",
     "date": "2027-01-02",
@@ -587,16 +597,6 @@
     "text": "",
     "source": "Zaxid.net",
     "sourceUrl": "https://zaxid.net/u_kerivnika_lvivskoyi_oblradi_yuriya_holoda_narodilas_donka_n1653111",
-    "image": ""
-  },
-  {
-    "id": "n-634c4680fee4",
-    "topic": "sport",
-    "date": "2026-12-28",
-    "title": "Світоліна і Костюк завершують рік у першій десятці світового рейтингу",
-    "text": "Лідерки українського тенісу Еліна Світоліна та Марта Костюк закінчують 2026 рік у першій десятці рейтингу Жіночої тенісної асоціації (WTA).",
-    "source": "Укрінформ",
-    "sourceUrl": "https://www.ukrinform.ua/rubric-sports/4199492-svitolina-i-kostuk-zaversuut-rik-u-top10-svitovogo-rejtingu.html",
     "image": ""
   }
 ]
